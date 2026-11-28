@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-11-28 11:28",
+ "generado_utc": "2026-11-28 19:39",
  "ventana_dias": 7,
  "tipos": {
   "fabricante": "Fabricantes",
@@ -213,7 +213,7 @@
    "idioma": "es",
    "url": "https://blog.segu-info.com.ar/feeds/posts/default",
    "estado": "ok",
-   "avisos": 6
+   "avisos": 7
   },
   {
    "id": "thehackernews",
@@ -231,7 +231,7 @@
    "idioma": "en",
    "url": "https://www.bleepingcomputer.com/feed/",
    "estado": "ok",
-   "avisos": 13
+   "avisos": 12
   },
   {
    "id": "securityweek",
@@ -240,19 +240,19 @@
    "idioma": "en",
    "url": "https://www.securityweek.com/feed/",
    "estado": "ok",
-   "avisos": 15
+   "avisos": 14
   }
  ],
  "resumen": {
-  "avisos": 280,
+  "avisos": 279,
   "por_tipo": {
+   "noticia": 52,
    "fabricante": 90,
-   "noticia": 53,
    "cert": 75,
    "exploit": 62
   },
-  "explotados": 39,
-  "dia_cero": 9,
+  "explotados": 40,
+  "dia_cero": 8,
   "sin_parche": 21,
   "criticos": 32,
   "exploit_publico": 1,
@@ -261,6 +261,21 @@
   "fuentes_total": 26
  },
  "mas_citados": [
+  {
+   "cve": "CVE-2026-136716",
+   "fuentes": [
+    "cert_fr_avis",
+    "cisa",
+    "incibe",
+    "seguinfo",
+    "thehackernews"
+   ],
+   "avisos": 5,
+   "kev": true,
+   "cvss": 9.8,
+   "epss": 0.05461,
+   "ultimo": "2026-11-28T17:43Z"
+  },
   {
    "cve": "CVE-2026-114938",
    "fuentes": [
@@ -288,20 +303,6 @@
    "cvss": null,
    "epss": 0.04238,
    "ultimo": "2026-11-25T09:05Z"
-  },
-  {
-   "cve": "CVE-2026-136716",
-   "fuentes": [
-    "cert_fr_avis",
-    "cisa",
-    "incibe",
-    "thehackernews"
-   ],
-   "avisos": 4,
-   "kev": true,
-   "cvss": 9.8,
-   "epss": 0.01212,
-   "ultimo": "2026-11-27T12:00Z"
   },
   {
    "cve": "CVE-2026-123007",
@@ -343,6 +344,19 @@
    "ultimo": "2026-11-27T20:04Z"
   },
   {
+   "cve": "CVE-2026-132165",
+   "fuentes": [
+    "cisa",
+    "seguinfo",
+    "thehackernews"
+   ],
+   "avisos": 4,
+   "kev": true,
+   "cvss": 9.8,
+   "epss": 0.13979,
+   "ultimo": "2026-11-28T17:43Z"
+  },
+  {
    "cve": "CVE-2026-123903",
    "fuentes": [
     "incibe",
@@ -352,7 +366,7 @@
    "avisos": 3,
    "kev": false,
    "cvss": 9.8,
-   "epss": 0.02446,
+   "epss": 0.09228,
    "ultimo": "2026-11-27T12:30Z"
   },
   {
@@ -365,7 +379,7 @@
    "avisos": 3,
    "kev": false,
    "cvss": null,
-   "epss": 0.00755,
+   "epss": 0.0108,
    "ultimo": "2026-11-27T08:06Z"
   },
   {
@@ -377,20 +391,8 @@
    "avisos": 4,
    "kev": false,
    "cvss": null,
-   "epss": 0.32099,
+   "epss": 0.316,
    "ultimo": "2026-11-27T08:14Z"
-  },
-  {
-   "cve": "CVE-2026-132165",
-   "fuentes": [
-    "cisa",
-    "thehackernews"
-   ],
-   "avisos": 3,
-   "kev": true,
-   "cvss": 9.8,
-   "epss": 0.08381,
-   "ultimo": "2026-11-26T07:02Z"
   },
   {
    "cve": "CVE-2026-134624",
@@ -401,7 +403,7 @@
    "avisos": 3,
    "kev": true,
    "cvss": 8.7,
-   "epss": 0.01793,
+   "epss": 0.0186,
    "ultimo": "2026-11-24T06:02Z"
   },
   {
@@ -418,6 +420,31 @@
   }
  ],
  "avisos": [
+  {
+   "fuente": "seguinfo",
+   "titulo": "Vulnerabilidades críticas en Drupal activamente explotadas (PARCHEA!)",
+   "enlace": "http://blog.segu-info.com.ar/2026/11/vulnerabilidad-critica-en-drupal.html",
+   "fecha": "2026-11-28T17:43Z",
+   "cves": [
+    "CVE-2026-136716",
+    "CVE-2026-132165"
+   ],
+   "cves_total": 2,
+   "texto_explotada": false,
+   "texto_critica": true,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [
+    "CVE-2026-136716",
+    "CVE-2026-132165"
+   ],
+   "explotada": true,
+   "critica": true,
+   "cvss_max": 9.8,
+   "epss_max": 0.1398,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
   {
    "fuente": "cisco",
    "titulo": "Vulnerabilities in nginx Affecting Cisco Products: November 2026",
@@ -550,7 +577,7 @@
    "explotada": true,
    "critica": true,
    "cvss_max": 9.8,
-   "epss_max": 0.0121,
+   "epss_max": 0.0546,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -633,7 +660,7 @@
    "explotada": false,
    "critica": false,
    "cvss_max": null,
-   "epss_max": 0.0076,
+   "epss_max": 0.0108,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -654,7 +681,7 @@
    "explotada": false,
    "critica": false,
    "cvss_max": null,
-   "epss_max": 0.0098,
+   "epss_max": 0.006,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -1127,7 +1154,7 @@
    "explotada": false,
    "critica": false,
    "cvss_max": null,
-   "epss_max": 0.0076,
+   "epss_max": 0.0108,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -1311,7 +1338,7 @@
    "explotada": true,
    "critica": true,
    "cvss_max": 9.8,
-   "epss_max": 0.0121,
+   "epss_max": 0.0546,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -1474,7 +1501,7 @@
    "explotada": false,
    "critica": false,
    "cvss_max": null,
-   "epss_max": 0.0092,
+   "epss_max": 0.028,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -1499,7 +1526,7 @@
    "explotada": true,
    "critica": true,
    "cvss_max": 9.8,
-   "epss_max": 0.0838,
+   "epss_max": 0.1398,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -1522,7 +1549,7 @@
    "explotada": true,
    "critica": false,
    "cvss_max": null,
-   "epss_max": 0.0077,
+   "epss_max": 0.009,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -1564,7 +1591,7 @@
    "explotada": true,
    "critica": true,
    "cvss_max": 9.8,
-   "epss_max": 0.0121,
+   "epss_max": 0.0546,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -1747,15 +1774,15 @@
     "CVE-2026-14492",
     "CVE-2026-132814"
    ],
-   "cves_total": 509,
+   "cves_total": 508,
    "texto_explotada": false,
    "texto_critica": false,
    "dia_cero": false,
    "sin_parche": true,
    "kev": [],
    "explotada": false,
-   "critica": true,
-   "cvss_max": 9.8,
+   "critica": false,
+   "cvss_max": null,
    "epss_max": 0.0177,
    "exploit_publico": false,
    "exploitdb": null
@@ -2079,7 +2106,7 @@
    "explotada": true,
    "critica": true,
    "cvss_max": 9.8,
-   "epss_max": 0.3177,
+   "epss_max": 0.3332,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -2102,7 +2129,7 @@
    "explotada": true,
    "critica": true,
    "cvss_max": 9.8,
-   "epss_max": 0.0838,
+   "epss_max": 0.1398,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -2242,7 +2269,7 @@
    "explotada": false,
    "critica": true,
    "cvss_max": 9.8,
-   "epss_max": 0.0245,
+   "epss_max": 0.0923,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -2813,7 +2840,7 @@
    "explotada": false,
    "critica": false,
    "cvss_max": null,
-   "epss_max": 0.321,
+   "epss_max": 0.316,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -3026,7 +3053,7 @@
    "explotada": true,
    "critica": true,
    "cvss_max": 9.8,
-   "epss_max": 0.0245,
+   "epss_max": 0.0923,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -3097,7 +3124,7 @@
    "explotada": true,
    "critica": true,
    "cvss_max": 9.8,
-   "epss_max": 0.0838,
+   "epss_max": 0.1398,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -3139,7 +3166,7 @@
    "explotada": false,
    "critica": false,
    "cvss_max": null,
-   "epss_max": 0.019,
+   "epss_max": 0.0197,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -3295,7 +3322,7 @@
    "explotada": false,
    "critica": false,
    "cvss_max": null,
-   "epss_max": 0.321,
+   "epss_max": 0.316,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -3641,7 +3668,7 @@
    "explotada": true,
    "critica": false,
    "cvss_max": 8.7,
-   "epss_max": 0.0179,
+   "epss_max": 0.0186,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -4826,7 +4853,7 @@
    "explotada": false,
    "critica": false,
    "cvss_max": null,
-   "epss_max": 0.0114,
+   "epss_max": 0.0139,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -5648,7 +5675,7 @@
    "explotada": true,
    "critica": true,
    "cvss_max": null,
-   "epss_max": 0.0092,
+   "epss_max": 0.0132,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -5671,7 +5698,7 @@
    "explotada": true,
    "critica": true,
    "cvss_max": 8.7,
-   "epss_max": 0.0179,
+   "epss_max": 0.0186,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -5715,7 +5742,7 @@
    "explotada": true,
    "critica": false,
    "cvss_max": 8.7,
-   "epss_max": 0.2716,
+   "epss_max": 0.6275,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -5889,7 +5916,7 @@
    "explotada": false,
    "critica": false,
    "cvss_max": null,
-   "epss_max": 0.0082,
+   "epss_max": 0.0108,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -6387,44 +6414,6 @@
    "critica": false,
    "cvss_max": null,
    "epss_max": 0.0049,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "bleeping",
-   "titulo": "Microsoft Entra Connect Health flaw exploited to steal tenant data",
-   "enlace": "https://www.bleepingcomputer.com/news/security/microsoft-entra-connect-health-flaw-exploited-to-steal-tenant-data/",
-   "fecha": "2026-11-21T18:01Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "securityweek",
-   "titulo": "Amazon: China-Linked Hackers’ AI Agents Exploited Medical Software Zero-Day",
-   "enlace": "https://www.securityweek.com/amazon-china-linked-hackers-ai-agents-exploited-medical-software-zero-day/",
-   "fecha": "2026-11-21T12:08Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": true,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
    "exploit_publico": false,
    "exploitdb": null
   }
