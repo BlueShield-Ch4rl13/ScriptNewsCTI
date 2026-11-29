@@ -172,6 +172,10 @@ Ajustable vía variables de entorno en el workflow: `VT_BUDGET`, `ABUSEIPDB_BUDG
 
 El código es MIT (`LICENSE`). Los datos republicados tienen sus propias condiciones: abuse.ch (ThreatFox, URLhaus) y CISA KEV permiten la redistribución; DB-IP Country Lite exige atribución (CC BY 4.0); **AlienVault OTX, VirusTotal y AbuseIPDB tienen términos de uso propios que hay que revisar antes de republicar sus resultados** (en particular, el plan gratuito de VirusTotal no permite uso comercial).
 
+## Cómo está hecho
+
+El código de este proyecto está escrito con ayuda de IA (Claude); desde octubre de 2026 los commits lo indican con `Co-Authored-By`. Las decisiones de diseño y su validación son responsabilidad mía.
+
 ## Puesta en marcha
 
 1. Crea un repo en GitHub y sube este contenido.
