@@ -61,7 +61,7 @@ El frontend no realiza ninguna llamada externa: todo el enriquecimiento ocurre e
 |---|---|
 | **explotada** | Está en CISA KEV o CISA lo marca con SSVC *exploitation: active* |
 | **urgente** | EPSS ≥ 10 %, o CVSS ≥ 9 con EPSS ≥ 1 % o con prueba de concepto pública (SSVC *poc* o exploit en Exploit-DB) |
-| **alta** | CVSS ≥ 7, percentil EPSS ≥ 90 o prueba de concepto |
+| **alta** | CVSS ≥ 9; CVSS ≥ 7 con percentil EPSS ≥ 75 o *automatizable* según SSVC (explotable a escala); percentil EPSS ≥ 90; o prueba de concepto. Un CVSS de 7 a 8,9 sin ninguna de esas señales queda en *media* |
 | **media / baja** | CVSS ≥ 4 / el resto |
 
 Dentro de cada prioridad se ordena por EPSS y después por CVSS: un 7.5 que ya se explota va antes que un 9.8 que nadie ataca. Se usa la puntuación de NVD si la hay y, si el CVE aún espera análisis, la del CNA que lo publica.
@@ -105,7 +105,7 @@ CCN-CERT no está porque su web rechaza las descargas automáticas (HTTP 403 des
 | Salida | Dónde | Para qué |
 |---|---|---|
 | Feed Atom | `https://cti.carlosvillalbalagos.com/data/avisos.xml` | Los avisos que ya se explotan, de día cero o críticos (60 como máximo), para un lector de feeds, Outlook, Teams o n8n |
-| Feed de MISP | `https://cti.carlosvillalbalagos.com/data/misp` | Los IOCs en formato «MISP Feed»: `manifest.json`, un evento por día y `hashes.csv`. El evento del día suma los IOCs de cada ejecución sin repetir; los de más de 7 días se retiran. `ip:port` → `ip-dst\|port`; los hashes → `md5`/`sha1`/`sha256`; `to_ids` si el score es ≥ 50 |
+| Feed de MISP | `https://cti.carlosvillalbalagos.com/data/misp` | Los IOCs en formato «MISP Feed»: `manifest.json`, un evento por día y `hashes.csv`. El evento del día suma los IOCs de cada ejecución sin repetir; los de más de 7 días se retiran. `ip:port` → `ip-dst\|port`; los hashes → `md5`/`sha1`/`sha256`; `to_ids` en los hashes con score ≥ 50 y en IP, dominios y URL con score ≥ 60: con una sola fuente y sin AbuseIPDB ni VirusTotal no pasan de 55, así que solo van a un IDS los que alguien más ha confirmado |
 | Histórico | `data/historico.json` | Una fila por día (la última ejecución del día) con IOCs, KEV, CVE y avisos: las gráficas de «Tendencia». Arranca con 109 días sacados del historial de git |
 | Alertas | El webhook de `N8N_WEBHOOK_URL` | Los avisos **nuevos en esta ejecución** que ya se explotan, son de día cero o citan algo de `CTI_VIGILAR`. La primera ejecución no avisa de nada (mandaría la semana entera) |
 

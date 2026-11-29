@@ -70,8 +70,11 @@ def test_cpe_da_fabricante_y_producto():
     ({"ssvc": {"exploitation": "active"}, "cvss": 6.1}, "explotada"),
     ({"epss": 0.25, "cvss": 5.0}, "urgente"),
     ({"cvss": 9.8, "ssvc": {"exploitation": "poc"}}, "urgente"),
-    ({"cvss": 9.8, "epss": 0.001}, "alta"),
-    ({"cvss": 7.5}, "alta"),
+    ({"cvss": 9.8, "epss": 0.001}, "alta"),        # critico recien publicado, sin historial de EPSS
+    ({"cvss": 7.5}, "media"),                       # grave pero sin ninguna senal de explotacion
+    ({"cvss": 7.5, "epss_percentil": 0.80}, "alta"),
+    ({"cvss": 7.5, "ssvc": {"automatable": "yes"}}, "alta"),
+    ({"cvss": 7.5, "ssvc": {"automatable": "no"}, "epss_percentil": 0.60}, "media"),
     ({"cvss": 5.0, "epss_percentil": 0.95}, "alta"),
     ({"cvss": 5.0}, "media"),
     ({"cvss": None}, "baja"),
@@ -85,6 +88,7 @@ def test_prioridad(datos, esperada):
     ({"cvss": 9.1, "exploit_publico": "exploitdb"}, "urgente"),
     ({"cvss": 5.0, "exploit_publico": "github"}, "media"),
     ({"cvss": 9.1, "exploit_publico": "github"}, "alta"),
+    ({"cvss": 7.5, "exploit_publico": "github"}, "media"),
 ])
 def test_exploit_db_cuenta_como_poc_y_github_no(datos, esperada):
     assert v.prioridad(datos) == esperada
