@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-11-29 11:33",
+ "generado_utc": "2026-11-29 20:02",
  "ventana_dias": 7,
  "tipos": {
   "fabricante": "Fabricantes",
@@ -159,7 +159,7 @@
    "idioma": "en",
    "url": "https://www.debian.org/security/dsa-long",
    "estado": "ok",
-   "avisos": 15
+   "avisos": 17
   },
   {
    "id": "zdi",
@@ -213,7 +213,7 @@
    "idioma": "es",
    "url": "https://blog.segu-info.com.ar/feeds/posts/default",
    "estado": "ok",
-   "avisos": 8
+   "avisos": 7
   },
   {
    "id": "thehackernews",
@@ -231,7 +231,7 @@
    "idioma": "en",
    "url": "https://www.bleepingcomputer.com/feed/",
    "estado": "ok",
-   "avisos": 12
+   "avisos": 11
   },
   {
    "id": "securityweek",
@@ -246,13 +246,13 @@
  "resumen": {
   "avisos": 273,
   "por_tipo": {
-   "noticia": 52,
-   "fabricante": 84,
+   "fabricante": 86,
+   "noticia": 50,
    "cert": 75,
    "exploit": 62
   },
-  "explotados": 41,
-  "dia_cero": 8,
+  "explotados": 40,
+  "dia_cero": 7,
   "sin_parche": 21,
   "criticos": 33,
   "exploit_publico": 1,
@@ -379,7 +379,7 @@
    "avisos": 3,
    "kev": false,
    "cvss": null,
-   "epss": 0.0108,
+   "epss": 0.01114,
    "ultimo": "2026-11-27T08:06Z"
   },
   {
@@ -402,7 +402,7 @@
    ],
    "avisos": 3,
    "kev": true,
-   "cvss": 8.7,
+   "cvss": null,
    "epss": 0.0186,
    "ultimo": "2026-11-24T06:02Z"
   },
@@ -420,6 +420,44 @@
   }
  ],
  "avisos": [
+  {
+   "fuente": "debian",
+   "titulo": "DSA-6669-1 rails - security update",
+   "enlace": "https://lists.debian.org/debian-security-announce/2026/msg00591.html",
+   "fecha": "2026-11-29T00:00Z",
+   "cves": [],
+   "cves_total": 0,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "debian",
+   "titulo": "DSA-6668-1 symfony - security update",
+   "enlace": "https://lists.debian.org/debian-security-announce/2026/msg00590.html",
+   "fecha": "2026-11-29T00:00Z",
+   "cves": [],
+   "cves_total": 0,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
   {
    "fuente": "seguinfo",
    "titulo": "Vulnerabilidades críticas en Drupal activamente explotadas (PARCHEA!)",
@@ -685,7 +723,7 @@
    "explotada": false,
    "critica": false,
    "cvss_max": null,
-   "epss_max": 0.0108,
+   "epss_max": 0.0111,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -1179,7 +1217,7 @@
    "explotada": false,
    "critica": false,
    "cvss_max": null,
-   "epss_max": 0.0108,
+   "epss_max": 0.0111,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -2764,6 +2802,25 @@
   },
   {
    "fuente": "paloalto",
+   "titulo": "PAN-SA-2026-0015 Security Bulletin: OSS CVEs Fixed in PAN-OS (Severity: INFORMATIONAL)",
+   "enlace": "https://security.paloaltonetworks.com/PAN-SA-2026-0015",
+   "fecha": "2026-11-24T23:10Z",
+   "cves": [],
+   "cves_total": 0,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "paloalto",
    "titulo": "CVE-2026-123633 Portfolio Status: Impact of NGINX Vulnerabilities (CVE-2026-123633, CVE-2026-123007) on Palo Alto Networks Products (Severity: CRITICAL)",
    "enlace": "https://security.paloaltonetworks.com/CVE-2026-123633",
    "fecha": "2026-11-24T23:10Z",
@@ -2781,25 +2838,6 @@
    "critica": true,
    "cvss_max": null,
    "epss_max": 0.4613,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "paloalto",
-   "titulo": "PAN-SA-2026-0015 Security Bulletin: OSS CVEs Fixed in PAN-OS (Severity: INFORMATIONAL)",
-   "enlace": "https://security.paloaltonetworks.com/PAN-SA-2026-0015",
-   "fecha": "2026-11-24T23:10Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -3692,7 +3730,7 @@
    ],
    "explotada": true,
    "critica": false,
-   "cvss_max": 8.7,
+   "cvss_max": null,
    "epss_max": 0.0186,
    "exploit_publico": false,
    "exploitdb": null
@@ -5178,7 +5216,7 @@
    "explotada": false,
    "critica": true,
    "cvss_max": 9.6,
-   "epss_max": 0.0114,
+   "epss_max": 0.0145,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -5199,7 +5237,7 @@
    "explotada": false,
    "critica": true,
    "cvss_max": 9.6,
-   "epss_max": 0.0114,
+   "epss_max": 0.0145,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -5542,7 +5580,7 @@
    "explotada": true,
    "critica": false,
    "cvss_max": null,
-   "epss_max": 0.0112,
+   "epss_max": 0.027,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -5722,7 +5760,7 @@
    ],
    "explotada": true,
    "critica": true,
-   "cvss_max": 8.7,
+   "cvss_max": null,
    "epss_max": 0.0186,
    "exploit_publico": false,
    "exploitdb": null
@@ -5766,7 +5804,7 @@
    ],
    "explotada": true,
    "critica": false,
-   "cvss_max": 8.7,
+   "cvss_max": null,
    "epss_max": 0.6275,
    "exploit_publico": false,
    "exploitdb": null
@@ -5941,7 +5979,7 @@
    "explotada": false,
    "critica": false,
    "cvss_max": null,
-   "epss_max": 0.0108,
+   "epss_max": 0.0111,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -6249,44 +6287,6 @@
    "texto_explotada": false,
    "texto_critica": false,
    "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "bleeping",
-   "titulo": "Hackers exploit GL.iNet cloud flaw to infect routers, KVM devices",
-   "enlace": "https://www.bleepingcomputer.com/news/security/hackers-exploit-glinet-cloud-flaw-to-infect-routers-kvm-devices/",
-   "fecha": "2026-11-22T18:45Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": true,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": true,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "seguinfo",
-   "titulo": "FastUnlock: Zero-Day en Bitlocker",
-   "enlace": "http://blog.segu-info.com.ar/2026/11/fastunlock-zero-day-en-bitlocker.html",
-   "fecha": "2026-11-22T13:30Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": true,
    "sin_parche": false,
    "kev": [],
    "explotada": false,
