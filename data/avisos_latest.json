@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-11-28 19:39",
+ "generado_utc": "2026-11-29 02:01",
  "ventana_dias": 7,
  "tipos": {
   "fabricante": "Fabricantes",
@@ -159,7 +159,7 @@
    "idioma": "en",
    "url": "https://www.debian.org/security/dsa-long",
    "estado": "ok",
-   "avisos": 21
+   "avisos": 15
   },
   {
    "id": "zdi",
@@ -213,7 +213,7 @@
    "idioma": "es",
    "url": "https://blog.segu-info.com.ar/feeds/posts/default",
    "estado": "ok",
-   "avisos": 7
+   "avisos": 8
   },
   {
    "id": "thehackernews",
@@ -244,19 +244,19 @@
   }
  ],
  "resumen": {
-  "avisos": 279,
+  "avisos": 274,
   "por_tipo": {
-   "noticia": 52,
-   "fabricante": 90,
+   "noticia": 53,
+   "fabricante": 84,
    "cert": 75,
    "exploit": 62
   },
-  "explotados": 40,
+  "explotados": 41,
   "dia_cero": 8,
   "sin_parche": 21,
-  "criticos": 32,
+  "criticos": 33,
   "exploit_publico": 1,
-  "cves_citados": 344,
+  "cves_citados": 332,
   "fuentes_ok": 26,
   "fuentes_total": 26
  },
@@ -270,7 +270,7 @@
     "seguinfo",
     "thehackernews"
    ],
-   "avisos": 5,
+   "avisos": 6,
    "kev": true,
    "cvss": 9.8,
    "epss": 0.05461,
@@ -350,7 +350,7 @@
     "seguinfo",
     "thehackernews"
    ],
-   "avisos": 4,
+   "avisos": 5,
    "kev": true,
    "cvss": 9.8,
    "epss": 0.13979,
@@ -420,6 +420,31 @@
   }
  ],
  "avisos": [
+  {
+   "fuente": "seguinfo",
+   "titulo": "Vulnerabilidades críticas en Drupal activamente explotadas (PARCHEA!)",
+   "enlace": "http://blog.segu-info.com.ar/2026/11/vulnerabilidades-criticas-en-drupal.html",
+   "fecha": "2026-11-28T17:43Z",
+   "cves": [
+    "CVE-2026-136716",
+    "CVE-2026-132165"
+   ],
+   "cves_total": 2,
+   "texto_explotada": false,
+   "texto_critica": true,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [
+    "CVE-2026-136716",
+    "CVE-2026-132165"
+   ],
+   "explotada": true,
+   "critica": true,
+   "cvss_max": 9.8,
+   "epss_max": 0.1398,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
   {
    "fuente": "seguinfo",
    "titulo": "Vulnerabilidades críticas en Drupal activamente explotadas (PARCHEA!)",
@@ -1774,7 +1799,7 @@
     "CVE-2026-14492",
     "CVE-2026-132814"
    ],
-   "cves_total": 508,
+   "cves_total": 509,
    "texto_explotada": false,
    "texto_critica": false,
    "dia_cero": false,
@@ -6287,133 +6312,6 @@
    "critica": false,
    "cvss_max": null,
    "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "debian",
-   "titulo": "DSA-6652-1 linux - security update",
-   "enlace": "https://lists.debian.org/debian-security-announce/2026/msg00574.html",
-   "fecha": "2026-11-22T00:00Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "debian",
-   "titulo": "DSA-6651-1 libeot - security update",
-   "enlace": "https://lists.debian.org/debian-security-announce/2026/msg00573.html",
-   "fecha": "2026-11-22T00:00Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "debian",
-   "titulo": "DSA-6650-1 krb5 - security update",
-   "enlace": "https://lists.debian.org/debian-security-announce/2026/msg00572.html",
-   "fecha": "2026-11-22T00:00Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "debian",
-   "titulo": "DSA-6649-1 anope - security update",
-   "enlace": "https://lists.debian.org/debian-security-announce/2026/msg00571.html",
-   "fecha": "2026-11-22T00:00Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "debian",
-   "titulo": "DSA-6648-1 python-django - security update",
-   "enlace": "https://lists.debian.org/debian-security-announce/2026/msg00570.html",
-   "fecha": "2026-11-22T00:00Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "debian",
-   "titulo": "DSA-6647-1 webkit2gtk - security update",
-   "enlace": "https://lists.debian.org/debian-security-announce/2026/msg00569.html",
-   "fecha": "2026-11-22T00:00Z",
-   "cves": [
-    "CVE-2026-86973",
-    "CVE-2026-86974",
-    "CVE-2026-86985",
-    "CVE-2026-86986",
-    "CVE-2026-112615",
-    "CVE-2026-112623",
-    "CVE-2026-112626",
-    "CVE-2026-112637",
-    "CVE-2026-112639",
-    "CVE-2026-112640",
-    "CVE-2026-112651",
-    "CVE-2026-112653"
-   ],
-   "cves_total": 24,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0049,
    "exploit_publico": false,
    "exploitdb": null
   }

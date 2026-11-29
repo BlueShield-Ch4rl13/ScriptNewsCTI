@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-11-28 19:38",
+ "generado_utc": "2026-11-29 02:00",
  "ventana_dias": 7,
  "fuentes": {
   "nvd": "ok",
@@ -10,8 +10,8 @@
   "github_advisories": "ok"
  },
  "resumen": {
-  "cves": 3007,
-  "criticos": 227,
+  "cves": 3017,
+  "criticos": 230,
   "explotados": 4,
   "urgentes": 90,
   "epss_10": 2,
@@ -19,13 +19,13 @@
   "por_prioridad": {
    "explotada": 4,
    "urgente": 90,
-   "alta": 1315,
-   "media": 1293,
-   "baja": 305
+   "alta": 1320,
+   "media": 1299,
+   "baja": 304
   },
-  "paquetes_maliciosos": 487,
+  "paquetes_maliciosos": 482,
   "exploit_publico": 0,
-  "poc_github": 326,
+  "poc_github": 327,
   "ransomware": 0,
   "dia_cero": 3
  },
@@ -86,20 +86,20 @@
     {
      "fuente": "seguinfo",
      "nombre": "Segu-Info",
+     "enlace": "http://blog.segu-info.com.ar/2026/11/vulnerabilidades-criticas-en-drupal.html"
+    },
+    {
+     "fuente": "seguinfo",
+     "nombre": "Segu-Info",
      "enlace": "http://blog.segu-info.com.ar/2026/11/vulnerabilidad-critica-en-drupal.html"
     },
     {
      "fuente": "thehackernews",
      "nombre": "The Hacker News",
      "enlace": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html"
-    },
-    {
-     "fuente": "thehackernews",
-     "nombre": "The Hacker News",
-     "enlace": "https://thehackernews.com/2026/11/drupal-fail2install-exploit-details.html"
     }
    ],
-   "avisos_total": 4
+   "avisos_total": 5
   },
   {
    "cve": "CVE-2026-136716",
@@ -126,20 +126,20 @@
     {
      "fuente": "seguinfo",
      "nombre": "Segu-Info",
+     "enlace": "http://blog.segu-info.com.ar/2026/11/vulnerabilidades-criticas-en-drupal.html"
+    },
+    {
+     "fuente": "seguinfo",
+     "nombre": "Segu-Info",
      "enlace": "http://blog.segu-info.com.ar/2026/11/vulnerabilidad-critica-en-drupal.html"
     },
     {
      "fuente": "cisa",
      "nombre": "CISA",
      "enlace": "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog"
-    },
-    {
-     "fuente": "incibe",
-     "nombre": "INCIBE-CERT",
-     "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/omision-del-control-de-acceso-en-drupal"
     }
    ],
-   "avisos_total": 5
+   "avisos_total": 6
   },
   {
    "cve": "CVE-2026-134624",
@@ -1807,7 +1807,7 @@
    "cwe": [
     "CWE-20"
    ],
-   "estado_nvd": "Analyzed",
+   "estado_nvd": "Modified",
    "exploit_publico": "github",
    "exploitdb": null,
    "ransomware": false,
@@ -2642,31 +2642,6 @@
    "avisos_total": 0
   },
   {
-   "cve": "CVE-2026-134544",
-   "publicado": "2026-11-22",
-   "prioridad": "alta",
-   "cvss": 2.0,
-   "gravedad": "low",
-   "epss": 0.02124,
-   "epss_percentil": 0.82593,
-   "kev": false,
-   "categoria": "otros",
-   "fabricante": "",
-   "cwe": [
-    "CWE-77",
-    "CWE-78"
-   ],
-   "estado_nvd": "Deferred",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "poc",
-   "descripcion": "A vulnerability has been found in jprocms up to 1.7.7. Affected by this vulnerability is the function validateParam of the component Expression Language Handler. The manipulation leads to os command injection. The attack may be initiated remotely. The exploit has been disclosed t…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
    "cve": "CVE-2026-135790",
    "publicado": "2026-11-24",
    "prioridad": "alta",
@@ -2736,31 +2711,6 @@
    "dia_cero": false,
    "explotacion_ssvc": "none",
    "descripcion": "Dell Secure Connect Gateway (SCG) Virtual Edition, versions prior to 5.36.00.16, contains an Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection') vulnerability. An attacker with local access to the appliance could potentially exploit this vul…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
-   "cve": "CVE-2026-134543",
-   "publicado": "2026-11-22",
-   "prioridad": "alta",
-   "cvss": 2.1,
-   "gravedad": "low",
-   "epss": 0.0184,
-   "epss_percentil": 0.79547,
-   "kev": false,
-   "categoria": "otros",
-   "fabricante": "",
-   "cwe": [
-    "CWE-77",
-    "CWE-78"
-   ],
-   "estado_nvd": "Deferred",
-   "exploit_publico": "github",
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "poc",
-   "descripcion": "A flaw has been found in jprocms up to 1.7.7. Affected is the function StrUtil.format of the component Database Backup Module. Executing a manipulation of the argument host/port/username/password/dbName can lead to os command injection. The attack can be launched remotely. The ex…",
    "avisos": [],
    "avisos_total": 0
   },
@@ -5636,30 +5586,6 @@
    "dia_cero": false,
    "explotacion_ssvc": "none",
    "descripcion": "Improper neutralization of input during web page generation ('cross-site scripting') in Azure Portal allows an unauthorized attacker to perform spoofing over a network.",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
-   "cve": "CVE-2026-134540",
-   "publicado": "2026-11-21",
-   "prioridad": "alta",
-   "cvss": 5.5,
-   "gravedad": "medium",
-   "epss": 0.00882,
-   "epss_percentil": 0.57006,
-   "kev": false,
-   "categoria": "otros",
-   "fabricante": "",
-   "cwe": [
-    "CWE-20"
-   ],
-   "estado_nvd": "Awaiting Analysis",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "poc",
-   "descripcion": "A security vulnerability has been detected in ggml-org llama.cpp 0.7.0-dev. This affects the function common_sampler_init of the file common/sampling.cpp of the component llama-server. Such manipulation of the argument grammar_triggers[].type leads to improper input validation. I…",
    "avisos": [],
    "avisos_total": 0
   },
@@ -14649,6 +14575,78 @@
    "descripcion": "A catalog zone update introducing a new zone which already exists, but in a different backend than the one storing the catalog zone, will cause a duplicate zone to be created in that backend, and (depending on the backend load order) may completely hide the existing zone.",
    "avisos": [],
    "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-137496",
+   "publicado": "2026-11-26",
+   "prioridad": "alta",
+   "cvss": 7.6,
+   "gravedad": "high",
+   "epss": 0.00575,
+   "epss_percentil": 0.41423,
+   "kev": false,
+   "categoria": "otros",
+   "fabricante": "",
+   "cwe": [
+    "CWE-1336"
+   ],
+   "estado_nvd": "Received",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": null,
+   "descripcion": "Budibase before 4.0.0 contains a server-side template injection vulnerability that allows authenticated users with table read permission to execute JavaScript by injecting Handlebars js helpers into row search query values. Attackers can submit base64-encoded JavaScript through t…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-135160",
+   "publicado": "2026-11-23",
+   "prioridad": "alta",
+   "cvss": 7.1,
+   "gravedad": "high",
+   "epss": 0.00575,
+   "epss_percentil": 0.41423,
+   "kev": false,
+   "categoria": "otros",
+   "fabricante": "",
+   "cwe": [
+    "CWE-863"
+   ],
+   "estado_nvd": "Received",
+   "exploit_publico": "github",
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "Medplum server 5.1.4 before 5.1.42 contains an incorrect authorization vulnerability in the Binary $presigned-url operation that allows non-admin project members to overwrite other projects' Binary content. Attackers in a project linked to another project can request a signed upl…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-134896",
+   "publicado": "2026-11-24",
+   "prioridad": "alta",
+   "cvss": 8.4,
+   "gravedad": "high",
+   "epss": 0.00574,
+   "epss_percentil": 0.41359,
+   "kev": false,
+   "categoria": "red",
+   "fabricante": "Openvpn",
+   "cwe": [
+    "CWE-78"
+   ],
+   "estado_nvd": "Deferred",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "An improper input validation vulnerability in the OpenVPN client configuration import feature of ADM allows authenticated administrative users to execute arbitrary operating system commands via a crafted .ovpn profile. Affected products and versions include: from ADM 4.1.0 throug…",
+   "avisos": [],
+   "avisos_total": 0
   }
  ],
  "cves_publicados": 600,
@@ -14665,13 +14663,24 @@
     "explotados": [],
     "explotados_total": 0
    },
-   "maliciosos": 433,
+   "maliciosos": 431,
    "maliciosos_mas": false,
    "avisos": 5,
    "avisos_mas": false,
    "criticos": 3,
    "altos": 0,
    "ejemplos_maliciosos": [
+    {
+     "ghsa": "GHSA-7mj6-995p-927j",
+     "cve": null,
+     "paquete": "lilith-skill",
+     "resumen": "Malware in lilith-skill",
+     "gravedad": "critical",
+     "cvss": null,
+     "epss": null,
+     "corregido_en": null,
+     "publicado": "2026-11-28"
+    },
     {
      "ghsa": "GHSA-m84r-3742-mc89",
      "cve": null,
@@ -14715,17 +14724,6 @@
      "epss": null,
      "corregido_en": null,
      "publicado": "2026-11-27"
-    },
-    {
-     "ghsa": "GHSA-4pm6-4j84-374v",
-     "cve": null,
-     "paquete": "@veryflore/discord",
-     "resumen": "Malware in @veryflore/discord",
-     "gravedad": "critical",
-     "cvss": null,
-     "epss": null,
-     "corregido_en": null,
-     "publicado": "2026-11-27"
     }
    ],
    "ejemplos_graves": [
@@ -14736,7 +14734,7 @@
      "resumen": "Xen Orchestra: Empty-object login token",
      "gravedad": "critical",
      "cvss": 9.8,
-     "epss": 0.31768,
+     "epss": 0.33324,
      "corregido_en": null,
      "publicado": "2026-11-23"
     },
@@ -14777,7 +14775,7 @@
     "explotados": [],
     "explotados_total": 0
    },
-   "maliciosos": 35,
+   "maliciosos": 32,
    "maliciosos_mas": false,
    "avisos": 1,
    "avisos_mas": false,
@@ -15236,9 +15234,9 @@
    "categoria": "web",
    "nombre": "Aplicaciones web y CMS",
    "estado": "explotacion_activa",
-   "cves": 974,
+   "cves": 977,
    "criticos": 43,
-   "altos": 319,
+   "altos": 325,
    "urgentes": 13,
    "epss_max": 0.1398,
    "fabricantes": [
@@ -15369,17 +15367,9 @@
      "nombre": "IBM Aspera Faspex Incorrect Authorization Vulnerability",
      "anadido": "2026-11-09",
      "ransomware": false
-    },
-    {
-     "cve": "CVE-2026-97229",
-     "fabricante": "GitLab",
-     "producto": "Community Edition and Enterprise Edition",
-     "nombre": "GitLab Community Edition and Enterprise Edition Integer Overflow or Wraparound Vulnerability",
-     "anadido": "2026-10-29",
-     "ransomware": false
     }
    ],
-   "kev_recientes_total": 5,
+   "kev_recientes_total": 4,
    "destacados": [
     {
      "cve": "CVE-2026-123266",
@@ -15793,7 +15783,7 @@
      "ransomware": false
     }
    ],
-   "kev_recientes_total": 10,
+   "kev_recientes_total": 9,
    "destacados": [
     {
      "cve": "CVE-2026-134896",
@@ -15822,9 +15812,9 @@
    "categoria": "otros",
    "nombre": "Otros",
    "estado": "explotacion_activa",
-   "cves": 1267,
+   "cves": 1271,
    "criticos": 79,
-   "altos": 458,
+   "altos": 462,
    "urgentes": 37,
    "epss_max": 0.0362,
    "fabricantes": [
@@ -15919,14 +15909,14 @@
    "categoria": "iot",
    "nombre": "Routers domésticos, IoT y cámaras",
    "estado": "riesgo_alto",
-   "cves": 26,
-   "criticos": 13,
-   "altos": 6,
+   "cves": 30,
+   "criticos": 16,
+   "altos": 7,
    "urgentes": 12,
    "epss_max": 0.0364,
    "fabricantes": [
-    "D-Link",
     "Tenda",
+    "D-Link",
     "Trendnet",
     "TOTOLINK"
    ],
@@ -16082,7 +16072,7 @@
    "categoria": "ia",
    "nombre": "IA y agentes (LLM · MCP)",
    "estado": "riesgo_alto",
-   "cves": 27,
+   "cves": 26,
    "criticos": 2,
    "altos": 15,
    "urgentes": 1,
