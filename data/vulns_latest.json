@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-11-29 02:00",
+ "generado_utc": "2026-11-29 11:32",
  "ventana_dias": 7,
  "fuentes": {
   "nvd": "ok",
@@ -10,22 +10,22 @@
   "github_advisories": "ok"
  },
  "resumen": {
-  "cves": 3017,
-  "criticos": 230,
+  "cves": 2970,
+  "criticos": 234,
   "explotados": 4,
   "urgentes": 90,
   "epss_10": 2,
-  "sin_puntuar": 176,
+  "sin_puntuar": 166,
   "por_prioridad": {
    "explotada": 4,
    "urgente": 90,
-   "alta": 1320,
-   "media": 1299,
-   "baja": 304
+   "alta": 1270,
+   "media": 1311,
+   "baja": 295
   },
   "paquetes_maliciosos": 482,
   "exploit_publico": 0,
-  "poc_github": 327,
+  "poc_github": 322,
   "ransomware": 0,
   "dia_cero": 3
  },
@@ -3343,30 +3343,6 @@
    "avisos_total": 0
   },
   {
-   "cve": "CVE-2026-131720",
-   "publicado": "2026-11-22",
-   "prioridad": "alta",
-   "cvss": 7.5,
-   "gravedad": "high",
-   "epss": 0.01362,
-   "epss_percentil": 0.71931,
-   "kev": false,
-   "categoria": "web",
-   "fabricante": "WordPress (plugins)",
-   "cwe": [
-    "CWE-201"
-   ],
-   "estado_nvd": "Deferred",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": null,
-   "descripcion": "Insertion of Sensitive Information Into Sent Data vulnerability in Liquid Web / StellarWP BookIt bookit allows Retrieve Embedded Sensitive Data.This issue affects BookIt: from n/a through 2.6.0.8.",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
    "cve": "CVE-2026-131817",
    "publicado": "2026-11-25",
    "prioridad": "alta",
@@ -6396,30 +6372,6 @@
    "dia_cero": false,
    "explotacion_ssvc": "none",
    "descripcion": "An arbitrary file creation and truncation vulnerability exists in the File Explorer of ADM. An authenticated low-privileged user can upload a file with crafted path components containing quote and redirection characters. When music.cgi processes the entry for audio playback opera…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
-   "cve": "CVE-2026-134656",
-   "publicado": "2026-11-22",
-   "prioridad": "alta",
-   "cvss": 5.3,
-   "gravedad": "medium",
-   "epss": 0.00839,
-   "epss_percentil": 0.5518,
-   "kev": false,
-   "categoria": "otros",
-   "fabricante": "",
-   "cwe": [
-    "CWE-772"
-   ],
-   "estado_nvd": "Received",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "poc",
-   "descripcion": "OpenAirInterface CN5G SMF through 2.2.2 contains a missing resource release vulnerability in handle_pdu_session_release_sm_context_request() that fails to delete N7 SM policy associations at the PCF. Authenticated UEs can repeatedly establish and release PDU sessions through the …",
    "avisos": [],
    "avisos_total": 0
   },
@@ -14647,6 +14599,54 @@
    "descripcion": "An improper input validation vulnerability in the OpenVPN client configuration import feature of ADM allows authenticated administrative users to execute arbitrary operating system commands via a crafted .ovpn profile. Affected products and versions include: from ADM 4.1.0 throug…",
    "avisos": [],
    "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-130166",
+   "publicado": "2026-11-23",
+   "prioridad": "alta",
+   "cvss": 7.7,
+   "gravedad": "high",
+   "epss": 0.00573,
+   "epss_percentil": 0.41245,
+   "kev": false,
+   "categoria": "oss",
+   "fabricante": "Código abierto (GitHub)",
+   "cwe": [
+    "CWE-287"
+   ],
+   "estado_nvd": "Deferred",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "n8n is an open source workflow automation platform. Prior to 1.123.90 and 2.14.0, the invitation acceptance endpoint accepts inviter and invitee user IDs without a signed invitation token, allowing any preexisting member to take over a pending new user account. A member with perm…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-103786",
+   "publicado": "2026-11-23",
+   "prioridad": "alta",
+   "cvss": 7.5,
+   "gravedad": "high",
+   "epss": 0.00573,
+   "epss_percentil": 0.41311,
+   "kev": false,
+   "categoria": "otros",
+   "fabricante": "",
+   "cwe": [
+    "CWE-476"
+   ],
+   "estado_nvd": "Awaiting Analysis",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "Dell Enterprise Sonic Distribution, versions prior to 4.6.1, contains a null pointer dereference vulnerability. An unauthenticated remote attacker with adjacent network access could potentially exploit this vulnerability, leading to a denial of service condition.",
+   "avisos": [],
+   "avisos_total": 0
   }
  ],
  "cves_publicados": 600,
@@ -15234,9 +15234,9 @@
    "categoria": "web",
    "nombre": "Aplicaciones web y CMS",
    "estado": "explotacion_activa",
-   "cves": 977,
+   "cves": 949,
    "criticos": 43,
-   "altos": 325,
+   "altos": 315,
    "urgentes": 13,
    "epss_max": 0.1398,
    "fabricantes": [
@@ -15412,9 +15412,9 @@
    "categoria": "microsoft",
    "nombre": "Windows y Microsoft",
    "estado": "explotacion_activa",
-   "cves": 35,
+   "cves": 36,
    "criticos": 15,
-   "altos": 13,
+   "altos": 15,
    "urgentes": 9,
    "epss_max": 0.0175,
    "fabricantes": [
@@ -15475,7 +15475,7 @@
    "categoria": "virtualizacion",
    "nombre": "Virtualización y nube",
    "estado": "explotacion_activa",
-   "cves": 61,
+   "cves": 62,
    "criticos": 10,
    "altos": 19,
    "urgentes": 6,
@@ -15812,9 +15812,9 @@
    "categoria": "otros",
    "nombre": "Otros",
    "estado": "explotacion_activa",
-   "cves": 1271,
+   "cves": 1246,
    "criticos": 79,
-   "altos": 462,
+   "altos": 463,
    "urgentes": 37,
    "epss_max": 0.0362,
    "fabricantes": [
@@ -15909,14 +15909,14 @@
    "categoria": "iot",
    "nombre": "Routers domésticos, IoT y cámaras",
    "estado": "riesgo_alto",
-   "cves": 30,
-   "criticos": 16,
-   "altos": 7,
+   "cves": 35,
+   "criticos": 20,
+   "altos": 8,
    "urgentes": 12,
    "epss_max": 0.0364,
    "fabricantes": [
-    "Tenda",
     "D-Link",
+    "Tenda",
     "Trendnet",
     "TOTOLINK"
    ],
@@ -16016,7 +16016,7 @@
    "categoria": "linux",
    "nombre": "Linux",
    "estado": "riesgo_alto",
-   "cves": 120,
+   "cves": 119,
    "criticos": 4,
    "altos": 38,
    "urgentes": 1,
