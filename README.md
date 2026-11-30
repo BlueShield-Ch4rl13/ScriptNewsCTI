@@ -223,37 +223,37 @@ python main.py
 ## 📊 Datos en vivo
 
 <!-- CTI:START -->
-**Última actualización:** 2026-11-29 20:02 UTC · **IOCs recolectados:** 3141 · **CVEs KEV recientes:** 27
+**Última actualización:** 2026-11-30 02:35 UTC · **IOCs recolectados:** 1729 · **CVEs KEV recientes:** 27
 
 ### Últimos IOCs (defangueados, máx. 25)
 
 | Score | Gravedad | IOC | Tipo | Amenaza | Fuente | Visto |
 |---|---|---|---|---|---|---|
+| 72 (alta) | alta | `103[.]153[.]68[.]126:21` | ip:port | Mirai | ThreatFox | 2026-11-30 01:24:09 UTC |
+| 71 (alta) | alta | `64[.]89[.]163[.]112:80` | ip:port | Mirai | ThreatFox | 2026-11-29 20:54:05 UTC |
+| 71 (alta) | media | `45[.]90[.]163[.]37:4545` | ip:port | Unknown malware | ThreatFox | 2026-11-29 20:34:23 UTC |
+| 71 (alta) | media | `161[.]248[.]87[.]37:8080` | ip:port | Unknown malware | ThreatFox | 2026-11-29 20:22:40 UTC |
+| 71 (alta) | media | `185[.]213[.]174[.]141:8786` | ip:port | Unknown malware | ThreatFox | 2026-11-29 20:22:22 UTC |
 | 71 (alta) | media | `180[.]165[.]28[.]32:51020` | ip:port | VShell | ThreatFox | 2026-11-29 09:43:53 UTC |
 | 71 (alta) | alta | `103[.]82[.]22[.]59:22` | ip:port | Mirai | ThreatFox | 2026-11-29 07:30:00 UTC |
-| 71 (alta) | alta | `82[.]200[.]235[.]132:22` | ip:port | Mirai | ThreatFox | 2026-11-29 07:29:59 UTC |
 | 71 (alta) | alta | `20[.]124[.]84[.]235:22` | ip:port | Mirai | ThreatFox | 2026-11-29 07:29:59 UTC |
+| 71 (alta) | alta | `82[.]200[.]235[.]132:22` | ip:port | Mirai | ThreatFox | 2026-11-29 07:29:59 UTC |
 | 71 (alta) | alta | `195[.]178[.]110[.]78:23` | ip:port | Mirai | ThreatFox | 2026-11-29 07:29:58 UTC |
 | 71 (alta) | alta | `179[.]43[.]139[.]58:22` | ip:port | Mirai | ThreatFox | 2026-11-29 07:29:55 UTC |
-| 71 (alta) | media | `43[.]131[.]46[.]206:443` | ip:port | Unknown malware | ThreatFox | 2026-11-28 20:21:26 UTC |
+| 71 (alta) | media | `77[.]239[.]124[.]16:80` | ip:port | Unknown malware | ThreatFox | 2026-11-29 07:29:41 UTC |
+| 68 (media) | media | `93[.]152[.]209[.]10:9898` | ip:port | Unknown malware | ThreatFox | 2026-11-29 20:20:06 UTC |
 | 67 (media) | alta | `101[.]59[.]79[.]119:49040` | ip:port | Mirai | ThreatFox | 2026-11-29 07:29:58 UTC |
+| 66 (media) | media | `d5db5782bc7194a26773dd757da5de9b3f4f5d0dc2771f89518745b1c29b1eec` | filehash-sha256 | Hajime | ThreatFox | 2026-11-30 02:01:24 UTC |
 | 65 (media) | alta | `196[.]251[.]102[.]69:4689` | ip:port | XWorm | ThreatFox | 2026-11-29 19:11:24 UTC |
-| 65 (media) | alta | `hxxps://goxlr[.]studio/download/goxlr-utility-1[.]6[.]2[.]zip` | url | Unknown Stealer | ThreatFox, URLhaus | 2026-11-29 18:56:32 UTC |
-| 65 (media) | alta | `hxxps://goxlr[.]studio/downloads/GoXLR-Utility[.]zip` | url | Unknown Stealer | ThreatFox, URLhaus | 2026-11-29 18:56:31 UTC |
-| 65 (media) | media | `hxxp://103[.]75[.]190[.]47:49152/?h=103[.]75[.]190[.]47&p=49152&t=ws&a=w64&stage=false` | url | VBREVSHELL | ThreatFox, URLhaus | 2026-11-29 17:13:22 UTC |
+| 64 (media) | alta | `902ff6c964c28a205128b1abbfc0afba4e66ec81a86b69fd72442270bbe8234d` | filehash-sha256 | Unknown Loader | ThreatFox | 2026-11-30 02:01:25 UTC |
 | 62 (media) | critica | `45[.]227[.]254[.]143:62150` | ip:port | Cobalt Strike | ThreatFox | 2026-11-29 13:45:58 UTC |
 | 62 (media) | media | `117[.]72[.]64[.]46:443` | ip:port | Unknown malware | ThreatFox | 2026-11-29 10:22:18 UTC |
+| 62 (media) | media | `189[.]105[.]117[.]21:8443` | ip:port | Unknown malware | ThreatFox | 2026-11-29 06:24:16 UTC |
+| 61 (media) | alta | `94[.]156[.]166[.]84:52290` | ip:port | Mirai | ThreatFox | 2026-11-29 21:38:40 UTC |
 | 61 (media) | media | `a63dad7ca8fda3d1dc7ce72f61af746f1bdebb86d8b1005644e36ab95652a62e` | filehash-sha256 | AMOS | ThreatFox | 2026-11-29 19:14:05 UTC |
-| 60 (media) | media | `bd853a26439446f16c7d467dd910104825dc35e9605c298375b34b238f33c795` | filehash-sha256 | AMOS | ThreatFox | 2026-11-29 19:15:01 UTC |
-| 60 (media) | media | `292382ba02c7943b3bfa696baa464cd84a751d7b1dd446a6736595bb6ee9fa25` | filehash-sha256 | AMOS | ThreatFox | 2026-11-29 19:12:49 UTC |
-| 60 (media) | media | `156[.]67[.]28[.]21:443` | ip:port | Unknown malware | ThreatFox | 2026-11-29 15:22:19 UTC |
-| 59 (media) | alta | `64[.]89[.]161[.]181:6606` | ip:port | AsyncRAT | ThreatFox | 2026-11-29 19:45:02 UTC |
-| 57 (media) | media | `194[.]164[.]61[.]18:56002` | ip:port | PureRAT | ThreatFox | 2026-11-29 19:44:21 UTC |
-| 57 (media) | media | `113[.]44[.]201[.]75:18080` | ip:port | Unknown malware | ThreatFox | 2026-11-29 19:05:07 UTC |
-| 57 (media) | critica | `107[.]173[.]226[.]190:8000` | ip:port | Sliver | ThreatFox | 2026-11-29 07:29:50 UTC |
-| 57 (media) | media | `43[.]129[.]86[.]63:8080` | ip:port | Unknown malware | ThreatFox | 2026-11-29 00:21:41 UTC |
-| 56 (media) | media | `172[.]232[.]114[.]205:3000` | ip:port | Jackskid | ThreatFox | 2026-11-29 19:37:15 UTC |
-| 56 (media) | alta | `8615035c81c0ea14c8a8f4b4b85e7fc1e3113942357179dd7b3ae22dafc48cb3` | filehash-sha256 | Stealc | ThreatFox | 2026-11-29 19:08:40 UTC |
+| 61 (media) | alta | `61[.]92[.]220[.]176:41471` | ip:port | Mirai | ThreatFox | 2026-11-29 07:29:44 UTC |
+| 60 (media) | media | `bdc756be5348b34547d85032ba8697a97b5e2369bf13b0f44c233d43d9563d5a` | filehash-sha256 | AMOS | ThreatFox | 2026-11-30 01:32:54 UTC |
+| 60 (media) | media | `cb6f9a560320b9d1b4ab9dc3e81af9bcc1d456b8c426bf18e0e807d32506ac1e` | filehash-sha256 | AMOS | ThreatFox | 2026-11-30 01:12:04 UTC |
 
 ### CVEs explotados activamente (CISA KEV, últimos 14 días)
 
@@ -287,9 +287,9 @@ python main.py
 
 ### Avisos de seguridad de los últimos 7 días
 
-**273** avisos de 26/26 fuentes (fabricantes, CERT, exploits y noticias) · **40** de algo que ya se explota · **7** de día cero · **21** sin parche
+**260** avisos de 26/26 fuentes (fabricantes, CERT, exploits y noticias) · **40** de algo que ya se explota · **7** de día cero · **21** sin parche
 
-**Lo más citado:** CVE-2026-136716 (5 fuentes, KEV) · CVE-2026-114938 (4 fuentes) · CVE-2026-131914 (4 fuentes, KEV) · CVE-2026-123007 (3 fuentes) · CVE-2026-111497 (3 fuentes, KEV) · CVE-2026-123633 (3 fuentes) · CVE-2026-132165 (3 fuentes, KEV) · CVE-2026-123903 (3 fuentes)
+**Lo más citado:** CVE-2026-136716 (5 fuentes, KEV) · CVE-2026-131914 (4 fuentes, KEV) · CVE-2026-123007 (3 fuentes) · CVE-2026-111497 (3 fuentes, KEV) · CVE-2026-123633 (3 fuentes) · CVE-2026-132165 (3 fuentes, KEV) · CVE-2026-114938 (3 fuentes) · CVE-2026-123903 (3 fuentes)
 
 | Fecha | Fuente | Aviso | Señales |
 |---|---|---|---|
@@ -321,7 +321,7 @@ python main.py
 
 ### Vulnerabilidades de los últimos 7 días
 
-**2990** CVE publicados · **3** ya explotados · **97** urgentes · **246** con CVSS ≥ 9 · **484** paquetes maliciosos en los registros · **0** con exploit en Exploit-DB · **2** explotados desde el primer día
+**2980** CVE publicados · **3** ya explotados · **96** urgentes · **250** con CVSS ≥ 9 · **475** paquetes maliciosos en los registros · **0** con exploit en Exploit-DB · **2** explotados desde el primer día
 
 Prioridad: *explotada* (CISA KEV o SSVC «active») > *urgente* (EPSS ≥ 10 %, o CVSS ≥ 9 con EPSS ≥ 1 % o prueba de concepto) > *alta* (CVSS ≥ 7, percentil EPSS ≥ 90 o PoC). Un exploit de Exploit-DB cuenta como prueba de concepto.
 
@@ -357,8 +357,8 @@ Prioridad: *explotada* (CISA KEV o SSVC «active») > *urgente* (EPSS ≥ 10 %, 
 
 | Lenguaje | Estado | Paquetes maliciosos | Avisos críticos / altos |
 |---|---|---|---|
-| JavaScript / TypeScript (npm) | 🔴 paquetes maliciosos | 432 | 3 / 0 |
-| Python (PyPI) | 🔴 paquetes maliciosos | 33 | 0 / 1 |
+| JavaScript / TypeScript (npm) | 🔴 paquetes maliciosos | 424 | 3 / 0 |
+| Python (PyPI) | 🔴 paquetes maliciosos | 32 | 0 / 1 |
 | Java / Kotlin (Maven) | 🟡 avisos altos | 0 | 0 / 3 |
 | .NET (C#) (NuGet) | 🟢 sin alertas | 0 | 0 / 0 |
 | PHP (Packagist) | 🟠 avisos críticos | 0 | 2 / 4 |
@@ -374,19 +374,19 @@ Prioridad: *explotada* (CISA KEV o SSVC «active») > *urgente* (EPSS ≥ 10 %, 
 
 | Sistema | Estado | CVE nuevos | CVSS ≥ 9 | En KEV (30 días) |
 |---|---|---|---|---|
-| Aplicaciones web y CMS | 🔴 explotación activa | 930 | 42 | 4 |
-| Software empresarial | 🔴 explotación activa | 235 | 30 | 4 |
-| Windows y Microsoft | 🔴 explotación activa | 37 | 15 | 1 |
-| Virtualización y nube | 🔴 explotación activa | 62 | 10 | 2 |
+| Aplicaciones web y CMS | 🔴 explotación activa | 917 | 43 | 4 |
+| Software empresarial | 🔴 explotación activa | 234 | 30 | 4 |
+| Windows y Microsoft | 🔴 explotación activa | 34 | 15 | 1 |
+| Virtualización y nube | 🔴 explotación activa | 61 | 10 | 2 |
 | Navegadores | 🔴 explotación activa | 123 | 20 | 1 |
-| Servidores y servicios | 🔴 explotación activa | 61 | 2 | 1 |
+| Servidores y servicios | 🔴 explotación activa | 62 | 2 | 1 |
 | Apple (macOS · iOS) | 🔴 explotación activa | 4 | 0 | 1 |
-| Red, VPN y firewalls | 🔴 explotación activa | 3 | 0 | 9 |
-| Otros | 🔴 explotación activa | 1265 | 81 | 21 |
-| Routers domésticos, IoT y cámaras | 🟠 riesgo alto | 52 | 31 | 0 |
+| Red, VPN y firewalls | 🔴 explotación activa | 3 | 0 | 7 |
+| Otros | 🔴 explotación activa | 1269 | 79 | 21 |
+| Routers domésticos, IoT y cámaras | 🟠 riesgo alto | 57 | 36 | 0 |
 | Librerías de código abierto | 🟠 riesgo alto | 61 | 8 | 0 |
 | Linux | 🟠 riesgo alto | 118 | 4 | 0 |
-| IA y agentes (LLM · MCP) | 🟠 riesgo alto | 26 | 2 | 0 |
+| IA y agentes (LLM · MCP) | 🟠 riesgo alto | 24 | 2 | 0 |
 | Industrial (OT · ICS) | 🟠 riesgo alto | 6 | 1 | 0 |
 | Android | 🟢 vigilar | 7 | 0 | 0 |
 <!-- CTI:END -->
