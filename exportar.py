@@ -99,7 +99,19 @@ TIPOS_MISP = {
     "filehash-sha256": ("sha256", "Payload delivery"),
 }
 MAX_ATRIBUTOS = 6000
+# to_ids en MISP quiere decir "listo para que un IDS o un bloqueo lo use sin que
+# lo mire nadie". Un hash no da falsos positivos por coincidencia: basta el score
+# medio. Una IP, un dominio o una URL de una sola fuente pueden ser un hosting
+# compartido o una web legitima comprometida, y sin una segunda fuente ni
+# AbuseIPDB ni VirusTotal su score no pasa de 55: el 60 pide esa confirmacion.
+# Antes era score >= 50 para todo, y salia to_ids casi todo lo de ThreatFox.
+UMBRAL_IDS_HASH, UMBRAL_IDS_RED = 50, 60
 UUID_RE = re.compile(r"^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}\.json$")
+
+
+def para_ids(ioc: dict) -> bool:
+    hash_ = (ioc.get("type") or "").lower().startswith("filehash")
+    return (ioc.get("score") or 0) >= (UMBRAL_IDS_HASH if hash_ else UMBRAL_IDS_RED)
 
 
 def atributo_misp(ioc: dict, evento: str, ts: int) -> dict | None:
@@ -116,7 +128,7 @@ def atributo_misp(ioc: dict, evento: str, ts: int) -> dict | None:
     comentario = f"{ioc.get('threat') or 'desconocida'} · score {ioc.get('score')} ({ioc.get('level')}) · " \
                  f"gravedad {ioc.get('severity')} · {fuentes}"
     return {"uuid": str(uuid.uuid5(uuid.UUID(evento), f"{tipo[0]}|{valor}")), "type": tipo[0], "category": tipo[1],
-            "to_ids": (ioc.get("score") or 0) >= 50, "value": valor, "comment": comentario[:250],
+            "to_ids": para_ids(ioc), "value": valor, "comment": comentario[:250],
             "timestamp": str(ts), "distribution": "5", "disable_correlation": False}
 
 
