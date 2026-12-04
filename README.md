@@ -135,7 +135,7 @@ Cada IOC recibe un score de 0 a 100 combinando señales del propio feed y valida
 
 Sin claves de VirusTotal ni AbuseIPDB, el score refleja sobre todo la fuente y la confianza que da el propio feed, así que la mayoría de los IOCs quedan en la franja 40-59: la diferencia real la ponen las validaciones externas.
 
-Antes de fusionar, cada indicador se normaliza: `1.2.3.4` y `1.2.3.4:443` cuentan como el mismo (y suman la bonificación multi-fuente), los tipos se unifican (`sha256_hash` y `FileHash-SHA256` → `filehash-sha256`), los CVE salen de la lista de IOCs (van en la lista KEV), los dominios de grandes proveedores (google.com, microsoft.com…) se descartan y los PTR de máquinas de Google Cloud se convierten en su IP.
+Antes de fusionar, cada indicador se normaliza: `1.2.3.4` y `1.2.3.4:443` cuentan como el mismo (y suman la bonificación multi-fuente), los tipos se unifican (`sha256_hash` y `FileHash-SHA256` → `filehash-sha256`), los CVE salen de la lista de IOCs (van en la lista KEV), los dominios de grandes proveedores (google.com, microsoft.com…) se descartan, también las IP que no son públicas (privadas, CGNAT, documentación, multicast) y los nombres reservados (`example.com`, `.test`, `.local`…), en el propio indicador o en el host de una URL, y los PTR de máquinas de Google Cloud se convierten en su IP.
 
 Niveles: **alta** ≥70 · **media** 40–69 · **baja** <40.
 
