@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-04 22:29",
+ "generado_utc": "2026-12-05 05:51",
  "ventana_dias": 7,
  "tipos": {
   "fabricante": "Fabricantes",
@@ -14,8 +14,9 @@
    "tipo": "cert",
    "idioma": "es",
    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/feed",
-   "estado": "ok",
-   "avisos": 12
+   "estado": "error",
+   "avisos": 12,
+   "detalle": "ConnectionError: HTTPSConnectionPool(host='www.incibe.es', port=443): Read timed out."
   },
   {
    "id": "incibe_sci",
@@ -160,7 +161,7 @@
    "idioma": "en",
    "url": "https://www.debian.org/security/dsa-long",
    "estado": "ok",
-   "avisos": 15
+   "avisos": 16
   },
   {
    "id": "zdi",
@@ -245,9 +246,9 @@
   }
  ],
  "resumen": {
-  "avisos": 221,
+  "avisos": 222,
   "por_tipo": {
-   "fabricante": 77,
+   "fabricante": 78,
    "noticia": 47,
    "cert": 74,
    "exploit": 23
@@ -258,7 +259,7 @@
   "criticos": 38,
   "exploit_publico": 4,
   "cves_citados": 308,
-  "fuentes_ok": 25,
+  "fuentes_ok": 24,
   "fuentes_total": 26
  },
  "mas_citados": [
@@ -1011,6 +1012,25 @@
    "fuente": "cert_fr_avis",
    "titulo": "Multiples vulnérabilités dans les produits IBM (04 décembre 2026)",
    "enlace": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1680/",
+   "fecha": "2026-12-04T00:00Z",
+   "cves": [],
+   "cves_total": 0,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "debian",
+   "titulo": "DSA-6683-1 rtpengine - security update",
+   "enlace": "https://lists.debian.org/debian-security-announce/2026/msg00605.html",
    "fecha": "2026-12-04T00:00Z",
    "cves": [],
    "cves_total": 0,

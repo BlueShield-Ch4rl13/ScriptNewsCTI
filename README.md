@@ -223,7 +223,7 @@ python main.py
 ## 📊 Datos en vivo
 
 <!-- CTI:START -->
-**Última actualización:** 2026-12-04 22:29 UTC · **IOCs recolectados:** 4258 · **CVEs KEV recientes:** 28
+**Última actualización:** 2026-12-05 05:51 UTC · **IOCs recolectados:** 4052 · **CVEs KEV recientes:** 24
 
 ### Últimos IOCs (defangueados, máx. 25)
 
@@ -283,11 +283,10 @@ python main.py
 | CVE-2026-132165 | Drupal Core | 2026-11-24 | Unknown |
 | CVE-2026-133968 | Project MONAI MONAI Label | 2026-11-23 | Unknown |
 | CVE-2026-134624 | N-able MailAssure | 2026-11-23 | Unknown |
-| CVE-2026-129448 | Apache Roller | 2026-11-20 | Unknown |
 
 ### Avisos de seguridad de los últimos 7 días
 
-**221** avisos de 25/26 fuentes (fabricantes, CERT, exploits y noticias) · **27** de algo que ya se explota · **1** de día cero · **8** sin parche
+**222** avisos de 24/26 fuentes (fabricantes, CERT, exploits y noticias) · **27** de algo que ya se explota · **1** de día cero · **8** sin parche
 
 **Lo más citado:** CVE-2026-114938 (4 fuentes) · CVE-2026-125812 (3 fuentes) · CVE-2026-136858 (3 fuentes) · CVE-2026-139934 (3 fuentes, KEV) · CVE-2026-111497 (2 fuentes, KEV) · CVE-2026-125130 (2 fuentes) · CVE-2026-128050 (2 fuentes) · CVE-2026-128061 (2 fuentes)
 
@@ -321,7 +320,7 @@ python main.py
 
 ### Vulnerabilidades de los últimos 7 días
 
-**5089** CVE publicados · **6** ya explotados · **102** urgentes · **277** con CVSS ≥ 9 · **570** paquetes maliciosos en los registros · **0** con exploit en Exploit-DB · **4** explotados desde el primer día
+**5206** CVE publicados · **6** ya explotados · **102** urgentes · **277** con CVSS ≥ 9 · **494** paquetes maliciosos en los registros · **0** con exploit en Exploit-DB · **4** explotados desde el primer día
 
 Prioridad: *explotada* (CISA KEV o SSVC «active») > *urgente* (EPSS ≥ 10 %, o CVSS ≥ 9 con EPSS ≥ 1 % o prueba de concepto) > *alta* (CVSS ≥ 7, percentil EPSS ≥ 90 o PoC). Un exploit de Exploit-DB cuenta como prueba de concepto.
 
@@ -357,14 +356,14 @@ Prioridad: *explotada* (CISA KEV o SSVC «active») > *urgente* (EPSS ≥ 10 %, 
 
 | Lenguaje | Estado | Paquetes maliciosos | Avisos críticos / altos |
 |---|---|---|---|
-| JavaScript / TypeScript (npm) | 🔴 paquetes maliciosos | 501 | 2 / 55 |
-| Python (PyPI) | 🔴 paquetes maliciosos | 50 | 2 / 13 |
+| JavaScript / TypeScript (npm) | 🔴 paquetes maliciosos | 438 | 2 / 56 |
+| Python (PyPI) | 🔴 paquetes maliciosos | 39 | 2 / 13 |
 | Java / Kotlin (Maven) | 🟡 avisos altos | 0 | 0 / 4 |
 | .NET (C#) (NuGet) | 🔴 paquetes maliciosos | 4 | 0 / 0 |
 | PHP (Packagist) | 🟠 avisos críticos | 0 | 2 / 17 |
-| Go (Go modules) | 🔴 paquetes maliciosos | 1 | 5 / 14 |
+| Go (Go modules) | 🔴 paquetes maliciosos | 1 | 5 / 19 |
 | Rust (crates.io) | 🟡 avisos altos | 0 | 0 / 2 |
-| Ruby (RubyGems) | 🔴 paquetes maliciosos | 14 | 1 / 5 |
+| Ruby (RubyGems) | 🔴 paquetes maliciosos | 12 | 1 / 5 |
 | Erlang / Elixir (Hex) | 🟢 sin alertas | 0 | 0 / 0 |
 | Dart / Flutter (pub.dev) | 🟢 sin alertas | 0 | 0 / 0 |
 | Swift (SwiftPM) | 🟡 avisos altos | 0 | 0 / 2 |
@@ -374,19 +373,19 @@ Prioridad: *explotada* (CISA KEV o SSVC «active») > *urgente* (EPSS ≥ 10 %, 
 
 | Sistema | Estado | CVE nuevos | CVSS ≥ 9 | En KEV (30 días) |
 |---|---|---|---|---|
-| Aplicaciones web y CMS | 🔴 explotación activa | 692 | 42 | 5 |
-| Software empresarial | 🔴 explotación activa | 266 | 31 | 4 |
+| Aplicaciones web y CMS | 🔴 explotación activa | 737 | 43 | 5 |
+| Software empresarial | 🔴 explotación activa | 268 | 31 | 4 |
 | Red, VPN y firewalls | 🔴 explotación activa | 50 | 11 | 7 |
 | Windows y Microsoft | 🔴 explotación activa | 43 | 5 | 2 |
 | Servidores y servicios | 🔴 explotación activa | 13 | 1 | 1 |
 | Virtualización y nube | 🔴 explotación activa | 131 | 4 | 2 |
 | Navegadores | 🔴 explotación activa | 6 | 1 | 1 |
-| Apple (macOS · iOS) | 🔴 explotación activa | 4 | 0 | 1 |
-| Otros | 🔴 explotación activa | 1411 | 86 | 24 |
-| Routers domésticos, IoT y cámaras | 🟠 riesgo alto | 71 | 32 | 0 |
-| Linux | 🟠 riesgo alto | 1993 | 26 | 0 |
+| Otros | 🔴 explotación activa | 1419 | 86 | 24 |
+| Routers domésticos, IoT y cámaras | 🟠 riesgo alto | 70 | 31 | 0 |
+| Linux | 🟠 riesgo alto | 2057 | 26 | 0 |
 | Librerías de código abierto | 🟠 riesgo alto | 280 | 23 | 0 |
 | IA y agentes (LLM · MCP) | 🟠 riesgo alto | 30 | 4 | 0 |
-| Android | 🟠 riesgo alto | 92 | 9 | 0 |
+| Android | 🟠 riesgo alto | 91 | 9 | 0 |
 | Industrial (OT · ICS) | 🟠 riesgo alto | 7 | 2 | 0 |
+| Apple (macOS · iOS) | 🟢 vigilar | 4 | 0 | 0 |
 <!-- CTI:END -->
