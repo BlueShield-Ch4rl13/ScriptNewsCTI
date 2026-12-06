@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-05 23:55",
+ "generado_utc": "2026-12-06 05:29",
  "ventana_dias": 7,
  "fuentes": {
   "nvd": "ok",
@@ -10,22 +10,22 @@
   "github_advisories": "ok"
  },
  "resumen": {
-  "cves": 5615,
-  "criticos": 293,
+  "cves": 5692,
+  "criticos": 296,
   "explotados": 6,
-  "urgentes": 98,
+  "urgentes": 97,
   "epss_10": 3,
-  "sin_puntuar": 1758,
+  "sin_puntuar": 1763,
   "por_prioridad": {
    "explotada": 6,
-   "urgente": 98,
-   "alta": 2003,
-   "media": 1498,
-   "baja": 2010
+   "urgente": 97,
+   "alta": 2018,
+   "media": 1555,
+   "baja": 2016
   },
-  "paquetes_maliciosos": 496,
+  "paquetes_maliciosos": 494,
   "exploit_publico": 0,
-  "poc_github": 90,
+  "poc_github": 95,
   "ransomware": 0,
   "dia_cero": 4
  },
@@ -388,31 +388,6 @@
    "dia_cero": false,
    "explotacion_ssvc": "poc",
    "descripcion": "A vulnerability was determined in Tenda AX9 22.03.01.46. This issue affects the function system of the file /goform/setMacFilterCfg of the component Web Management Backend. Executing a manipulation of the argument macFilterType can lead to os command injection. It is possible to …",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
-   "cve": "CVE-2026-138165",
-   "publicado": "2026-11-29",
-   "prioridad": "urgente",
-   "cvss": 9.3,
-   "gravedad": "critical",
-   "epss": 0.02517,
-   "epss_percentil": 0.85349,
-   "kev": false,
-   "categoria": "iot",
-   "fabricante": "D-Link",
-   "cwe": [
-    "CWE-77",
-    "CWE-78"
-   ],
-   "estado_nvd": "Deferred",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "poc",
-   "descripcion": "A flaw has been found in D-Link R15 up to 1.22. Affected is an unknown function of the file /flupl/nodered of the component Upload Handler. Executing a manipulation of the argument filename can lead to os command injection. The attack may be performed from remote. The exploit has…",
    "avisos": [],
    "avisos_total": 0
   },
@@ -3049,31 +3024,6 @@
    "dia_cero": false,
    "explotacion_ssvc": "none",
    "descripcion": "A command injection vulnerability exists in the device's firmware update upload handler where commands embedded into the filename are executed by shell-invoked helpers. By crafting a filename that performs a two-stage fetch-and-execute, an attacker with Service-level access can d…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
-   "cve": "CVE-2026-138102",
-   "publicado": "2026-11-29",
-   "prioridad": "alta",
-   "cvss": 8.6,
-   "gravedad": "high",
-   "epss": 0.0217,
-   "epss_percentil": 0.82892,
-   "kev": false,
-   "categoria": "iot",
-   "fabricante": "D-Link",
-   "cwe": [
-    "CWE-77",
-    "CWE-78"
-   ],
-   "estado_nvd": "Deferred",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "poc",
-   "descripcion": "A security vulnerability has been detected in D-Link DIR-620S 4.0.2. This vulnerability affects unknown code of the file /usr/sbin/anweb of the component Diagnostic Handler. The manipulation of the argument I leads to os command injection. It is possible to initiate the attack re…",
    "avisos": [],
    "avisos_total": 0
   },
@@ -9079,7 +9029,7 @@
     "CWE-770"
    ],
    "estado_nvd": "Deferred",
-   "exploit_publico": null,
+   "exploit_publico": "github",
    "exploitdb": null,
    "ransomware": false,
    "dia_cero": false,
@@ -13990,31 +13940,6 @@
    "avisos_total": 0
   },
   {
-   "cve": "CVE-2026-138099",
-   "publicado": "2026-11-29",
-   "prioridad": "alta",
-   "cvss": 7.7,
-   "gravedad": "high",
-   "epss": 0.00667,
-   "epss_percentil": 0.53263,
-   "kev": false,
-   "categoria": "iot",
-   "fabricante": "Tenda",
-   "cwe": [
-    "CWE-119",
-    "CWE-787"
-   ],
-   "estado_nvd": "Deferred",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "poc",
-   "descripcion": "A vulnerability was identified in Tenda AC10U 1.18.6. Affected by this vulnerability is the function readUsb of the component ATE Service. Such manipulation leads to out-of-bounds write. The attack can be executed remotely. The exploit is publicly available and might be used.",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
    "cve": "CVE-2026-143034",
    "publicado": "2026-12-03",
    "prioridad": "alta",
@@ -14743,6 +14668,78 @@
    "descripcion": "Improper Authentication vulnerability in Apache Camel Netty HTTP component. This issue affects Apache Camel: from 4.0.0 before 4.18.6, from 4.19.0 before 4.22.3, from 4.23.0 before 4.24.0. In Apache Camel camel-netty-http, when NettyHttpSecurityConfiguration is configured on the …",
    "avisos": [],
    "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-109159",
+   "publicado": "2026-11-30",
+   "prioridad": "alta",
+   "cvss": 8.2,
+   "gravedad": "high",
+   "epss": 0.00649,
+   "epss_percentil": 0.52544,
+   "kev": false,
+   "categoria": "linux",
+   "fabricante": "Red Hat",
+   "cwe": [
+    "CWE-863"
+   ],
+   "estado_nvd": "Awaiting Analysis",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "A flaw was found in FreeIPA. A directory principal holding only the right to add new entries in the directory can create a Kerberos service principal configured for unconstrained delegation that remains fully functional regardless of its location in the directory tree, circumvent…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-142044",
+   "publicado": "2026-12-02",
+   "prioridad": "alta",
+   "cvss": 7.4,
+   "gravedad": "high",
+   "epss": 0.00649,
+   "epss_percentil": 0.52506,
+   "kev": false,
+   "categoria": "otros",
+   "fabricante": "",
+   "cwe": [
+    "CWE-303"
+   ],
+   "estado_nvd": "Deferred",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "In JetBrains Ktor before 3.6.2, 3.5.3, 3.4.4 authentication bypass was possible in LDAP authentication",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-93022",
+   "publicado": "2026-12-03",
+   "prioridad": "alta",
+   "cvss": 7.1,
+   "gravedad": "high",
+   "epss": 0.00649,
+   "epss_percentil": 0.52503,
+   "kev": false,
+   "categoria": "empresarial",
+   "fabricante": "Veeam",
+   "cwe": [
+    "CWE-73"
+   ],
+   "estado_nvd": "Awaiting Analysis",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": null,
+   "descripcion": "A vulnerability in Veeam Backup & Replication allows an authenticated low-privileged user, such as a user with the Backup Viewer role, to make the backup server authenticate to an attacker-controlled host, disclosing the NTLM hash of the server machine account. The archive checkp…",
+   "avisos": [],
+   "avisos_total": 0
   }
  ],
  "cves_publicados": 600,
@@ -14759,13 +14756,24 @@
     "explotados": [],
     "explotados_total": 0
    },
-   "maliciosos": 438,
+   "maliciosos": 436,
    "maliciosos_mas": false,
    "avisos": 85,
    "avisos_mas": false,
    "criticos": 2,
    "altos": 56,
    "ejemplos_maliciosos": [
+    {
+     "ghsa": "GHSA-3hpj-fmwf-fvvg",
+     "cve": null,
+     "paquete": "kairo-bail-f3",
+     "resumen": "Malware in kairo-bail-f3",
+     "gravedad": "critical",
+     "cvss": null,
+     "epss": null,
+     "corregido_en": null,
+     "publicado": "2026-12-06"
+    },
     {
      "ghsa": "GHSA-q257-385v-56jw",
      "cve": null,
@@ -14804,17 +14812,6 @@
      "cve": null,
      "paquete": "dowload_ebok_brave_by_adele_bellis_0387y",
      "resumen": "Malware in dowload_ebok_brave_by_adele_bellis_0387y",
-     "gravedad": "critical",
-     "cvss": null,
-     "epss": null,
-     "corregido_en": null,
-     "publicado": "2026-12-04"
-    },
-    {
-     "ghsa": "GHSA-gqqf-pf64-vhwx",
-     "cve": null,
-     "paquete": "dowload_ebok_quien_domina_el_mundo_by_noam_chomsky_vbwee",
-     "resumen": "Malware in dowload_ebok_quien_domina_el_mundo_by_noam_chomsky_vbwee",
      "gravedad": "critical",
      "cvss": null,
      "epss": null,
@@ -14986,7 +14983,7 @@
      "resumen": "Agenta: SQL injection in tracing full-text content filter",
      "gravedad": "high",
      "cvss": 7.7,
-     "epss": 0.00875,
+     "epss": 0.00876,
      "corregido_en": "0.122.5",
      "publicado": "2026-12-03"
     },
@@ -15183,6 +15180,17 @@
      "publicado": "2026-11-30"
     },
     {
+     "ghsa": "GHSA-c25c-x5r7-2v5m",
+     "cve": "CVE-2026-142610",
+     "paquete": "laravel/framework",
+     "resumen": "Laravel: Numeric validation can exhaust resources via extreme exponent input",
+     "gravedad": "high",
+     "cvss": 7.5,
+     "epss": 0.01084,
+     "corregido_en": "12.74.0",
+     "publicado": "2026-12-04"
+    },
+    {
      "ghsa": "GHSA-46f8-hgf3-9p6m",
      "cve": "CVE-2026-134023",
      "paquete": "tastyigniter/ti-ext-user",
@@ -15192,17 +15200,6 @@
      "epss": 0.00767,
      "corregido_en": "4.2.0",
      "publicado": "2026-11-30"
-    },
-    {
-     "ghsa": "GHSA-c25c-x5r7-2v5m",
-     "cve": "CVE-2026-142610",
-     "paquete": "laravel/framework",
-     "resumen": "Laravel: Numeric validation can exhaust resources via extreme exponent input",
-     "gravedad": "high",
-     "cvss": 7.5,
-     "epss": 0.00677,
-     "corregido_en": "12.74.0",
-     "publicado": "2026-12-04"
     },
     {
      "ghsa": "GHSA-h38r-xrmh-cwhr",
@@ -15340,25 +15337,25 @@
    "ejemplos_maliciosos": [],
    "ejemplos_graves": [
     {
-     "ghsa": "GHSA-395p-pj7r-jm42",
-     "cve": "CVE-2026-68538",
-     "paquete": "fulgur",
-     "resumen": "Fulgur is vulnerable to denial of service via unbounded CSS counters() expansion",
-     "gravedad": "high",
-     "cvss": 7.5,
-     "epss": 0.00638,
-     "corregido_en": "0.27.0",
-     "publicado": "2026-12-04"
-    },
-    {
      "ghsa": "GHSA-fc57-wfhg-7c2w",
      "cve": "CVE-2026-144412",
      "paquete": "gotatun",
      "resumen": "GotaTun: Oversized UDP datagram can stop default Windows Device reception",
      "gravedad": "high",
      "cvss": 7.5,
-     "epss": null,
+     "epss": 0.01133,
      "corregido_en": "0.10.0",
+     "publicado": "2026-12-04"
+    },
+    {
+     "ghsa": "GHSA-395p-pj7r-jm42",
+     "cve": "CVE-2026-68538",
+     "paquete": "fulgur",
+     "resumen": "Fulgur is vulnerable to denial of service via unbounded CSS counters() expansion",
+     "gravedad": "high",
+     "cvss": 7.5,
+     "epss": 0.00711,
+     "corregido_en": "0.27.0",
      "publicado": "2026-12-04"
     }
    ],
@@ -15588,9 +15585,9 @@
    "categoria": "web",
    "nombre": "Aplicaciones web y CMS",
    "estado": "explotacion_activa",
-   "cves": 1088,
+   "cves": 1102,
    "criticos": 57,
-   "altos": 300,
+   "altos": 305,
    "urgentes": 10,
    "epss_max": 0.069,
    "fabricantes": [
@@ -15871,9 +15868,9 @@
    "categoria": "microsoft",
    "nombre": "Windows y Microsoft",
    "estado": "explotacion_activa",
-   "cves": 43,
+   "cves": 44,
    "criticos": 5,
-   "altos": 17,
+   "altos": 18,
    "urgentes": 3,
    "epss_max": 0.015,
    "fabricantes": [
@@ -16007,15 +16004,15 @@
    "categoria": "virtualizacion",
    "nombre": "Virtualización y nube",
    "estado": "explotacion_activa",
-   "cves": 131,
+   "cves": 139,
    "criticos": 4,
-   "altos": 50,
+   "altos": 52,
    "urgentes": 0,
    "epss_max": 0.0134,
    "fabricantes": [
     "VMware",
-    "AWS",
     "Docker",
+    "AWS",
     "Kubernetes",
     "Xen"
    ],
@@ -16142,9 +16139,9 @@
    "categoria": "otros",
    "nombre": "Otros",
    "estado": "explotacion_activa",
-   "cves": 1468,
-   "criticos": 86,
-   "altos": 475,
+   "cves": 1520,
+   "criticos": 89,
+   "altos": 493,
    "urgentes": 22,
    "epss_max": 0.7119,
    "fabricantes": [
@@ -16239,10 +16236,10 @@
    "categoria": "iot",
    "nombre": "Routers domésticos, IoT y cámaras",
    "estado": "riesgo_alto",
-   "cves": 75,
-   "criticos": 33,
-   "altos": 30,
-   "urgentes": 26,
+   "cves": 72,
+   "criticos": 32,
+   "altos": 28,
+   "urgentes": 25,
    "epss_max": 0.0395,
    "fabricantes": [
     "D-Link",
@@ -16406,9 +16403,9 @@
    "categoria": "ia",
    "nombre": "IA y agentes (LLM · MCP)",
    "estado": "riesgo_alto",
-   "cves": 32,
-   "criticos": 4,
-   "altos": 9,
+   "cves": 37,
+   "criticos": 5,
+   "altos": 11,
    "urgentes": 1,
    "epss_max": 0.011,
    "fabricantes": [
