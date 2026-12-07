@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-07 00:02",
+ "generado_utc": "2026-12-07 05:54",
  "ventana_dias": 7,
  "tipos": {
   "fabricante": "Fabricantes",
@@ -150,7 +150,7 @@
    "idioma": "en",
    "url": "https://ubuntu.com/security/notices/rss.xml",
    "estado": "ok",
-   "avisos": 41
+   "avisos": 42
   },
   {
    "id": "debian",
@@ -222,7 +222,7 @@
    "idioma": "en",
    "url": "https://feeds.feedburner.com/TheHackersNews",
    "estado": "ok",
-   "avisos": 25
+   "avisos": 24
   },
   {
    "id": "bleeping",
@@ -246,17 +246,17 @@
  "resumen": {
   "avisos": 235,
   "por_tipo": {
-   "noticia": 49,
-   "fabricante": 95,
+   "fabricante": 96,
+   "noticia": 48,
    "cert": 68,
    "exploit": 23
   },
   "explotados": 29,
   "dia_cero": 1,
   "sin_parche": 8,
-  "criticos": 38,
-  "exploit_publico": 4,
-  "cves_citados": 328,
+  "criticos": 37,
+  "exploit_publico": 5,
+  "cves_citados": 337,
   "fuentes_ok": 26,
   "fuentes_total": 26
  },
@@ -413,6 +413,36 @@
   }
  ],
  "avisos": [
+  {
+   "fuente": "ubuntu",
+   "titulo": "USN-9528-1: Redis vulnerabilities",
+   "enlace": "https://ubuntu.com/security/notices/USN-9528-1",
+   "fecha": "2026-12-07T01:15Z",
+   "cves": [
+    "CVE-2025-21605",
+    "CVE-2025-27151",
+    "CVE-2025-32023",
+    "CVE-2025-46818",
+    "CVE-2025-46819",
+    "CVE-2025-48367",
+    "CVE-2026-23479",
+    "CVE-2026-23631",
+    "CVE-2026-25243",
+    "CVE-2026-66373"
+   ],
+   "cves_total": 10,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0668,
+   "exploit_publico": true,
+   "exploitdb": 52477
+  },
   {
    "fuente": "bleeping",
    "titulo": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
@@ -5390,27 +5420,6 @@
    "critica": false,
    "cvss_max": null,
    "epss_max": 0.7254,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "thehackernews",
-   "titulo": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
-   "enlace": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
-   "fecha": "2026-11-30T05:46Z",
-   "cves": [
-    "CVE-2026-124286"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": true,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": true,
-   "cvss_max": null,
-   "epss_max": 0.0072,
    "exploit_publico": false,
    "exploitdb": null
   }
