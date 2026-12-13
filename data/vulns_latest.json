@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-12 17:50",
+ "generado_utc": "2026-12-13 07:27",
  "ventana_dias": 7,
  "fuentes": {
   "nvd": "ok",
@@ -10,22 +10,22 @@
   "github_advisories": "ok"
  },
  "resumen": {
-  "cves": 6308,
-  "criticos": 498,
+  "cves": 6290,
+  "criticos": 493,
   "explotados": 8,
-  "urgentes": 178,
+  "urgentes": 175,
   "epss_10": 7,
   "sin_puntuar": 581,
   "por_prioridad": {
    "explotada": 8,
-   "urgente": 178,
-   "alta": 3341,
-   "media": 2013,
-   "baja": 768
+   "urgente": 175,
+   "alta": 3285,
+   "media": 2041,
+   "baja": 781
   },
-  "paquetes_maliciosos": 706,
+  "paquetes_maliciosos": 700,
   "exploit_publico": 0,
-  "poc_github": 93,
+  "poc_github": 100,
   "ransomware": 1,
   "dia_cero": 8
  },
@@ -1110,31 +1110,6 @@
    "avisos_total": 0
   },
   {
-   "cve": "CVE-2026-144994",
-   "publicado": "2026-12-05",
-   "prioridad": "urgente",
-   "cvss": 9.3,
-   "gravedad": "critical",
-   "epss": 0.026,
-   "epss_percentil": 0.86132,
-   "kev": false,
-   "categoria": "iot",
-   "fabricante": "TOTOLINK",
-   "cwe": [
-    "CWE-77",
-    "CWE-78"
-   ],
-   "estado_nvd": "Deferred",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "poc",
-   "descripcion": "A security flaw has been discovered in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. Affected by this issue is some unknown functionality of the file web_cste/cgi-bin/downloadFlile.cgi. Performing a manipulation of the argument QUERY_STRING results in os command injection. It is possi…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
    "cve": "CVE-2026-145768",
    "publicado": "2026-12-07",
    "prioridad": "urgente",
@@ -1557,7 +1532,7 @@
     "CWE-917"
    ],
    "estado_nvd": "Deferred",
-   "exploit_publico": null,
+   "exploit_publico": "github",
    "exploitdb": null,
    "ransomware": false,
    "dia_cero": false,
@@ -2404,30 +2379,6 @@
    "dia_cero": false,
    "explotacion_ssvc": "none",
    "descripcion": "Spiral Framework is a PHP framework. Prior to 3.13.1 and 3.17.1, the HTTP session component accepts an attacker-controlled sid cookie because Spiral\\Session\\Session::validID() compares the preg_match() result with !== false, accepting both a match and a non-match. Spiral\\Session\\…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
-   "cve": "CVE-2026-145650",
-   "publicado": "2026-12-06",
-   "prioridad": "urgente",
-   "cvss": 10.0,
-   "gravedad": "critical",
-   "epss": 0.01372,
-   "epss_percentil": 0.73329,
-   "kev": false,
-   "categoria": "otros",
-   "fabricante": "",
-   "cwe": [
-    "CWE-22"
-   ],
-   "estado_nvd": "Awaiting Analysis",
-   "exploit_publico": "github",
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "poc",
-   "descripcion": "pnpm from 12.0.0 before 12.10.0 contains a path traversal vulnerability that allows malicious dependencies to write files outside the store via a crafted manifest version string. When enable-global-virtual-store is enabled, fresh or resolving installs build slot paths from the un…",
    "avisos": [],
    "avisos_total": 0
   },
@@ -4593,30 +4544,6 @@
    "dia_cero": false,
    "explotacion_ssvc": "poc",
    "descripcion": "MISP decodes JSON request bodies using the simdjson PHP extension whenever a simdjson decoder function is present. The simdjson_plus build (1.0.0, shipped on stock misp-docker images) and the fork it derives from size an object's PHP table from simdjson's internal member count, w…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
-   "cve": "CVE-2026-145627",
-   "publicado": "2026-12-06",
-   "prioridad": "urgente",
-   "cvss": 9.3,
-   "gravedad": "critical",
-   "epss": 0.00611,
-   "epss_percentil": 0.50984,
-   "kev": false,
-   "categoria": "otros",
-   "fabricante": "Snipeitapp",
-   "cwe": [
-    "CWE-79"
-   ],
-   "estado_nvd": "Modified",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "poc",
-   "descripcion": "Snipe-IT from 8.7.0 before 8.8.0 contains a CSS injection vulnerability that allows superusers to bypass the Custom CSS sanitizer by using CSS-escaped at-keywords. Attackers can save escaped @import rules in branding settings to load external stylesheets in other users' browsers …",
    "avisos": [],
    "avisos_total": 0
   },
@@ -8793,30 +8720,6 @@
    "dia_cero": false,
    "explotacion_ssvc": "none",
    "descripcion": "Wazuh Manager from 4.2.0 before 4.14.10 contains a path traversal vulnerability in wazuh-analysisd doDiff() that allows remote unauthenticated attackers to write files outside the diff directory via crafted syslog hostnames. Attackers can send syslog messages matching check_diff …",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
-   "cve": "CVE-2026-145605",
-   "publicado": "2026-12-06",
-   "prioridad": "alta",
-   "cvss": 7.6,
-   "gravedad": "high",
-   "epss": 0.01309,
-   "epss_percentil": 0.72029,
-   "kev": false,
-   "categoria": "web",
-   "fabricante": "",
-   "cwe": [
-    "CWE-73"
-   ],
-   "estado_nvd": "Awaiting Analysis",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "poc",
-   "descripcion": "Adminer before 6.3.1 contains a remote code execution vulnerability that allows authenticated users to create arbitrary files by passing a file: URI database name that satisfies the check_sqlite_name() suffix check. Attackers can force the PDO_SQLite backend, create a .php file i…",
    "avisos": [],
    "avisos_total": 0
   },
@@ -14995,6 +14898,102 @@
    "descripcion": "Double free in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
    "avisos": [],
    "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-141650",
+   "publicado": "2026-12-08",
+   "prioridad": "alta",
+   "cvss": 8.8,
+   "gravedad": "high",
+   "epss": 0.00948,
+   "epss_percentil": 0.62827,
+   "kev": false,
+   "categoria": "microsoft",
+   "fabricante": "Microsoft",
+   "cwe": [
+    "CWE-122"
+   ],
+   "estado_nvd": "Awaiting Analysis",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "Heap-based buffer overflow in Microsoft Office Outlook allows an unauthorized attacker to execute code over a network.",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-141652",
+   "publicado": "2026-12-08",
+   "prioridad": "alta",
+   "cvss": 8.8,
+   "gravedad": "high",
+   "epss": 0.00948,
+   "epss_percentil": 0.62827,
+   "kev": false,
+   "categoria": "microsoft",
+   "fabricante": "Microsoft",
+   "cwe": [
+    "CWE-122"
+   ],
+   "estado_nvd": "Awaiting Analysis",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "Heap-based buffer overflow in Microsoft Office Outlook allows an unauthorized attacker to execute code over a network.",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-141656",
+   "publicado": "2026-12-08",
+   "prioridad": "alta",
+   "cvss": 8.8,
+   "gravedad": "high",
+   "epss": 0.00948,
+   "epss_percentil": 0.62826,
+   "kev": false,
+   "categoria": "microsoft",
+   "fabricante": "Microsoft",
+   "cwe": [
+    "CWE-190"
+   ],
+   "estado_nvd": "Awaiting Analysis",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "Integer overflow or wraparound in Microsoft Office Outlook allows an unauthorized attacker to execute code over a network.",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-141657",
+   "publicado": "2026-12-08",
+   "prioridad": "alta",
+   "cvss": 8.8,
+   "gravedad": "high",
+   "epss": 0.00948,
+   "epss_percentil": 0.62827,
+   "kev": false,
+   "categoria": "microsoft",
+   "fabricante": "Microsoft",
+   "cwe": [
+    "CWE-122"
+   ],
+   "estado_nvd": "Awaiting Analysis",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "Heap-based buffer overflow in Microsoft Office Outlook allows an unauthorized attacker to execute code over a network.",
+   "avisos": [],
+   "avisos_total": 0
   }
  ],
  "cves_publicados": 600,
@@ -15011,13 +15010,35 @@
     "explotados": [],
     "explotados_total": 0
    },
-   "maliciosos": 664,
+   "maliciosos": 666,
    "maliciosos_mas": false,
-   "avisos": 79,
+   "avisos": 78,
    "avisos_mas": false,
    "criticos": 9,
-   "altos": 29,
+   "altos": 28,
    "ejemplos_maliciosos": [
+    {
+     "ghsa": "GHSA-4vhx-6c2m-55hv",
+     "cve": null,
+     "paquete": "@piezas/mock-win32-x64",
+     "resumen": "Malware in @piezas/mock-win32-x64",
+     "gravedad": "critical",
+     "cvss": null,
+     "epss": null,
+     "corregido_en": null,
+     "publicado": "2026-12-13"
+    },
+    {
+     "ghsa": "GHSA-xvpp-4q24-p64r",
+     "cve": null,
+     "paquete": "@yoonseoklee/lac",
+     "resumen": "Malware in @yoonseoklee/lac",
+     "gravedad": "critical",
+     "cvss": null,
+     "epss": null,
+     "corregido_en": null,
+     "publicado": "2026-12-12"
+    },
     {
      "ghsa": "GHSA-pwmf-wpm2-3jgm",
      "cve": null,
@@ -15045,28 +15066,6 @@
      "cve": null,
      "paquete": "thinuzbaileys",
      "resumen": "Malware in thinuzbaileys",
-     "gravedad": "critical",
-     "cvss": null,
-     "epss": null,
-     "corregido_en": null,
-     "publicado": "2026-12-11"
-    },
-    {
-     "ghsa": "GHSA-x9cr-x6xr-hvrp",
-     "cve": null,
-     "paquete": "@whatsappbot/baileys",
-     "resumen": "Malware in @whatsappbot/baileys",
-     "gravedad": "critical",
-     "cvss": null,
-     "epss": null,
-     "corregido_en": null,
-     "publicado": "2026-12-11"
-    },
-    {
-     "ghsa": "GHSA-jpg7-8xc8-4j37",
-     "cve": null,
-     "paquete": "reycode-baileys",
-     "resumen": "Malware in reycode-baileys",
      "gravedad": "critical",
      "cvss": null,
      "epss": null,
@@ -15145,13 +15144,35 @@
     "explotados": [],
     "explotados_total": 0
    },
-   "maliciosos": 23,
+   "maliciosos": 16,
    "maliciosos_mas": false,
    "avisos": 32,
    "avisos_mas": false,
    "criticos": 0,
    "altos": 14,
    "ejemplos_maliciosos": [
+    {
+     "ghsa": "GHSA-qxxf-4692-6m35",
+     "cve": null,
+     "paquete": "anthropic-utils",
+     "resumen": "Malicious code in anthropic-utils (PyPI)",
+     "gravedad": "critical",
+     "cvss": null,
+     "epss": null,
+     "corregido_en": null,
+     "publicado": "2026-12-13"
+    },
+    {
+     "ghsa": "GHSA-rgcw-2wxx-4x2f",
+     "cve": null,
+     "paquete": "claude-utils",
+     "resumen": "Malicious code in claude-utils (PyPI)",
+     "gravedad": "critical",
+     "cvss": null,
+     "epss": null,
+     "corregido_en": null,
+     "publicado": "2026-12-13"
+    },
     {
      "ghsa": "GHSA-j4mf-g8g4-5rjq",
      "cve": null,
@@ -15184,28 +15205,6 @@
      "epss": null,
      "corregido_en": null,
      "publicado": "2026-12-10"
-    },
-    {
-     "ghsa": "GHSA-qj3p-6557-vw5m",
-     "cve": null,
-     "paquete": "vilok-pilak",
-     "resumen": "Malicious code in vilok-pilak (PyPI)",
-     "gravedad": "critical",
-     "cvss": null,
-     "epss": null,
-     "corregido_en": null,
-     "publicado": "2026-12-10"
-    },
-    {
-     "ghsa": "GHSA-wq4w-h4v3-w3rf",
-     "cve": null,
-     "paquete": "py-edge-telemetry",
-     "resumen": "Malicious code in py-edge-telemetry (PyPI)",
-     "gravedad": "critical",
-     "cvss": null,
-     "epss": null,
-     "corregido_en": null,
-     "publicado": "2026-12-10"
     }
    ],
    "ejemplos_graves": [
@@ -15219,6 +15218,17 @@
      "epss": 0.01258,
      "corregido_en": "2.7",
      "publicado": "2026-12-11"
+    },
+    {
+     "ghsa": "GHSA-vwcw-r26r-22cc",
+     "cve": "CVE-2026-149038",
+     "paquete": "django-cms",
+     "resumen": "Delegated django CMS administrators can take over superuser accounts",
+     "gravedad": "high",
+     "cvss": 7.2,
+     "epss": 0.01194,
+     "corregido_en": "5.0.10",
+     "publicado": "2026-12-09"
     },
     {
      "ghsa": "GHSA-8hwc-9vw4-p6q9",
@@ -15251,17 +15261,6 @@
      "cvss": 8.6,
      "epss": 0.00803,
      "corregido_en": "0.126.4",
-     "publicado": "2026-12-07"
-    },
-    {
-     "ghsa": "GHSA-grm3-hcqf-hm28",
-     "cve": "CVE-2026-115875",
-     "paquete": "everos",
-     "resumen": "EverOS: Path traversal in the knowledge document upload via unvalidated filename",
-     "gravedad": "high",
-     "cvss": 8.2,
-     "epss": 0.0079,
-     "corregido_en": "1.1.4",
      "publicado": "2026-12-07"
     }
    ],
@@ -15477,7 +15476,7 @@
      "resumen": "Spiral Framework: Session id path traversal in spiral/session leading to arbitrary file write",
      "gravedad": "critical",
      "cvss": 9.8,
-     "epss": 0.01152,
+     "epss": 0.01375,
      "corregido_en": "3.13.1",
      "publicado": "2026-12-11"
     },
@@ -15641,7 +15640,7 @@
     "explotados": [],
     "explotados_total": 0
    },
-   "maliciosos": 19,
+   "maliciosos": 18,
    "maliciosos_mas": false,
    "avisos": 1,
    "avisos_mas": false,
@@ -15795,9 +15794,9 @@
    "categoria": "web",
    "nombre": "Aplicaciones web y CMS",
    "estado": "explotacion_activa",
-   "cves": 1120,
-   "criticos": 61,
-   "altos": 384,
+   "cves": 1117,
+   "criticos": 60,
+   "altos": 377,
    "urgentes": 24,
    "epss_max": 0.0561,
    "fabricantes": [
@@ -15892,9 +15891,9 @@
    "categoria": "microsoft",
    "nombre": "Windows y Microsoft",
    "estado": "explotacion_activa",
-   "cves": 1363,
+   "cves": 1362,
    "criticos": 31,
-   "altos": 870,
+   "altos": 869,
    "urgentes": 23,
    "epss_max": 0.5547,
    "fabricantes": [
@@ -16150,8 +16149,8 @@
    "categoria": "linux",
    "nombre": "Linux",
    "estado": "explotacion_activa",
-   "cves": 506,
-   "criticos": 8,
+   "cves": 508,
+   "criticos": 10,
    "altos": 113,
    "urgentes": 5,
    "epss_max": 0.0147,
@@ -16214,15 +16213,15 @@
    "categoria": "virtualizacion",
    "nombre": "Virtualización y nube",
    "estado": "explotacion_activa",
-   "cves": 36,
+   "cves": 26,
    "criticos": 2,
-   "altos": 16,
+   "altos": 11,
    "urgentes": 1,
    "epss_max": 0.0128,
    "fabricantes": [
-    "Docker",
     "AWS",
     "Kubernetes",
+    "Docker",
     "VMware",
     "Google Cloud"
    ],
@@ -16320,17 +16319,17 @@
    "categoria": "otros",
    "nombre": "Otros",
    "estado": "explotacion_activa",
-   "cves": 1703,
-   "criticos": 168,
-   "altos": 790,
-   "urgentes": 52,
+   "cves": 1673,
+   "criticos": 165,
+   "altos": 770,
+   "urgentes": 50,
    "epss_max": 0.0742,
    "fabricantes": [
-    "Snipeitapp",
     "Open-Emr",
     "Huawei",
     "Eclipse",
-    "Zephyr RTOS"
+    "Zephyr RTOS",
+    "Jetbrains"
    ],
    "kev_recientes": [
     {
@@ -16469,17 +16468,17 @@
    "categoria": "iot",
    "nombre": "Routers domésticos, IoT y cámaras",
    "estado": "riesgo_alto",
-   "cves": 74,
-   "criticos": 21,
-   "altos": 29,
-   "urgentes": 17,
+   "cves": 75,
+   "criticos": 20,
+   "altos": 30,
+   "urgentes": 16,
    "epss_max": 0.0364,
    "fabricantes": [
     "D-Link",
     "Edimax",
     "Tenda",
     "Netgear",
-    "TOTOLINK"
+    "Wavlink"
    ],
    "kev_recientes": [],
    "kev_recientes_total": 0,
@@ -16522,12 +16521,66 @@
    ]
   },
   {
+   "categoria": "servidores",
+   "nombre": "Servidores y servicios",
+   "estado": "riesgo_alto",
+   "cves": 50,
+   "criticos": 3,
+   "altos": 18,
+   "urgentes": 1,
+   "epss_max": 0.0147,
+   "fabricantes": [
+    "Ffmpeg",
+    "Nginx",
+    "Openssl"
+   ],
+   "kev_recientes": [],
+   "kev_recientes_total": 0,
+   "destacados": [
+    {
+     "cve": "CVE-2026-147579",
+     "fabricante": "Nginx",
+     "cvss": 9.3,
+     "epss": 0.00938,
+     "prioridad": "urgente"
+    },
+    {
+     "cve": "CVE-2026-149986",
+     "fabricante": "Nginx",
+     "cvss": 7.5,
+     "epss": 0.01037,
+     "prioridad": "alta"
+    },
+    {
+     "cve": "CVE-2026-133570",
+     "fabricante": "Nginx",
+     "cvss": 8.7,
+     "epss": 0.00987,
+     "prioridad": "alta"
+    },
+    {
+     "cve": "CVE-2026-133567",
+     "fabricante": "Nginx",
+     "cvss": 9.1,
+     "epss": 0.00981,
+     "prioridad": "alta"
+    },
+    {
+     "cve": "CVE-2026-140180",
+     "fabricante": "Nginx",
+     "cvss": 8.6,
+     "epss": 0.0091,
+     "prioridad": "alta"
+    }
+   ]
+  },
+  {
    "categoria": "ia",
    "nombre": "IA y agentes (LLM · MCP)",
    "estado": "riesgo_alto",
-   "cves": 45,
-   "criticos": 3,
-   "altos": 10,
+   "cves": 40,
+   "criticos": 1,
+   "altos": 8,
    "urgentes": 1,
    "epss_max": 0.0108,
    "fabricantes": [
@@ -16572,60 +16625,6 @@
      "fabricante": "Hugging Face",
      "cvss": 8.7,
      "epss": 0.00548,
-     "prioridad": "alta"
-    }
-   ]
-  },
-  {
-   "categoria": "servidores",
-   "nombre": "Servidores y servicios",
-   "estado": "riesgo_alto",
-   "cves": 22,
-   "criticos": 3,
-   "altos": 8,
-   "urgentes": 1,
-   "epss_max": 0.0147,
-   "fabricantes": [
-    "Nginx",
-    "Openssl",
-    "Ffmpeg"
-   ],
-   "kev_recientes": [],
-   "kev_recientes_total": 0,
-   "destacados": [
-    {
-     "cve": "CVE-2026-147579",
-     "fabricante": "Nginx",
-     "cvss": 9.3,
-     "epss": 0.00938,
-     "prioridad": "urgente"
-    },
-    {
-     "cve": "CVE-2026-149986",
-     "fabricante": "Nginx",
-     "cvss": 7.5,
-     "epss": 0.01037,
-     "prioridad": "alta"
-    },
-    {
-     "cve": "CVE-2026-133570",
-     "fabricante": "Nginx",
-     "cvss": 8.7,
-     "epss": 0.00987,
-     "prioridad": "alta"
-    },
-    {
-     "cve": "CVE-2026-133567",
-     "fabricante": "Nginx",
-     "cvss": 9.1,
-     "epss": 0.00981,
-     "prioridad": "alta"
-    },
-    {
-     "cve": "CVE-2026-140180",
-     "fabricante": "Nginx",
-     "cvss": 8.6,
-     "epss": 0.0091,
      "prioridad": "alta"
     }
    ]
