@@ -43,7 +43,7 @@ def test_rat_como_palabra_y_no_como_subcadena():
 
 def test_tipos_normalizados_y_cve_fuera():
     m = enrich.merge_sources([ioc("ab" * 32, "sha256_hash"), ioc("CVE-2026-0001", "cve"),
-                              ioc("cd" * 32, "FileHash-SHA256", "OTX"), ioc("Malo.Example.", "hostname")])
+                              ioc("cd" * 32, "FileHash-SHA256", "OTX"), ioc("Malo.Ioc-Prueba.NET.", "hostname")])
     tipos = sorted(i["type"] for i in m)
     assert tipos == ["domain", "filehash-sha256", "filehash-sha256"]
     assert all(i["value"] != "CVE-2026-0001" for i in m)
@@ -57,12 +57,29 @@ def test_dominios_de_proveedores_y_ptr_de_la_nube():
     assert valores == [("34.97.50.241", "ipv4"), ("https://docs.google.com/x/malo", "url")]
 
 
+def test_ips_no_publicas_y_nombres_reservados_fuera():
+    # Cada uno de estos acabaría en una lista de bloqueo o de caza: el primero
+    # llegó de verdad desde URLhaus como malware_download.
+    fuera = [ioc("https://example.com/", "url", "URLhaus"),
+             ioc("http://10.0.0.5:8080/payload.bin", "url"),
+             ioc("http://[::1]/x", "url"),
+             ioc("c2.test", "domain"), ioc("nas.local", "hostname"), ioc("localhost", "domain"),
+             ioc("192.168.1.10:4444", "ip:port"), ioc("100.64.0.1", "ipv4"),
+             ioc("127.0.0.1", "ip"), ioc("224.0.0.251", "ipv4"), ioc("0.0.0.0", "ipv4"),
+             ioc("192.0.2.7", "ipv4"), ioc("fe80::1", "ipv6")]
+    dentro = [ioc("5.75.217.106:443", "ip:port"), ioc("https://37.27.4.20/", "url"),
+              ioc("malo.ejemplo-c2.com", "domain"), ioc("https://raw.githubusercontent.com/a/b/x.zip", "url"),
+              ioc("2a01:4f8::1", "ipv6"), ioc("ab" * 32, "sha256_hash")]
+    m = enrich.merge_sources(fuera + dentro)
+    assert sorted(i["value"] for i in m) == sorted(i["value"] for i in dentro)
+
+
 def test_el_titulo_de_un_pulse_no_hace_critico_cada_indicador(monkeypatch, tmp_path):
     monkeypatch.setattr(enrich, "STATE_PATH", str(tmp_path / "estado.json"))
     monkeypatch.setattr(enrich, "_ensure_geodb", lambda: None)
     monkeypatch.setattr(enrich, "VT_API_KEY", "")
     monkeypatch.setattr(enrich, "ABUSEIPDB_API_KEY", "")
-    iocs = enrich.merge_sources([ioc("x.example", "domain", "OTX",
+    iocs = enrich.merge_sources([ioc("x.ioc-prueba.net", "domain", "OTX",
                                      threat="INC and The Gentlemen Ransomware: Exposed AI Infrastructure",
                                      threat_from_title=True)])
     out = enrich.enrich(iocs)

@@ -45,6 +45,7 @@ import re
 import tempfile
 import time
 from datetime import datetime, timedelta, timezone
+from urllib.parse import urlsplit
 
 import requests
 
@@ -120,6 +121,11 @@ DOMINIOS_BENIGNOS = (
     "github.com", "githubusercontent.com", "cloudflare.com", "amazon.com", "amazonaws.com",
     "akamai.net", "akamaiedge.net", "digicert.com", "mozilla.org", "wikipedia.org",
 )
+# Nombres reservados para documentación y redes locales (RFC 2606, RFC 6761,
+# RFC 6762, RFC 8375): nunca son un IOC. Un feed publicó https://example.com/
+# como malware_download y llegó a las listas de Detection-lab.
+NOMBRES_RESERVADOS = ("example", "example.com", "example.net", "example.org",
+                      "test", "invalid", "localhost", "local", "home.arpa")
 # PTR de máquinas en la nube: el indicador es la IP, no el nombre del proveedor
 _PTR_GCP_RE = re.compile(r"^(\d{1,3})\.(\d{1,3})\.(\d{1,3})\.(\d{1,3})\.bc\.googleusercontent\.com$")
 
@@ -285,10 +291,41 @@ def _dominio_benigno(dominio: str) -> bool:
     return any(d == b or d.endswith("." + b) for b in DOMINIOS_BENIGNOS)
 
 
+def _nombre_reservado(nombre: str) -> bool:
+    d = nombre.lower().rstrip(".")
+    return any(d == r or d.endswith("." + r) for r in NOMBRES_RESERVADOS)
+
+
+def _ip_no_publica(ip: str) -> bool:
+    """Privada, reservada, CGNAT, documentación, loopback, multicast...: una
+    IP así en una lista de bloqueo corta tráfico propio o no significa nada."""
+    try:
+        d = ipaddress.ip_address(ip.strip("[]"))
+    except ValueError:
+        return False
+    return not d.is_global or d.is_multicast
+
+
+def _no_es_publico(valor: str, tipo: str) -> bool:
+    """True si el indicador apunta a una IP no pública o a un nombre reservado.
+    En una URL se mira su host; el resto de la URL no cambia nada."""
+    if tipo == "url":
+        try:
+            host = urlsplit(valor.strip()).hostname or ""
+        except ValueError:
+            return False
+        return _ip_no_publica(host) or _nombre_reservado(host)
+    if tipo == "domain":
+        return _nombre_reservado(valor)
+    ip = _extract_ip(valor, tipo)
+    return bool(ip) and _ip_no_publica(ip)
+
+
 def depurar(iocs: list[dict]) -> list[dict]:
     """Normaliza los tipos y quita lo que no es un IOC: CVEs, dominios de
-    grandes proveedores y PTRs de la nube (se convierten en su IP)."""
-    salida, quitados = [], {"no_ioc": 0, "benigno": 0}
+    grandes proveedores, IPs no públicas, nombres reservados y PTRs de la
+    nube (se convierten en su IP)."""
+    salida, quitados = [], {"no_ioc": 0, "benigno": 0, "no_publico": 0}
     for i in iocs:
         t = (i.get("type") or "").lower()
         if t in TIPOS_EXCLUIDOS:
@@ -302,9 +339,13 @@ def depurar(iocs: list[dict]) -> list[dict]:
             elif _dominio_benigno(i.get("value") or ""):
                 quitados["benigno"] += 1
                 continue
+        if _no_es_publico(i.get("value") or "", i["type"]):
+            quitados["no_publico"] += 1
+            continue
         salida.append(i)
-    log.info("Depuración: %d entradas que no son IOCs (CVE...) y %d dominios benignos descartados",
-             quitados["no_ioc"], quitados["benigno"])
+    log.info("Depuración: %d entradas que no son IOCs (CVE...), %d dominios benignos y "
+             "%d IPs no públicas o nombres reservados descartados",
+             quitados["no_ioc"], quitados["benigno"], quitados["no_publico"])
     return salida
 
 
