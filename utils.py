@@ -120,8 +120,8 @@ def _bloque_vulns(vulns: dict, max_rows: int) -> list[str]:
         f"**{r.get('dia_cero', 0)}** explotados desde el primer día",
         "",
         "Prioridad: *explotada* (CISA KEV o SSVC «active») > *urgente* (EPSS ≥ 10 %, o CVSS ≥ 9 con EPSS ≥ 1 %"
-        " o prueba de concepto) > *alta* (CVSS ≥ 7, percentil EPSS ≥ 90 o PoC). Un exploit de Exploit-DB"
-        " cuenta como prueba de concepto.",
+        " o prueba de concepto) > *alta* (CVSS ≥ 9; CVSS ≥ 7 con percentil EPSS ≥ 75 o automatizable según"
+        " SSVC; percentil EPSS ≥ 90; o PoC). Un exploit de Exploit-DB cuenta como prueba de concepto.",
         "",
         "| Prioridad | CVE | Fabricante | CVSS | EPSS | Publicado |",
         "|---|---|---|---|---|---|",

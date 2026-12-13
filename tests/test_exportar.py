@@ -62,6 +62,17 @@ IOCS = [
 ]
 
 
+@pytest.mark.parametrize("tipo, score, esperado", [
+    ("filehash-sha256", 50, True),   # un hash vale con el score medio
+    ("filehash-md5", 49, False),
+    ("ip:port", 55, False),          # una sola fuente sin validar se queda en 55
+    ("domain", 55, False),
+    ("url", 60, True),               # con segunda fuente, AbuseIPDB o VirusTotal
+])
+def test_to_ids_pide_mas_a_la_red_que_a_los_hashes(tipo, score, esperado):
+    assert X.para_ids({"type": tipo, "score": score}) is esperado
+
+
 def test_atributos_misp():
     uid = "8f6ea6a1-0000-5000-8000-000000000000"
     ip = X.atributo_misp(IOCS[0], uid, 1)

@@ -490,16 +490,25 @@ def clasificar(c: dict, kev: dict | None = None) -> tuple[str, str]:
 def prioridad(c: dict) -> str:
     """explotada > urgente > alta > media > baja.
 
+    CVSS dice lo grave que seria; EPSS, una prueba de concepto o que CISA la
+    marque como automatizable (SSVC, explotable a escala) dicen si es probable.
+    Para "alta", un CVSS de 7 a 8,9 necesita ademas una de esas senales: con CVSS
+    >= 7 solo, 506 de los 600 CVE publicados eran "alta" y la etiqueta dejaba de
+    priorizar. Un CVSS >= 9 sigue siendo alta aunque no haya senales, porque un
+    CVE recien publicado aun no tiene historial de EPSS.
+
     Un exploit publicado en Exploit-DB cuenta como la prueba de concepto de SSVC.
     Una PoC de GitHub no: puede ser falsa."""
     e, pct, cvss = c.get("epss") or 0.0, c.get("epss_percentil") or 0.0, c.get("cvss") or 0.0
-    explot = (c.get("ssvc") or {}).get("exploitation")
+    ssvc = c.get("ssvc") or {}
+    explot = ssvc.get("exploitation")
     poc = explot == "poc" or c.get("exploit_publico") == "exploitdb"
     if c.get("kev") or explot == "active":
         return "explotada"
     if e >= 0.10 or (cvss >= 9.0 and (e >= 0.01 or poc)):
         return "urgente"
-    if cvss >= 7.0 or pct >= 0.90 or poc:
+    senal = pct >= 0.75 or ssvc.get("automatable") == "yes"
+    if cvss >= 9.0 or pct >= 0.90 or poc or (cvss >= 7.0 and senal):
         return "alta"
     return "media" if cvss >= 4.0 else "baja"
 
