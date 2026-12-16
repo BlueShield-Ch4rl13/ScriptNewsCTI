@@ -223,69 +223,89 @@ python main.py
 ## 📊 Datos en vivo
 
 <!-- CTI:START -->
-**Última actualización:** 2026-12-16 08:31 UTC · **IOCs recolectados:** 2367 · **CVEs KEV recientes:** 18
+**Última actualización:** 2026-12-16 19:28 UTC · **IOCs recolectados:** 2103 · **CVEs KEV recientes:** 39
 
 ### Últimos IOCs (defangueados, máx. 25)
 
 | Score | Gravedad | IOC | Tipo | Amenaza | Fuente | Visto |
 |---|---|---|---|---|---|---|
+| 75 (alta) | alta | `102[.]135[.]110[.]39:56684` | ip:port | Mirai | ThreatFox | 2026-12-16 17:19:40 UTC |
+| 75 (alta) | alta | `2[.]26[.]252[.]218:9444` | ip:port | Mirai | ThreatFox | 2026-12-16 17:10:13 UTC |
+| 75 (alta) | alta | `167[.]17[.]78[.]59:60195` | ip:port | Mirai | ThreatFox | 2026-12-16 16:59:08 UTC |
 | 73 (alta) | alta | `201[.]7[.]16[.]225:60160` | ip:port | Mirai | ThreatFox | 2026-12-16 06:09:48 UTC |
-| 71 (alta) | media | `103[.]47[.]145[.]226:9001` | ip:port | Unknown malware | ThreatFox | 2026-12-15 14:22:01 UTC |
-| 71 (alta) | media | `77[.]90[.]185[.]224:9001` | ip:port | Unknown malware | ThreatFox | 2026-12-15 14:22:01 UTC |
-| 71 (alta) | media | `103[.]47[.]145[.]182:80` | ip:port | Unknown malware | ThreatFox | 2026-12-15 14:22:00 UTC |
-| 68 (media) | media | `103[.]47[.]145[.]224:443` | ip:port | Unknown malware | ThreatFox | 2026-12-15 14:22:00 UTC |
-| 66 (media) | alta | `dc2b0d7ec0ca49ffa9b9863711d6ef2cc149e6ae850543f1f857dbab7d82caa7` | filehash-sha256 | Mirai | ThreatFox | 2026-12-16 08:14:11 UTC |
-| 66 (media) | media | `4d1853268dda099a6bdff6184dd347587851f7eb4709a5423a3d2c4623938deb` | filehash-sha256 | Unknown malware | ThreatFox | 2026-12-15 09:48:30 UTC |
-| 66 (media) | media | `e6a4e77a4d6b23d38f24e94520b516bb` | filehash-md5 | Unknown malware | ThreatFox | 2026-12-15 09:48:29 UTC |
-| 66 (media) | media | `81b2177fd54303432b1ba4c5294b4e2a9dcb540d` | filehash-sha1 | Unknown malware | ThreatFox | 2026-12-15 09:48:29 UTC |
-| 65 (media) | alta | `ab9b899f94743c7f93891ab428f163b99cc543280e4a42f58ee55e654ac23f30` | filehash-sha256 | Mirai | ThreatFox | 2026-12-16 08:14:09 UTC |
-| 63 (media) | media | `f4e7c4658aa29eec5109077c5295bded689e4ff835dbe01c4925fbf73417abe8` | filehash-sha256 | Unknown malware | ThreatFox | 2026-12-15 09:48:25 UTC |
-| 62 (media) | media | `d4cd562ff46339a3b6294e2f823c359f27b10b5bb9f559ccd7514cf3f99ceb9e` | filehash-sha256 | AMOS | ThreatFox | 2026-12-15 14:41:34 UTC |
-| 61 (media) | media | `669a5dc3a535f82b170423773d0823832e9e06a77d8360f2af5149f0c5781dc0` | filehash-sha256 | Unknown malware | ThreatFox | 2026-12-15 09:48:25 UTC |
+| 72 (alta) | media | `196[.]251[.]102[.]78:443` | ip:port | Unknown malware | ThreatFox | 2026-12-16 16:59:50 UTC |
+| 66 (media) | alta | `dc2b0d7ec0ca49ffa9b9863711d6ef2cc149e6ae850543f1f857dbab7d82caa7` | filehash-sha256 | Mirai | ThreatFox | 2026-12-16 10:55:23 UTC |
+| 65 (media) | alta | `ab9b899f94743c7f93891ab428f163b99cc543280e4a42f58ee55e654ac23f30` | filehash-sha256 | Mirai | ThreatFox | 2026-12-16 10:55:24 UTC |
 | 60 (media) | alta | `85[.]11[.]167[.]100:18129` | ip:port | Mirai | ThreatFox | 2026-12-16 06:09:55 UTC |
-| 60 (media) | media | `77[.]239[.]124[.]117:48180` | ip:port | Unknown malware | ThreatFox | 2026-12-15 09:47:33 UTC |
-| 58 (media) | critica | `176[.]125[.]243[.]86:8443` | ip:port | Cobalt Strike | ThreatFox | 2026-12-16 06:09:14 UTC |
-| 58 (media) | media | `43[.]134[.]15[.]215:8787` | ip:port | Unknown malware | ThreatFox | 2026-12-15 17:33:56 UTC |
-| 57 (media) | media | `hxxp://93[.]152[.]220[.]44:8123/x[.]sh` | url | XMRIG | ThreatFox | 2026-12-16 08:17:49 UTC |
-| 57 (media) | alta | `hxxp://91[.]197[.]98[.]188:9047/download/http[.]exe` | url | Unknown Loader | ThreatFox | 2026-12-16 08:17:48 UTC |
-| 57 (media) | alta | `ui[.]betjek42[.]net` | domain | Vidar | ThreatFox | 2026-12-15 15:05:34 UTC |
-| 57 (media) | media | `2[.]56[.]122[.]244:7443` | ip:port | Unknown malware | ThreatFox | 2026-12-15 14:05:08 UTC |
-| 57 (media) | alta | `210[.]208[.]111[.]36:36067` | ip:port | Mirai | ThreatFox | 2026-12-15 09:48:30 UTC |
-| 56 (media) | media | `103[.]7[.]55[.]233:443` | ip:port | XMRIG | ThreatFox | 2026-12-16 08:17:50 UTC |
+| 59 (media) | critica | `129[.]204[.]47[.]139:17500` | ip:port | Cobalt Strike | ThreatFox | 2026-12-16 19:05:07 UTC |
+| 59 (media) | media | `134[.]209[.]101[.]103:8787` | ip:port | Unknown malware | ThreatFox | 2026-12-16 16:59:40 UTC |
+| 58 (media) | media | `23[.]248[.]211[.]234:4000` | ip:port | Unknown malware | ThreatFox | 2026-12-16 19:05:08 UTC |
+| 58 (media) | media | `47[.]238[.]116[.]190:8066` | ip:port | Unknown malware | ThreatFox | 2026-12-16 19:05:07 UTC |
+| 57 (media) | alta | `36[.]255[.]97[.]206:8030` | ip:port | Remcos | ThreatFox | 2026-12-16 18:15:08 UTC |
+| 57 (media) | alta | `hxxp://91[.]197[.]98[.]188:9047/download/http[.]exe` | url | Unknown Loader | ThreatFox | 2026-12-16 10:55:22 UTC |
+| 57 (media) | media | `hxxp://93[.]152[.]220[.]44:8123/x[.]sh` | url | XMRIG | ThreatFox | 2026-12-16 10:55:21 UTC |
+| 56 (media) | alta | `t4[.]betpaus138[.]org` | domain | Vidar | ThreatFox | 2026-12-16 19:05:37 UTC |
+| 56 (media) | alta | `hsj[.]big5loto[.]org` | domain | Vidar | ThreatFox | 2026-12-16 19:05:37 UTC |
+| 56 (media) | alta | `hxxp://196[.]189[.]198[.]153:40492/i` | url | Mirai | ThreatFox | 2026-12-16 18:19:16 UTC |
+| 56 (media) | alta | `8[.]148[.]27[.]183:13369` | ip:port | NjRAT | ThreatFox | 2026-12-16 18:15:02 UTC |
+| 56 (media) | alta | `fg[.]big5loto[.]org` | domain | Vidar | ThreatFox | 2026-12-16 18:05:34 UTC |
+| 56 (media) | media | `hxxps://echallanwee[.]shop/?fbclid=IwARGoHnUorCAeDWfv1cFfxFaG5dhKh5wV8tEpPD_HGHQ1UIkVCUEmHjamUn&fbclid=IwARnzHI8BL5-PMA7WGhugIpF83w7M8EdscNETIAMTD9Budo3xE6c6o0G3Kf&fbclid=IwARgNvfV-2ld61pRrwgOlxbwm-PwGynCKzrP9IC0yvhfUKtI85o8gif_b9V&fbclid=IwAR8lzx-sGw9FziV-alNiqkTiqgEVp2n9uAcK8fbY9n11SII0X6JncDVCP2&fbclid=IwARUomzzWwyBtauxHVHdSQQUmECahTArfpWDOBUaukTthIv-Ta_pLfPq1hy` | url | Unknown malware | ThreatFox | 2026-12-16 18:04:25 UTC |
+| 56 (media) | media | `hxxps://ro-gold[.]com/api/g/cfg8e2d1` | url | Unknown malware | ThreatFox | 2026-12-16 17:47:31 UTC |
+| 56 (media) | alta | `hxxp://fotxi-146-70-116-163[.]run[.]pinggy-free[.]link:34343/TrapKilla[.]vbs?r=344574845` | url | Unknown Loader | ThreatFox | 2026-12-16 17:38:28 UTC |
+| 56 (media) | alta | `43[.]173[.]27[.]204:45` | ip:port | Mirai | ThreatFox | 2026-12-16 17:16:12 UTC |
 | 56 (media) | alta | `f[.]msf77[.]org` | domain | Vidar | ThreatFox | 2026-12-16 08:05:34 UTC |
-| 56 (media) | alta | `yn[.]betung4d[.]org` | domain | Vidar | ThreatFox | 2026-12-16 08:05:34 UTC |
 
 ### CVEs explotados activamente (CISA KEV, últimos 14 días)
 
 | CVE | Producto | Añadido | Ransomware |
 |---|---|---|---|
+| CVE-2022-32793 | Apple Multiple Products | 2026-12-16 | Unknown |
+| CVE-2022-26771 | Apple Multiple Products | 2026-12-16 | Unknown |
+| CVE-2024-3157 | Google Chromium | 2026-12-16 | Unknown |
+| CVE-2026-120017 | SAP NetWeaver AS ABAP and ABAP Platform | 2026-12-16 | Unknown |
+| CVE-2025-29927 | Vercel Next.js | 2026-12-16 | Unknown |
+| CVE-2026-86934 | Claris FileMaker Server | 2026-12-16 | Unknown |
+| CVE-2026-58072 | Veeam Service Provider Console | 2026-12-16 | Unknown |
+| CVE-2026-58073 | Veeam Service Provider Console | 2026-12-16 | Unknown |
+| CVE-2026-41225 | F5 BIG-IP | 2026-12-16 | Unknown |
+| CVE-2025-54249 | Adobe Experience Manager | 2026-12-16 | Unknown |
+| CVE-2025-4576 | Liferay Portal and DXP | 2026-12-16 | Unknown |
+| CVE-2025-4123 | Grafana Grafana | 2026-12-16 | Unknown |
+| CVE-2025-4388 | Liferay Portal and DXP | 2026-12-16 | Unknown |
+| CVE-2025-46337 | ADOdb ADOdb | 2026-12-16 | Unknown |
+| CVE-2024-38474 | Apache HTTP Server | 2026-12-16 | Unknown |
+| CVE-2024-25608 | Liferay Portal and DXP | 2026-12-16 | Unknown |
+| CVE-2024-37152 | Argo Project Argo CD | 2026-12-16 | Unknown |
+| CVE-2023-45648 | Apache Tomcat | 2026-12-16 | Unknown |
+| CVE-2022-0342 | Zyxel Multiple Firewalls | 2026-12-16 | Unknown |
+| CVE-2026-142383 | Fortinet FortiWeb | 2026-12-16 | Unknown |
+| CVE-2026-131524 | Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software | 2026-12-16 | Unknown |
 | CVE-2026-142119 | ONLYOFFICE Workspace | 2026-12-15 | Unknown |
 | CVE-2026-123903 | Broadcom VMware vCenter Server | 2026-12-15 | Unknown |
 | CVE-2026-140097 | Vite Vite | 2026-12-11 | Unknown |
 | CVE-2026-136858 | JetBrains TeamCity | 2026-12-10 | Unknown |
-| CVE-2026-147577 | Fortinet FortiAnalyzer and FortiManager | 2026-12-10 | Unknown |
-| CVE-2026-0342 | Palo Alto Networks PAN-OS | 2026-12-10 | Unknown |
-| CVE-2026-105519 | Microsoft Windows | 2026-12-10 | Unknown |
-| CVE-2026-23871 | Meta Platforms WhatsApp | 2026-12-09 | Unknown |
-| CVE-2026-52910 | Linux Kernel | 2026-12-09 | Unknown |
-| CVE-2026-142748 | Microsoft .NET Framework | 2026-12-09 | Known |
-| CVE-2026-145717 | F5 BIG-IP APM | 2026-12-09 | Unknown |
-| CVE-2026-144435 | F5 AI Guardrails and Red Team | 2026-12-09 | Unknown |
-| CVE-2026-131530 | Cisco Secure Email Gateway | 2026-12-09 | Unknown |
-| CVE-2026-145693 | Microsoft Exchange Server | 2026-12-07 | Unknown |
-| CVE-2026-139934 | Microsoft Azure API Management (APIM) | 2026-12-04 | Unknown |
-| CVE-2026-80325 | Ping Identity PingIDM | 2026-12-04 | Unknown |
-| CVE-2026-80326 | Ping Identity PingIDM | 2026-12-04 | Unknown |
-| CVE-2026-87887 | Acronis Acronis Backup | 2026-12-03 | Unknown |
 
 ### Avisos de seguridad de los últimos 7 días
 
-**356** avisos de 24/26 fuentes (fabricantes, CERT, exploits y noticias) · **75** de algo que ya se explota · **9** de día cero · **23** sin parche
+**357** avisos de 25/26 fuentes (fabricantes, CERT, exploits y noticias) · **71** de algo que ya se explota · **11** de día cero · **20** sin parche
 
-**Lo más citado:** CVE-2026-142748 (9 fuentes, KEV) · CVE-2026-105519 (7 fuentes, KEV) · CVE-2026-131530 (7 fuentes, KEV) · CVE-2026-145705 (6 fuentes) · CVE-2026-147577 (5 fuentes, KEV) · CVE-2026-0342 (4 fuentes, KEV) · CVE-2026-111497 (4 fuentes, KEV) · CVE-2026-140097 (3 fuentes, KEV)
+**Lo más citado:** CVE-2026-142748 (8 fuentes, KEV) · CVE-2026-105519 (7 fuentes, KEV) · CVE-2026-145705 (5 fuentes) · CVE-2026-131530 (5 fuentes, KEV) · CVE-2026-147577 (5 fuentes, KEV) · CVE-2026-0342 (4 fuentes, KEV) · CVE-2026-140097 (3 fuentes, KEV) · CVE-2026-105819 (2 fuentes)
 
 | Fecha | Fuente | Aviso | Señales |
 |---|---|---|---|
+| 2026-12-16 | BleepingComputer | [Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks](https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/) | explotada |
+| 2026-12-16 | Segu-Info | [Vulnerabilidades críticas de ModSecurity permiten filtrar secretos en servidores Apache](http://blog.segu-info.com.ar/2026/12/vulnerabilidades-criticas-de.html) | crítica |
+| 2026-12-16 | Cisco | [Cisco Advance Notification for Publication of December 16, 2026, Security Advisories](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-notice-j8koP0jH?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Advance%20Notification%20for%20Publication%20of%20December%2016,%202026,%20Security%20Advisories%26vs_k=1) | explotada, crítica |
+| 2026-12-16 | Cisco | [Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software VPN Web Server R](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Secure%20Firewall%20Adaptive%20Security%20Appliance%20and%20Secure%20Firewall%20Threat%20Defense%20Software%20VPN%20Web%20Server%20Remote%20Code%20Execution%20Vulnerability%26vs_k=1) | explotada, crítica |
+| 2026-12-16 | Ubuntu | [USN-9847-1: Linux kernel vulnerabilities](https://ubuntu.com/security/notices/USN-9847-1) | explotada |
+| 2026-12-16 | BleepingComputer | [CISA warns of critical VMware vCenter Server flaw exploited in attacks](https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/) | explotada, crítica |
+| 2026-12-16 | SecurityWeek | [Recently Patched FortiWeb Vulnerability Comes Under Attack](https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/) | explotada, crítica |
+| 2026-12-16 | Segu-Info | [Oracle24Shell: vulnerabilidad crítica en Oracle &gt;9 y con 24 años de antiguedad](http://blog.segu-info.com.ar/2026/12/oracle24shell-vulnerabilidad-critica-en.html) | día cero, crítica |
+| 2026-12-16 | The Hacker News | [GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images](https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html) | crítica |
+| 2026-12-16 | SecurityWeek | [Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks](https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/) | explotada |
+| 2026-12-16 | The Hacker News | [Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts](https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html) | explotada |
+| 2026-12-16 | SecurityWeek | [CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day](https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/) | explotada, día cero |
+| 2026-12-16 | INCIBE-CERT · industrial | [Escritura fuera de límites en Smart Home Controller II de Bosch](https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/escritura-fuera-de-limites-en-smart-home-controller-ii-de-bosch) | crítica |
 | 2026-12-16 | BleepingComputer | [CISA: Ransomware gangs now exploiting VMware auth bypass flaw](https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/) | explotada |
 | 2026-12-16 | SecurityWeek | [Critical VMware vCenter Flaw Exploited in AI-Assisted Attack](https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/) | explotada, crítica |
 | 2026-12-16 | The Hacker News | [CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks](https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html) | explotada, crítica |
@@ -297,62 +317,49 @@ python main.py
 | 2026-12-15 | The Hacker News | [Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers](https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html) | explotada, crítica |
 | 2026-12-15 | BleepingComputer | [Hackers automate NemesIIS exploitation with self-spreading malware](https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/) | explotada |
 | 2026-12-15 | INCIBE-CERT · industrial | [Múltiples vulnerabilidades en productos de Siemens](https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-siemens-2) | explotada |
-| 2026-12-15 | Ubuntu | [USN-9805-1: UnRAR vulnerabilities](https://ubuntu.com/security/notices/USN-9805-1) | explotada |
-| 2026-12-15 | GitLab | [GitLab Critical Patch Release: 19.6.4, 19.5.11, 19.4.13](https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-4-released/) | crítica |
-| 2026-12-14 | Ubuntu | [USN-9802-1: Axis vulnerabilities](https://ubuntu.com/security/notices/USN-9802-1) | explotada |
-| 2026-12-14 | BleepingComputer | [Critical Python fastcore flaw unpatched 5 months after disclosure](https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/) | sin parche, crítica |
-| 2026-12-14 | Segu-Info | [#NemesIIS: cómo comprobar la exposición de IIS y buscar explotación](http://blog.segu-info.com.ar/2026/12/nemesiis-como-comprobar-la-exposicion.html) | explotada, día cero, sin parche |
-| 2026-12-14 | Microsoft | [CVE-2026-105519 Microsoft Internet Information Services Remote Code Execution Vulnerability](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519) | explotada |
-| 2026-12-14 | Ubuntu | [USN-9797-1: Puppet vulnerabilities](https://ubuntu.com/security/notices/USN-9797-1) | explotada |
-| 2026-12-14 | SecurityWeek | [Critical Vite Vulnerability Exploited Before CVE Publication](https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/) | explotada, crítica |
-| 2026-12-14 | The Hacker News | [Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks](https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html) | explotada, día cero |
-| 2026-12-14 | Segu-Info | [Vulnerabilidades críticas en MediaTek permiten unirse a redes WPA2/WPA3 (afectados ASUS, Xiaomi, TP-Link, Ubiq](http://blog.segu-info.com.ar/2026/12/vulnerabilidades-criticas-en-mediatek.html) | crítica |
-| 2026-12-14 | The Hacker News | [Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers](https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html) | explotada |
-| 2026-12-14 | INCIBE-CERT | [Múltiples vulnerabilidades en NetScaler Console de Citrix](https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-netscaler-console-de-citrix) | crítica |
-| 2026-12-14 | INCIBE-CERT | [Inyección de código en Vault de Autodesk](https://www.incibe.es/incibe-cert/alerta-temprana/avisos/inyeccion-de-codigo-en-vault-de-autodesk) | explotada |
-| 2026-12-14 | INCIBE-CERT · industrial | [\[Actualización 15/12/2026\] Inyección de código en FactoryTalk Services Platform de Rockwell Automation](https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/inyeccion-de-codigo-en-factorytalk-services-platform-de-rockwell-automation) | explotada |
+| 2026-12-15 | Zero Day Initiative | [ZDI-26-1268: Oracle Database XML DB Authorization Parsing Integer Underflow Remote Code Execution Vulnerabilit](http://www.zerodayinitiative.com/advisories/ZDI-26-1268/) | crítica |
 
 ### Vulnerabilidades de los últimos 7 días
 
-**4334** CVE publicados · **6** ya explotados · **112** urgentes · **299** con CVSS ≥ 9 · **257** paquetes maliciosos en los registros · **0** con exploit en Exploit-DB · **6** explotados desde el primer día
+**4791** CVE publicados · **6** ya explotados · **127** urgentes · **389** con CVSS ≥ 9 · **262** paquetes maliciosos en los registros · **0** con exploit en Exploit-DB · **5** explotados desde el primer día
 
 Prioridad: *explotada* (CISA KEV o SSVC «active») > *urgente* (EPSS ≥ 10 %, o CVSS ≥ 9 con EPSS ≥ 1 % o prueba de concepto) > *alta* (CVSS ≥ 7, percentil EPSS ≥ 90 o PoC). Un exploit de Exploit-DB cuenta como prueba de concepto.
 
 | Prioridad | CVE | Fabricante | CVSS | EPSS | Publicado |
 |---|---|---|---|---|---|
-| explotada | CVE-2026-105519 | Microsoft | 8.1 | 87.9 % | 2026-12-10 |
-| explotada | CVE-2026-145717 | F5 | 9.3 | 12.5 % | 2026-12-09 |
+| explotada | CVE-2026-105519 | Microsoft | 8.1 | 95.8 % | 2026-12-10 |
 | explotada | CVE-2026-131530 | Cisco | 6.5 | 10.0 % | 2026-12-09 |
-| explotada | CVE-2026-144435 | F5 | 8.5 | 5.1 % | 2026-12-09 |
+| explotada | CVE-2026-0342 | Palo Alto Networks | 7.5 | 4.3 % | 2026-12-09 |
 | explotada | CVE-2026-147577 | Fortinet | 9.8 | 4.0 % | 2026-12-09 |
-| explotada | CVE-2026-0342 | Palo Alto Networks | 7.5 | 1.6 % | 2026-12-09 |
+| explotada | CVE-2026-142383 | Fortinet | 9.8 | 2.5 % | 2026-12-09 |
+| explotada | CVE-2026-131524 | Cisco | 10.0 | — | 2026-12-16 |
 | urgente | CVE-2026-116625 | WordPress (plugins) | 9.8 | 6.1 % | 2026-12-10 |
 | urgente | CVE-2026-151073 | D-Link | 9.3 | 5.2 % | 2026-12-13 |
 | urgente | CVE-2026-100284 | — | 9.3 | 5.0 % | 2026-12-10 |
-| urgente | CVE-2026-57591 | — | 9.1 | 4.3 % | 2026-12-11 |
-| urgente | CVE-2026-151154 | — | 9.3 | 3.8 % | 2026-12-14 |
+| urgente | CVE-2026-151154 | — | 9.3 | 4.7 % | 2026-12-14 |
+| urgente | CVE-2026-57591 | — | 9.1 | 4.6 % | 2026-12-11 |
 | urgente | CVE-2026-91031 | — | 9.3 | 3.7 % | 2026-12-11 |
-| urgente | CVE-2026-151118 | Trendnet | 9.3 | 3.6 % | 2026-12-14 |
+| urgente | CVE-2026-151105 | — | 9.3 | 3.7 % | 2026-12-14 |
 | urgente | CVE-2026-149307 | D-Link | 9.3 | 3.3 % | 2026-12-10 |
 | urgente | CVE-2026-150428 | — | 9.4 | 3.3 % | 2026-12-12 |
 | urgente | CVE-2026-52881 | Código abierto (GitHub) | 9.2 | 3.2 % | 2026-12-09 |
-| urgente | CVE-2026-151105 | — | 9.3 | 3.2 % | 2026-12-14 |
-| urgente | CVE-2026-151302 | Tenda | 10.0 | 3.2 % | 2026-12-14 |
+| urgente | CVE-2026-57593 | — | 9.0 | 3.1 % | 2026-12-11 |
+| urgente | CVE-2026-152163 | D-Link | 10.0 | 3.0 % | 2026-12-15 |
 | urgente | CVE-2026-150724 | D-Link | 9.1 | 3.0 % | 2026-12-13 |
-| urgente | CVE-2026-57593 | — | 9.0 | 3.0 % | 2026-12-11 |
 | urgente | CVE-2026-148955 | D-Link | 9.3 | 3.0 % | 2026-12-10 |
 | urgente | CVE-2026-137827 | Apache | 9.8 | 2.9 % | 2026-12-10 |
-| urgente | CVE-2026-147791 | — | 9.3 | 2.8 % | 2026-12-09 |
+| urgente | CVE-2026-151118 | Trendnet | 9.3 | 2.9 % | 2026-12-14 |
+| urgente | CVE-2026-151302 | Tenda | 10.0 | 2.8 % | 2026-12-14 |
+| urgente | CVE-2026-151994 | D-Link | 9.8 | 2.6 % | 2026-12-15 |
 | urgente | CVE-2026-149309 | D-Link | 9.3 | 2.6 % | 2026-12-10 |
-| urgente | CVE-2026-132226 | — | 9.2 | 2.6 % | 2026-12-11 |
 
 ### Lenguajes (registros de paquetes, últimos 7 días)
 
 | Lenguaje | Estado | Paquetes maliciosos | Avisos críticos / altos |
 |---|---|---|---|
-| JavaScript / TypeScript (npm) | 🔴 paquetes maliciosos | 230 | 10 / 24 |
-| Python (PyPI) | 🔴 paquetes maliciosos | 16 | 0 / 9 |
-| Java / Kotlin (Maven) | 🟠 avisos críticos | 0 | 2 / 13 |
+| JavaScript / TypeScript (npm) | 🔴 paquetes maliciosos | 234 | 11 / 24 |
+| Python (PyPI) | 🔴 paquetes maliciosos | 17 | 0 / 10 |
+| Java / Kotlin (Maven) | 🟠 avisos críticos | 0 | 2 / 14 |
 | .NET (C#) (NuGet) | 🔴 el lenguaje se explota | 0 | 2 / 16 |
 | PHP (Packagist) | 🟠 avisos críticos | 0 | 1 / 1 |
 | Go (Go modules) | 🔴 paquetes maliciosos | 1 | 4 / 7 |
@@ -367,20 +374,20 @@ Prioridad: *explotada* (CISA KEV o SSVC «active») > *urgente* (EPSS ≥ 10 %, 
 
 | Sistema | Estado | CVE nuevos | CVSS ≥ 9 | En KEV (30 días) |
 |---|---|---|---|---|
-| Aplicaciones web y CMS | 🔴 explotación activa | 1199 | 51 | 5 |
-| Red, VPN y firewalls | 🔴 explotación activa | 55 | 13 | 7 |
-| Software empresarial | 🔴 explotación activa | 312 | 24 | 3 |
-| Linux | 🔴 explotación activa | 213 | 16 | 2 |
-| Windows y Microsoft | 🔴 explotación activa | 25 | 3 | 3 |
-| Virtualización y nube | 🔴 explotación activa | 30 | 2 | 3 |
+| Aplicaciones web y CMS | 🔴 explotación activa | 1175 | 52 | 10 |
+| Red, VPN y firewalls | 🔴 explotación activa | 63 | 13 | 11 |
+| Linux | 🔴 explotación activa | 540 | 16 | 2 |
+| Software empresarial | 🔴 explotación activa | 305 | 25 | 9 |
+| Windows y Microsoft | 🔴 explotación activa | 29 | 3 | 3 |
+| Apple (macOS · iOS) | 🔴 explotación activa | 340 | 16 | 2 |
+| Virtualización y nube | 🔴 explotación activa | 40 | 2 | 3 |
+| Navegadores | 🔴 explotación activa | 239 | 58 | 1 |
 | Lenguajes y entornos de ejecución | 🔴 explotación activa | 0 | 0 | 1 |
-| Otros | 🔴 explotación activa | 1466 | 118 | 23 |
-| Librerías de código abierto | 🟠 riesgo alto | 251 | 33 | 0 |
-| Routers domésticos, IoT y cámaras | 🟠 riesgo alto | 61 | 27 | 0 |
-| IA y agentes (LLM · MCP) | 🟠 riesgo alto | 71 | 5 | 0 |
-| Apple (macOS · iOS) | 🟠 riesgo alto | 339 | 4 | 0 |
-| Servidores y servicios | 🟠 riesgo alto | 52 | 2 | 0 |
-| Industrial (OT · ICS) | 🟠 riesgo alto | 2 | 1 | 0 |
-| Navegadores | 🟢 vigilar | 239 | 0 | 0 |
-| Android | 🟢 vigilar | 19 | 0 | 0 |
+| Otros | 🔴 explotación activa | 1611 | 129 | 26 |
+| Routers domésticos, IoT y cámaras | 🟠 riesgo alto | 74 | 32 | 0 |
+| Librerías de código abierto | 🟠 riesgo alto | 242 | 33 | 0 |
+| IA y agentes (LLM · MCP) | 🟠 riesgo alto | 64 | 5 | 0 |
+| Servidores y servicios | 🟠 riesgo alto | 42 | 2 | 0 |
+| Industrial (OT · ICS) | 🟠 riesgo alto | 7 | 3 | 0 |
+| Android | 🟢 vigilar | 20 | 0 | 0 |
 <!-- CTI:END -->
