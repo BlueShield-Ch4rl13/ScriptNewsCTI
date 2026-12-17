@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-17 17:43",
+ "generado_utc": "2026-12-17 21:54",
  "ventana_dias": 7,
  "fuentes": {
   "nvd": "ok",
@@ -10,66 +10,26 @@
   "github_advisories": "ok"
  },
  "resumen": {
-  "cves": 4512,
-  "criticos": 408,
-  "explotados": 2,
-  "urgentes": 116,
-  "epss_10": 1,
-  "sin_puntuar": 509,
+  "cves": 4564,
+  "criticos": 427,
+  "explotados": 4,
+  "urgentes": 105,
+  "epss_10": 0,
+  "sin_puntuar": 413,
   "por_prioridad": {
-   "explotada": 2,
-   "urgente": 116,
-   "alta": 2189,
-   "media": 1486,
-   "baja": 719
+   "explotada": 4,
+   "urgente": 105,
+   "alta": 2285,
+   "media": 1537,
+   "baja": 633
   },
-  "paquetes_maliciosos": 313,
+  "paquetes_maliciosos": 320,
   "exploit_publico": 0,
-  "poc_github": 76,
+  "poc_github": 59,
   "ransomware": 0,
-  "dia_cero": 2
+  "dia_cero": 4
  },
  "cves": [
-  {
-   "cve": "CVE-2026-105519",
-   "publicado": "2026-12-10",
-   "prioridad": "explotada",
-   "cvss": 8.1,
-   "gravedad": "high",
-   "epss": 0.98573,
-   "epss_percentil": 0.99922,
-   "kev": true,
-   "categoria": "microsoft",
-   "fabricante": "Microsoft",
-   "cwe": [
-    "CWE-41"
-   ],
-   "estado_nvd": "Undergoing Analysis",
-   "exploit_publico": "github",
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": true,
-   "explotacion_ssvc": "active",
-   "descripcion": "Improper resolution of path equivalence in Microsoft Internet Information Services allows an unauthorized attacker to execute code over a network.",
-   "avisos": [
-    {
-     "fuente": "siemens",
-     "nombre": "Siemens ProductCERT",
-     "enlace": "https://cert-portal.siemens.com/productcert/html/ssa-135195.html"
-    },
-    {
-     "fuente": "seguinfo",
-     "nombre": "Segu-Info",
-     "enlace": "http://blog.segu-info.com.ar/2026/12/nemesiis-como-comprobar-la-exposicion.html"
-    },
-    {
-     "fuente": "msrc",
-     "nombre": "Microsoft",
-     "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519"
-    }
-   ],
-   "avisos_total": 9
-  },
   {
    "cve": "CVE-2026-131524",
    "publicado": "2026-12-16",
@@ -103,12 +63,108 @@
      "enlace": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/"
     },
     {
-     "fuente": "cert_fr",
-     "nombre": "CERT-FR · alertas",
-     "enlace": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-023/"
+     "fuente": "incibe",
+     "nombre": "INCIBE-CERT",
+     "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/desbordamiento-de-bufer-en-productos-de-cisco-0"
     }
    ],
-   "avisos_total": 6
+   "avisos_total": 7
+  },
+  {
+   "cve": "CVE-2026-151754",
+   "publicado": "2026-12-16",
+   "prioridad": "explotada",
+   "cvss": 9.8,
+   "gravedad": "critical",
+   "epss": 0.01145,
+   "epss_percentil": 0.68357,
+   "kev": true,
+   "categoria": "red",
+   "fabricante": "Barracuda Networks",
+   "cwe": [
+    "CWE-306",
+    "CWE-78"
+   ],
+   "estado_nvd": "Analyzed",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": true,
+   "explotacion_ssvc": "active",
+   "descripcion": "Improper neutralization of special elements used in an OS command in a mail log-related web endpoint in Barracuda Email Security Gateway builds before 9.4.0.033 allows unauthenticated remote attackers to execute operating-system commands with the privileges of the web service via…",
+   "avisos": [
+    {
+     "fuente": "cisa",
+     "nombre": "CISA",
+     "enlace": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+    }
+   ],
+   "avisos_total": 1
+  },
+  {
+   "cve": "CVE-2026-133146",
+   "publicado": "2026-12-17",
+   "prioridad": "explotada",
+   "cvss": 9.5,
+   "gravedad": "critical",
+   "epss": null,
+   "epss_percentil": null,
+   "kev": true,
+   "categoria": "otros",
+   "fabricante": "Ping Identity",
+   "cwe": [
+    "CWE-184"
+   ],
+   "estado_nvd": "Received",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": true,
+   "explotacion_ssvc": "active",
+   "descripcion": "An improper validation vulnerability exists in default, unhardened self-hosted deployments of PingAM (including standalone PingAM with PingIDM and ForgeOps deployments) when self-service registration journeys are exposed in the top-level realm. Under these conditions, an attacker…",
+   "avisos": [
+    {
+     "fuente": "cisa",
+     "nombre": "CISA",
+     "enlace": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+    }
+   ],
+   "avisos_total": 1
+  },
+  {
+   "cve": "CVE-2026-154269",
+   "publicado": "2026-12-17",
+   "prioridad": "explotada",
+   "cvss": 5.3,
+   "gravedad": "medium",
+   "epss": null,
+   "epss_percentil": null,
+   "kev": true,
+   "categoria": "web",
+   "fabricante": "Drupal",
+   "cwe": [
+    "CWE-863"
+   ],
+   "estado_nvd": "Received",
+   "exploit_publico": "github",
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": true,
+   "explotacion_ssvc": "active",
+   "descripcion": "Incorrect Authorization vulnerability in Drupal Drupal core allows Forceful Browsing. This issue affects Drupal core versions: from 0.0.0 to 10.6.24, from 11.0.0 to 11.4.15, from 11.5.0 to 11.5.1, from 12.0.0 to 12.0.1.",
+   "avisos": [
+    {
+     "fuente": "cisa",
+     "nombre": "CISA",
+     "enlace": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+    },
+    {
+     "fuente": "incibe",
+     "nombre": "INCIBE-CERT",
+     "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/divulgacion-de-informacion-en-el-modulo-jsonapi-del-nucleo-de-drupal"
+    }
+   ],
+   "avisos_total": 2
   },
   {
    "cve": "CVE-2026-151073",
@@ -124,37 +180,13 @@
    "cwe": [
     "CWE-78"
    ],
-   "estado_nvd": "Received",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "D-Link DIR-820LW rev A1 firmware through 1.01ALB12 contains an os command injection vulnerability in the ncc2 mydlink dispatcher via the api_page parameter. Unauthenticated attackers can send a crafted request with api_name=login and an api_page value containing shell metacharact…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
-   "cve": "CVE-2026-100284",
-   "publicado": "2026-12-10",
-   "prioridad": "urgente",
-   "cvss": 9.3,
-   "gravedad": "critical",
-   "epss": 0.05029,
-   "epss_percentil": 0.9265,
-   "kev": false,
-   "categoria": "otros",
-   "fabricante": "",
-   "cwe": [
-    "CWE-78"
-   ],
    "estado_nvd": "Awaiting Analysis",
    "exploit_publico": null,
    "exploitdb": null,
    "ransomware": false,
    "dia_cero": false,
    "explotacion_ssvc": "none",
-   "descripcion": "Multiple OS command injection vulnerabilities in the SNMP management CGI (/cgi-bin/snmp_mgr.cgi) of Western Digital My Cloud OS 3 firmware allow a remote, unauthenticated attacker to execute arbitrary commands with root privileges through crafted HTTP requests to the uid paramete…",
+   "descripcion": "D-Link DIR-820LW rev A1 firmware through 1.01ALB12 contains an os command injection vulnerability in the ncc2 mydlink dispatcher via the api_page parameter. Unauthenticated attackers can send a crafted request with api_name=login and an api_page value containing shell metacharact…",
    "avisos": [],
    "avisos_total": 0
   },
@@ -307,31 +339,6 @@
    "dia_cero": false,
    "explotacion_ssvc": "none",
    "descripcion": "A vulnerability has been found in ADSLR HV MB4P up to 20261112. The affected element is an unknown function of the file /var/html/webserver of the component Firmware Upload Handler. Such manipulation leads to os command injection. The attack may be launched remotely. The vendor w…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
-   "cve": "CVE-2026-154143",
-   "publicado": "2026-12-16",
-   "prioridad": "urgente",
-   "cvss": 9.9,
-   "gravedad": "critical",
-   "epss": 0.0321,
-   "epss_percentil": 0.88808,
-   "kev": false,
-   "categoria": "otros",
-   "fabricante": "",
-   "cwe": [
-    "CWE-77",
-    "CWE-78"
-   ],
-   "estado_nvd": "Deferred",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": null,
-   "descripcion": "A vulnerability has been found in HestiaCP up to 1.10.5. This affects the function is_format_valid of the file func/main.sh of the component Web Domain Proxy. The manipulation of the argument v_proxy_ext leads to os command injection. Remote exploitation of the attack is possible…",
    "avisos": [],
    "avisos_total": 0
   },
@@ -584,36 +591,6 @@
    "avisos_total": 0
   },
   {
-   "cve": "CVE-2026-28333",
-   "publicado": "2026-12-10",
-   "prioridad": "urgente",
-   "cvss": 9.9,
-   "gravedad": "critical",
-   "epss": 0.02305,
-   "epss_percentil": 0.84221,
-   "kev": false,
-   "categoria": "empresarial",
-   "fabricante": "SolarWinds",
-   "cwe": [
-    "CWE-749"
-   ],
-   "estado_nvd": "Awaiting Analysis",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "SolarWinds Web Help Desk was found to be affected by a remote code execution vulnerability when an injected malicious payload is processed by the application. User authentication is required.",
-   "avisos": [
-    {
-     "fuente": "incibe",
-     "nombre": "INCIBE-CERT",
-     "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-web-help-desk-de-solarwinds-0"
-    }
-   ],
-   "avisos_total": 1
-  },
-  {
    "cve": "CVE-2026-152160",
    "publicado": "2026-12-15",
    "prioridad": "urgente",
@@ -637,36 +614,6 @@
    "descripcion": "A vulnerability has been found in Netis NC63 3.0.0.3327. Affected by this issue is some unknown functionality of the component Wake-on-LAN/WPS-PIN. Such manipulation of the argument wakeup_mac/pin_host leads to os command injection. The attack can be launched remotely. The exploi…",
    "avisos": [],
    "avisos_total": 0
-  },
-  {
-   "cve": "CVE-2026-28334",
-   "publicado": "2026-12-10",
-   "prioridad": "urgente",
-   "cvss": 9.1,
-   "gravedad": "critical",
-   "epss": 0.02239,
-   "epss_percentil": 0.83745,
-   "kev": false,
-   "categoria": "empresarial",
-   "fabricante": "SolarWinds",
-   "cwe": [
-    "CWE-94"
-   ],
-   "estado_nvd": "Awaiting Analysis",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "SolarWinds Web Help Desk was found to be affected by a remote code execution vulnerability when an injected malicious payload is processed by the application. User authentication with admin privileges is required.",
-   "avisos": [
-    {
-     "fuente": "incibe",
-     "nombre": "INCIBE-CERT",
-     "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-web-help-desk-de-solarwinds-0"
-    }
-   ],
-   "avisos_total": 1
   },
   {
    "cve": "CVE-2026-152162",
@@ -857,7 +804,7 @@
    "exploitdb": null,
    "ransomware": false,
    "dia_cero": false,
-   "explotacion_ssvc": null,
+   "explotacion_ssvc": "poc",
    "descripcion": "In Eclipse Grizzly Memcached versions before 1.4.1, the client deserializes cache values whose flags mark them as Java objects using ObjectInputStream without any ObjectInputFilter. A party that can write to the memcached server, control a memcached node, or tamper with the plain…",
    "avisos": [],
    "avisos_total": 0
@@ -959,30 +906,6 @@
    "avisos_total": 0
   },
   {
-   "cve": "CVE-2026-126961",
-   "publicado": "2026-12-10",
-   "prioridad": "urgente",
-   "cvss": 9.8,
-   "gravedad": "critical",
-   "epss": 0.01544,
-   "epss_percentil": 0.76295,
-   "kev": false,
-   "categoria": "otros",
-   "fabricante": "",
-   "cwe": [
-    "CWE-502"
-   ],
-   "estado_nvd": "Deferred",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "Devman OpenCart Google Marketing Tools Extension product_id_key Deserialization of Untrusted Data Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of Devman OpenCart Google Marketing Tools. Authent…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
    "cve": "CVE-2026-127507",
    "publicado": "2026-12-15",
    "prioridad": "urgente",
@@ -1010,12 +933,17 @@
      "enlace": "http://blog.segu-info.com.ar/2026/12/oracle24shell-vulnerabilidad-critica-en.html"
     },
     {
+     "fuente": "incibe",
+     "nombre": "INCIBE-CERT",
+     "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-oracle-1"
+    },
+    {
      "fuente": "zdi",
      "nombre": "Zero Day Initiative",
      "enlace": "http://www.zerodayinitiative.com/advisories/ZDI-26-1268/"
     }
    ],
-   "avisos_total": 2
+   "avisos_total": 3
   },
   {
    "cve": "CVE-2026-121878",
@@ -1043,9 +971,14 @@
      "fuente": "incibe_sci",
      "nombre": "INCIBE-CERT · industrial",
      "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/uso-de-credenciales-codificadas-en-sicam-fsi-manager-de-siemens"
+    },
+    {
+     "fuente": "zdi",
+     "nombre": "Zero Day Initiative",
+     "enlace": "http://www.zerodayinitiative.com/advisories/ZDI-26-1281/"
     }
    ],
-   "avisos_total": 1
+   "avisos_total": 2
   },
   {
    "cve": "CVE-2026-145393",
@@ -1096,31 +1029,6 @@
    "avisos_total": 0
   },
   {
-   "cve": "CVE-2026-149771",
-   "publicado": "2026-12-10",
-   "prioridad": "urgente",
-   "cvss": 9.8,
-   "gravedad": "critical",
-   "epss": 0.01426,
-   "epss_percentil": 0.74335,
-   "kev": false,
-   "categoria": "web",
-   "fabricante": "",
-   "cwe": [
-    "CWE-306",
-    "CWE-918"
-   ],
-   "estado_nvd": "Awaiting Analysis",
-   "exploit_publico": "github",
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "An authentication bypass vulnerability exists in the bundled Hawtio management console of OpenNMS Meridian and Horizon. The vulnerability affects only installations that have the Hawtio console (the opennms-webapp-hawtio package) installed. The default opennms/horizon open-source…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
    "cve": "CVE-2026-152762",
    "publicado": "2026-12-15",
    "prioridad": "urgente",
@@ -1143,60 +1051,6 @@
    "descripcion": "XWiki Platform is a generic wiki platform. A vulnerability present in the root parameter of the Children macro allows a guest user to perform remote code execution. The vulnerability impacts XWiki since 17.3.0, and since 16.10.6 on the 16.10 branch. The vulnerability has been pat…",
    "avisos": [],
    "avisos_total": 0
-  },
-  {
-   "cve": "CVE-2026-57482",
-   "publicado": "2026-12-10",
-   "prioridad": "urgente",
-   "cvss": 9.3,
-   "gravedad": "critical",
-   "epss": 0.01381,
-   "epss_percentil": 0.73565,
-   "kev": false,
-   "categoria": "oss",
-   "fabricante": "Código abierto (GitHub)",
-   "cwe": [
-    "CWE-22"
-   ],
-   "estado_nvd": "Received",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "Aerospike Database Server is a flash-optimized, in-memory NoSQL database. From 3.1.3 until 5.7.0.32, 7.1.0.25, 7.2.0.19, 8.0.0.17, and 8.1.2.2, the udf-put info-protocol command on TCP port 3000 accepts path traversal sequences in its filename parameter because udf_cask_info_put(…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
-   "cve": "CVE-2026-127238",
-   "publicado": "2026-12-10",
-   "prioridad": "urgente",
-   "cvss": 9.8,
-   "gravedad": "critical",
-   "epss": 0.01378,
-   "epss_percentil": 0.73522,
-   "kev": false,
-   "categoria": "empresarial",
-   "fabricante": "SolarWinds",
-   "cwe": [
-    "CWE-269"
-   ],
-   "estado_nvd": "Received",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "SolarWinds Web Help Desk was found to be affected by a broken access control vulnerability that may allow an authenticated user to escalate privileges to that of an administrator.",
-   "avisos": [
-    {
-     "fuente": "incibe",
-     "nombre": "INCIBE-CERT",
-     "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-web-help-desk-de-solarwinds-0"
-    }
-   ],
-   "avisos_total": 1
   },
   {
    "cve": "CVE-2026-152679",
@@ -1237,7 +1091,7 @@
     "CWE-290"
    ],
    "estado_nvd": "Received",
-   "exploit_publico": "github",
+   "exploit_publico": null,
    "exploitdb": null,
    "ransomware": false,
    "dia_cero": false,
@@ -1468,8 +1322,14 @@
    "dia_cero": false,
    "explotacion_ssvc": "none",
    "descripcion": "Missing destination and file type validation in the file uploader, combined with an AJAX authentication bypass, allows unauthenticated arbitrary file writes and remote code execution on deployments that execute uploaded files. Affects Pandora ITSM 5.0.109-260603.",
-   "avisos": [],
-   "avisos_total": 0
+   "avisos": [
+    {
+     "fuente": "incibe",
+     "nombre": "INCIBE-CERT",
+     "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-pandora-itsm-de-pandora-fms"
+    }
+   ],
+   "avisos_total": 1
   },
   {
    "cve": "CVE-2026-150795",
@@ -1510,7 +1370,7 @@
    "cwe": [
     "CWE-95"
    ],
-   "estado_nvd": "Received",
+   "estado_nvd": "Awaiting Analysis",
    "exploit_publico": null,
    "exploitdb": null,
    "ransomware": false,
@@ -1546,7 +1406,7 @@
     "CWE-1188",
     "CWE-807"
    ],
-   "estado_nvd": "Received",
+   "estado_nvd": "Deferred",
    "exploit_publico": null,
    "exploitdb": null,
    "ransomware": false,
@@ -1655,56 +1515,6 @@
    "avisos_total": 0
   },
   {
-   "cve": "CVE-2026-93415",
-   "publicado": "2026-12-10",
-   "prioridad": "urgente",
-   "cvss": 9.9,
-   "gravedad": "critical",
-   "epss": 0.01169,
-   "epss_percentil": 0.68991,
-   "kev": false,
-   "categoria": "oss",
-   "fabricante": "Código abierto (GitHub)",
-   "cwe": [
-    "CWE-78",
-    "CWE-862"
-   ],
-   "estado_nvd": "Received",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "HAProxy OpenManager is a web-based platform for centrally managing and monitoring HAProxy environments. Prior to 1.8.10, POST /api/agents/script-templates/{platform} in backend/routers/agent.py allows any authenticated JWT holder, including the viewer role, to replace script_cont…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
-   "cve": "CVE-2026-151754",
-   "publicado": "2026-12-16",
-   "prioridad": "urgente",
-   "cvss": 9.2,
-   "gravedad": "critical",
-   "epss": 0.01145,
-   "epss_percentil": 0.68357,
-   "kev": false,
-   "categoria": "red",
-   "fabricante": "Barracuda",
-   "cwe": [
-    "CWE-306",
-    "CWE-78"
-   ],
-   "estado_nvd": "Received",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "Improper neutralization of special elements used in an OS command in a mail log-related web endpoint in Barracuda Email Security Gateway builds before 9.4.0.033 allows unauthenticated remote attackers to execute operating-system commands with the privileges of the web service via…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
    "cve": "CVE-2026-110683",
    "publicado": "2026-12-17",
    "prioridad": "urgente",
@@ -1725,30 +1535,6 @@
    "dia_cero": false,
    "explotacion_ssvc": "none",
    "descripcion": "The RSVPMaker plugin for WordPress is vulnerable to unauthorized modification of data that can lead to privilege escalation due to a missing capability check in all versions up to, and including, 12.3.7 This makes it possible for unauthenticated attackers to update arbitrary opti…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
-   "cve": "CVE-2026-149710",
-   "publicado": "2026-12-10",
-   "prioridad": "urgente",
-   "cvss": 9.2,
-   "gravedad": "critical",
-   "epss": 0.01122,
-   "epss_percentil": 0.67846,
-   "kev": false,
-   "categoria": "otros",
-   "fabricante": "",
-   "cwe": [
-    "CWE-95"
-   ],
-   "estado_nvd": "Deferred",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "XWiki Platform is a generic wiki platform. A vulnerability in the Panels.EditTranslations page allows a guest attacker to perform remote code execution. The vulnerability can only be exploited if the wiki uses multilanguage and has the panel displayed. That being said, the vulner…",
    "avisos": [],
    "avisos_total": 0
   },
@@ -1781,7 +1567,7 @@
    "cve": "CVE-2026-153406",
    "publicado": "2026-12-16",
    "prioridad": "urgente",
-   "cvss": 10.0,
+   "cvss": 9.3,
    "gravedad": "critical",
    "epss": 0.01112,
    "epss_percentil": 0.676,
@@ -1797,7 +1583,7 @@
    "exploitdb": null,
    "ransomware": false,
    "dia_cero": false,
-   "explotacion_ssvc": null,
+   "explotacion_ssvc": "poc",
    "descripcion": "A vulnerability was identified in TOTOLINK EX200 5.2.3c.7200_B20190524. Affected by this vulnerability is the function setPasswordCfg of the file /tmp/loginAuth of the component Page Authentication. The manipulation of the argument admpass/oldadmpass leads to improper access cont…",
    "avisos": [],
    "avisos_total": 0
@@ -1912,7 +1698,7 @@
    "cwe": [
     "CWE-289"
    ],
-   "estado_nvd": "Received",
+   "estado_nvd": "Deferred",
    "exploit_publico": null,
    "exploitdb": null,
    "ransomware": false,
@@ -2191,8 +1977,14 @@
    "dia_cero": false,
    "explotacion_ssvc": "poc",
    "descripcion": "A security flaw has been discovered in DrayTek Vigor2962, Vigor2962P, Vigor3910, Vigor3912 and Vigor3912S up to 4.4.6.3. Affected by this vulnerability is an unknown functionality of the component DrayOS DNS Response Handler. The manipulation results in stack-based buffer overflo…",
-   "avisos": [],
-   "avisos_total": 0
+   "avisos": [
+    {
+     "fuente": "incibe",
+     "nombre": "INCIBE-CERT",
+     "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/desbordamiento-de-bufer-en-la-pila-de-los-routers-vigor-de-draytek"
+    }
+   ],
+   "avisos_total": 1
   },
   {
    "cve": "CVE-2026-144010",
@@ -2474,7 +2266,7 @@
    "cwe": [
     "CWE-20"
    ],
-   "estado_nvd": "Received",
+   "estado_nvd": "Deferred",
    "exploit_publico": null,
    "exploitdb": null,
    "ransomware": false,
@@ -2597,7 +2389,7 @@
     "CWE-116",
     "CWE-94"
    ],
-   "estado_nvd": "Received",
+   "estado_nvd": "Deferred",
    "exploit_publico": null,
    "exploitdb": null,
    "ransomware": false,
@@ -2827,6 +2619,31 @@
    "avisos_total": 0
   },
   {
+   "cve": "CVE-2026-140986",
+   "publicado": "2026-12-16",
+   "prioridad": "urgente",
+   "cvss": 9.2,
+   "gravedad": "critical",
+   "epss": 0.00677,
+   "epss_percentil": 0.53987,
+   "kev": false,
+   "categoria": "otros",
+   "fabricante": "Eclipse",
+   "cwe": [
+    "CWE-444",
+    "CWE-460"
+   ],
+   "estado_nvd": "Received",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "poc",
+   "descripcion": "In Eclipse Grizzly versions before 5.0.4, the HTTP/2 implementation does not decode the rest of a request header block after rejecting one of its fields with a stream error (for example, a header value containing a horizontal tab, which RFC 9113 allows), nor certain header blocks…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
    "cve": "CVE-2026-150454",
    "publicado": "2026-12-13",
    "prioridad": "urgente",
@@ -2923,31 +2740,6 @@
    "avisos_total": 0
   },
   {
-   "cve": "CVE-2026-86048",
-   "publicado": "2026-12-10",
-   "prioridad": "urgente",
-   "cvss": 9.5,
-   "gravedad": "critical",
-   "epss": 0.00452,
-   "epss_percentil": 0.40844,
-   "kev": false,
-   "categoria": "oss",
-   "fabricante": "Código abierto (GitHub)",
-   "cwe": [
-    "CWE-345",
-    "CWE-807"
-   ],
-   "estado_nvd": "Received",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "poc",
-   "descripcion": "Dango is a decentralized perpetual futures exchange. From 0.20.0 until 0.28.0, process_index_price_for_pair selected the EWMA branch during non-Regular or stale sessions, and compute_impact_price used permissionless resting order-book liquidity. During recurring commodity-market …",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
    "cve": "CVE-2026-154724",
    "publicado": "2026-12-17",
    "prioridad": "urgente",
@@ -2992,30 +2784,6 @@
    "dia_cero": false,
    "explotacion_ssvc": "poc",
    "descripcion": "Edrys through commit 9aae4c8 contains an authentication bypass vulnerability that allows unauthenticated remote attackers to impersonate users by abusing the default 'secret' fallback in server/env.ts. Attackers who know a victim's e-mail can forge HMAC-SHA512 JWTs or compute log…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
-   "cve": "CVE-2026-100285",
-   "publicado": "2026-12-10",
-   "prioridad": "alta",
-   "cvss": 8.6,
-   "gravedad": "high",
-   "epss": 0.05613,
-   "epss_percentil": 0.9327,
-   "kev": false,
-   "categoria": "web",
-   "fabricante": "",
-   "cwe": [
-    "CWE-78"
-   ],
-   "estado_nvd": "Awaiting Analysis",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "Multiple OS command injection vulnerabilities in the USB backup page (/web/backups/usb_backup.php) of the Western Digital My Cloud OS 3 web interface allow a remote attacker with administrator access to execute arbitrary commands with root privileges through crafted HTTP POST req…",
    "avisos": [],
    "avisos_total": 0
   },
@@ -3141,6 +2909,31 @@
    "avisos_total": 0
   },
   {
+   "cve": "CVE-2026-154143",
+   "publicado": "2026-12-16",
+   "prioridad": "alta",
+   "cvss": 8.6,
+   "gravedad": "high",
+   "epss": 0.0321,
+   "epss_percentil": 0.88808,
+   "kev": false,
+   "categoria": "otros",
+   "fabricante": "",
+   "cwe": [
+    "CWE-77",
+    "CWE-78"
+   ],
+   "estado_nvd": "Deferred",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "poc",
+   "descripcion": "A vulnerability has been found in HestiaCP up to 1.10.5. This affects the function is_format_valid of the file func/main.sh of the component Web Domain Proxy. The manipulation of the argument v_proxy_ext leads to os command injection. Remote exploitation of the attack is possible…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
    "cve": "CVE-2026-150724",
    "publicado": "2026-12-13",
    "prioridad": "alta",
@@ -3228,7 +3021,7 @@
    "cwe": [
     "CWE-78"
    ],
-   "estado_nvd": "Received",
+   "estado_nvd": "Awaiting Analysis",
    "exploit_publico": null,
    "exploitdb": null,
    "ransomware": false,
@@ -3562,8 +3355,8 @@
    "cve": "CVE-2026-151557",
    "publicado": "2026-12-15",
    "prioridad": "alta",
-   "cvss": 7.3,
-   "gravedad": "high",
+   "cvss": 5.5,
+   "gravedad": "medium",
    "epss": 0.01863,
    "epss_percentil": 0.80365,
    "kev": false,
@@ -3578,7 +3371,7 @@
    "exploitdb": null,
    "ransomware": false,
    "dia_cero": false,
-   "explotacion_ssvc": null,
+   "explotacion_ssvc": "poc",
    "descripcion": "A vulnerability was detected in AllskyTeam Allsky up to 2026.10.01_01. Affected by this issue is the function DisplayAllskyConfig of the file html/includes/allskySettings.php of the component WebUI. The manipulation results in os command injection. The attack may be performed fro…",
    "avisos": [],
    "avisos_total": 0
@@ -3661,7 +3454,7 @@
    "cve": "CVE-2026-151771",
    "publicado": "2026-12-14",
    "prioridad": "alta",
-   "cvss": 8.8,
+   "cvss": 8.7,
    "gravedad": "high",
    "epss": 0.01837,
    "epss_percentil": 0.80068,
@@ -3671,12 +3464,12 @@
    "cwe": [
     "CWE-78"
    ],
-   "estado_nvd": "Received",
+   "estado_nvd": "Awaiting Analysis",
    "exploit_publico": null,
    "exploitdb": null,
    "ransomware": false,
    "dia_cero": false,
-   "explotacion_ssvc": null,
+   "explotacion_ssvc": "none",
    "descripcion": "D-Link DIR-816L firmware through 2.06b09_beta contains an OS command injection vulnerability in the UPnP GENA subscription handler gena.cgi that allows unauthenticated LAN attackers to run commands. Attackers can send a SUBSCRIBE request with shell metacharacters in the CALLBACK …",
    "avisos": [],
    "avisos_total": 0
@@ -3967,8 +3760,14 @@
    "dia_cero": false,
    "explotacion_ssvc": "none",
    "descripcion": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in HomeView Software Version 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. A re…",
-   "avisos": [],
-   "avisos_total": 0
+   "avisos": [
+    {
+     "fuente": "zdi",
+     "nombre": "Zero Day Initiative",
+     "enlace": "http://www.zerodayinitiative.com/advisories/ZDI-26-1279/"
+    }
+   ],
+   "avisos_total": 1
   },
   {
    "cve": "CVE-2026-104731",
@@ -4155,7 +3954,7 @@
     "CWE-22",
     "CWE-434"
    ],
-   "estado_nvd": "Received",
+   "estado_nvd": "Awaiting Analysis",
    "exploit_publico": null,
    "exploitdb": null,
    "ransomware": false,
@@ -4212,55 +4011,6 @@
    "dia_cero": false,
    "explotacion_ssvc": "poc",
    "descripcion": "Hestia Control Panel is a lightweight and powerful control panel for the modern web. Prior to 1.9.7, an authenticated HestiaCP user can place shell metacharacters in backup restore parameters handled by web/schedule/restore/index.php. bin/v-schedule-user-restore wraps the already…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
-   "cve": "CVE-2026-87007",
-   "publicado": "2026-12-10",
-   "prioridad": "alta",
-   "cvss": 7.5,
-   "gravedad": "high",
-   "epss": 0.01329,
-   "epss_percentil": 0.72505,
-   "kev": false,
-   "categoria": "oss",
-   "fabricante": "Código abierto (GitHub)",
-   "cwe": [
-    "CWE-441",
-    "CWE-918"
-   ],
-   "estado_nvd": "Received",
-   "exploit_publico": "github",
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "poc",
-   "descripcion": "fastCRW is a fast, lightweight Rust web scraper, crawler, and search API with an MCP server for AI agents. Prior to 0.30.0, crw-server applies crw_core::url_safety only to the caller-supplied URL before a request with renderJs:true enters the Chrome or LightPanda CDP rendering ti…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
-   "cve": "CVE-2026-131824",
-   "publicado": "2026-12-10",
-   "prioridad": "alta",
-   "cvss": 7.5,
-   "gravedad": "high",
-   "epss": 0.01322,
-   "epss_percentil": 0.72356,
-   "kev": false,
-   "categoria": "otros",
-   "fabricante": "",
-   "cwe": [
-    "CWE-22"
-   ],
-   "estado_nvd": "Deferred",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "AOMEI Cyber Backup AOMEIApiGateway Directory Traversal Information Disclosure Vulnerability. This vulnerability allows remote attackers to disclose sensitive information on affected installations of AOMEI Cyber Backup. Authentication is not required to exploit this vulnerability.…",
    "avisos": [],
    "avisos_total": 0
   },
@@ -4361,30 +4111,6 @@
    "avisos_total": 0
   },
   {
-   "cve": "CVE-2026-149801",
-   "publicado": "2026-12-10",
-   "prioridad": "alta",
-   "cvss": 7.8,
-   "gravedad": "high",
-   "epss": 0.013,
-   "epss_percentil": 0.7193,
-   "kev": false,
-   "categoria": "otros",
-   "fabricante": "",
-   "cwe": [
-    "CWE-78"
-   ],
-   "estado_nvd": "Deferred",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "TUXEDO Control Center 2.1.8 before 3.0.10 contains an OS command injection vulnerability in the root tccd daemon that allows local unprivileged users to execute commands as root via harvested environment variables. Attackers can start a process with shell metacharacters in DISPLA…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
    "cve": "CVE-2026-150135",
    "publicado": "2026-12-11",
    "prioridad": "alta",
@@ -4415,30 +4141,6 @@
    "avisos_total": 1
   },
   {
-   "cve": "CVE-2026-140264",
-   "publicado": "2026-12-10",
-   "prioridad": "alta",
-   "cvss": 7.7,
-   "gravedad": "high",
-   "epss": 0.01277,
-   "epss_percentil": 0.71447,
-   "kev": false,
-   "categoria": "virtualizacion",
-   "fabricante": "Docker",
-   "cwe": [
-    "CWE-22"
-   ],
-   "estado_nvd": "Awaiting Analysis",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "A path traversal vulnerability exists in Malcolm’s docker-uid-gid-setup.sh startup script. Improper neutralization of special path elements during expansion of the token allows an authenticated user with upload capabilities to cause files to be moved to arbitrary filesystem locat…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
    "cve": "CVE-2026-149265",
    "publicado": "2026-12-14",
    "prioridad": "alta",
@@ -4453,7 +4155,7 @@
     "CWE-182",
     "CWE-22"
    ],
-   "estado_nvd": "Received",
+   "estado_nvd": "Deferred",
    "exploit_publico": null,
    "exploitdb": null,
    "ransomware": false,
@@ -4484,8 +4186,14 @@
    "dia_cero": false,
    "explotacion_ssvc": "none",
    "descripcion": "A memory corruption issue was addressed with improved memory handling. This issue is fixed in iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, visionOS 27.3. A remote attacker may be able to cause a denial-of-service.",
-   "avisos": [],
-   "avisos_total": 0
+   "avisos": [
+    {
+     "fuente": "zdi",
+     "nombre": "Zero Day Initiative",
+     "enlace": "http://www.zerodayinitiative.com/advisories/ZDI-26-1278/"
+    }
+   ],
+   "avisos_total": 1
   },
   {
    "cve": "CVE-2026-152856",
@@ -4606,30 +4314,6 @@
    "dia_cero": false,
    "explotacion_ssvc": "none",
    "descripcion": "XWiki Platform is a generic wiki platform. It's possible for an attacker to perform a remote code execution by editing the title of Help.SupportPanel.Content. The vulnerability is actually located in the XWiki Velocity macro #panelheader: Help.SupportPanel.Content is one known en…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
-   "cve": "CVE-2026-149782",
-   "publicado": "2026-12-10",
-   "prioridad": "alta",
-   "cvss": 8.6,
-   "gravedad": "high",
-   "epss": 0.01228,
-   "epss_percentil": 0.70384,
-   "kev": false,
-   "categoria": "otros",
-   "fabricante": "",
-   "cwe": [
-    "CWE-502"
-   ],
-   "estado_nvd": "Awaiting Analysis",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "poc",
-   "descripcion": "APScheduler 3.0.0 through 3.11.3 contains an unsafe deserialization vulnerability that allows attackers to execute code by tampering with persistent job store records. The _reconstitute_job() methods pass stored job_state bytes to pickle.loads() without integrity checks, letting …",
    "avisos": [],
    "avisos_total": 0
   },
@@ -4815,7 +4499,7 @@
    "cwe": [
     "CWE-770"
    ],
-   "estado_nvd": "Received",
+   "estado_nvd": "Awaiting Analysis",
    "exploit_publico": null,
    "exploitdb": null,
    "ransomware": false,
@@ -5116,30 +4800,6 @@
    "avisos_total": 0
   },
   {
-   "cve": "CVE-2026-86053",
-   "publicado": "2026-12-10",
-   "prioridad": "alta",
-   "cvss": 6.5,
-   "gravedad": "medium",
-   "epss": 0.01147,
-   "epss_percentil": 0.68399,
-   "kev": false,
-   "categoria": "oss",
-   "fabricante": "Código abierto (GitHub)",
-   "cwe": [
-    "CWE-841"
-   ],
-   "estado_nvd": "Received",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "poc",
-   "descripcion": "Gardens v2 is a modular governance framework that enables communities to create and manage multiple governance pools with customizable parameters and voting mechanisms. Prior to commit 9209f09406e5e94fdf0fb7ec9db99e97bf38340d, _setThresholdSnapshot in pkg/contracts/src/CVStrategy…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
    "cve": "CVE-2026-126696",
    "publicado": "2026-12-14",
    "prioridad": "alta",
@@ -5260,26 +4920,27 @@
    "avisos_total": 0
   },
   {
-   "cve": "CVE-2026-85997",
-   "publicado": "2026-12-10",
+   "cve": "CVE-2026-142546",
+   "publicado": "2026-12-15",
    "prioridad": "alta",
-   "cvss": 8.2,
-   "gravedad": "high",
+   "cvss": 5.9,
+   "gravedad": "medium",
    "epss": 0.01133,
-   "epss_percentil": 0.68099,
+   "epss_percentil": 0.68098,
    "kev": false,
-   "categoria": "oss",
-   "fabricante": "Código abierto (GitHub)",
+   "categoria": "otros",
+   "fabricante": "",
    "cwe": [
-    "CWE-672"
+    "CWE-407",
+    "CWE-770"
    ],
-   "estado_nvd": "Received",
+   "estado_nvd": "Awaiting Analysis",
    "exploit_publico": null,
    "exploitdb": null,
    "ransomware": false,
    "dia_cero": false,
    "explotacion_ssvc": "poc",
-   "descripcion": "sdns is a high-performance recursive DNS resolver with DNSSEC support. Prior to 1.7.3, a recursive resolver with prefetch enabled can refresh a cached child delegation directly from the former child authoritative server after the parent has withdrawn the delegation, without confi…",
+   "descripcion": "In jackson-databind, when a polymorphic value uses a type id property (JsonTypeInfo.As.PROPERTY) and that property is not the first one in the JSON object, AsPropertyTypeDeserializer copies every property that precedes the type id into a TokenBuffer and replays it. When polymorph…",
    "avisos": [],
    "avisos_total": 0
   },
@@ -5347,7 +5008,7 @@
    "cwe": [
     "CWE-915"
    ],
-   "estado_nvd": "Received",
+   "estado_nvd": "Deferred",
    "exploit_publico": null,
    "exploitdb": null,
    "ransomware": false,
@@ -5382,12 +5043,12 @@
     {
      "fuente": "cisco",
      "nombre": "Cisco",
-     "enlace": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-notice-j8koP0jH?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Advance%20Notification%20for%20Publication%20of%20December%2016,%202026,%20Security%20Advisories%26vs_k=1"
+     "enlace": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-authbypass-h79qD82x?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Secure%20Firewall%20Adaptive%20Security%20Appliance%20and%20Secure%20Firewall%20Threat%20Defense%20Software%20SSL%20VPN%20Vulnerabilities%26vs_k=1"
     },
     {
      "fuente": "cisco",
      "nombre": "Cisco",
-     "enlace": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-authbypass-h79qD82x?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Secure%20Firewall%20Adaptive%20Security%20Appliance%20and%20Secure%20Firewall%20Threat%20Defense%20Software%20SSL%20VPN%20Vulnerabilities%26vs_k=1"
+     "enlace": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-notice-j8koP0jH?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Advance%20Notification%20for%20Publication%20of%20December%2016,%202026,%20Security%20Advisories%26vs_k=1"
     }
    ],
    "avisos_total": 2
@@ -5414,30 +5075,6 @@
    "dia_cero": false,
    "explotacion_ssvc": "poc",
    "descripcion": "A weakness has been identified in e-m-b-a emba up to 2.0.5-ice-edt. This affects the function radare_decompilation of the file modules/S15_radare_decompile_checks.sh of the component S15 Radare2 Decompilation Module. This manipulation causes os command injection. Remote exploitat…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
-   "cve": "CVE-2026-39913",
-   "publicado": "2026-12-10",
-   "prioridad": "alta",
-   "cvss": 8.7,
-   "gravedad": "high",
-   "epss": 0.01118,
-   "epss_percentil": 0.67746,
-   "kev": false,
-   "categoria": "otros",
-   "fabricante": "",
-   "cwe": [
-    "CWE-306"
-   ],
-   "estado_nvd": "Deferred",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "poc",
-   "descripcion": "IRAD Inteli RIS contains a missing authentication vulnerability in its web portal that allows unauthenticated remote attackers to retrieve patient medical records by sending requests to endpoints that do not validate the user session. Attackers can supply a medical order accessio…",
    "avisos": [],
    "avisos_total": 0
   },
@@ -5539,30 +5176,6 @@
    "avisos_total": 0
   },
   {
-   "cve": "CVE-2026-85710",
-   "publicado": "2026-12-10",
-   "prioridad": "alta",
-   "cvss": 7.4,
-   "gravedad": "high",
-   "epss": 0.01102,
-   "epss_percentil": 0.67349,
-   "kev": false,
-   "categoria": "oss",
-   "fabricante": "Código abierto (GitHub)",
-   "cwe": [
-    "CWE-288"
-   ],
-   "estado_nvd": "Received",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "middleware-if-unless invokes Connect-style middleware when if or unless routing criteria match. In 1.6.0, fastHashEndpoints() in index.js builds cache keys from only an endpoint array length and its first and last elements. When a consuming application creates two middleware.unle…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
    "cve": "CVE-2026-151066",
    "publicado": "2026-12-13",
    "prioridad": "alta",
@@ -5576,7 +5189,7 @@
    "cwe": [
     "CWE-22"
    ],
-   "estado_nvd": "Received",
+   "estado_nvd": "Awaiting Analysis",
    "exploit_publico": null,
    "exploitdb": null,
    "ransomware": false,
@@ -5600,7 +5213,7 @@
    "cwe": [
     "CWE-617"
    ],
-   "estado_nvd": "Received",
+   "estado_nvd": "Awaiting Analysis",
    "exploit_publico": null,
    "exploitdb": null,
    "ransomware": false,
@@ -5624,7 +5237,7 @@
    "cwe": [
     "CWE-770"
    ],
-   "estado_nvd": "Received",
+   "estado_nvd": "Awaiting Analysis",
    "exploit_publico": null,
    "exploitdb": null,
    "ransomware": false,
@@ -5660,54 +5273,6 @@
    "avisos_total": 0
   },
   {
-   "cve": "CVE-2026-55757",
-   "publicado": "2026-12-10",
-   "prioridad": "alta",
-   "cvss": 8.8,
-   "gravedad": "high",
-   "epss": 0.01098,
-   "epss_percentil": 0.67282,
-   "kev": false,
-   "categoria": "oss",
-   "fabricante": "Código abierto (GitHub)",
-   "cwe": [
-    "CWE-22"
-   ],
-   "estado_nvd": "Received",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "Aerospike Database Server is a flash-optimized, in-memory NoSQL database. From 3.1.3 until 5.7.0.32, 7.1.0.25, 7.2.0.19, 8.0.0.17, and 8.1.2.2, the udf-remove info-protocol command on TCP port 3000 accepts path traversal sequences in its filename parameter because udf_cask_info_r…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
-   "cve": "CVE-2026-97393",
-   "publicado": "2026-12-10",
-   "prioridad": "alta",
-   "cvss": 7.5,
-   "gravedad": "high",
-   "epss": 0.01098,
-   "epss_percentil": 0.67269,
-   "kev": false,
-   "categoria": "oss",
-   "fabricante": "Código abierto (GitHub)",
-   "cwe": [
-    "CWE-22"
-   ],
-   "estado_nvd": "Received",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "poc",
-   "descripcion": "Horilla is an HR and CRM software. From 1.3.1 until 1.6.0, the media-serving view in base/views.py joins an attacker-controlled media path to MEDIA_ROOT with os.path.join without containment validation, allowing encoded traversal segments to escape the media directory. The view a…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
    "cve": "CVE-2026-151761",
    "publicado": "2026-12-14",
    "prioridad": "alta",
@@ -5728,31 +5293,6 @@
    "dia_cero": false,
    "explotacion_ssvc": "poc",
    "descripcion": "Kemal is a web framework for Crystal. From version 0.24.0 until 1.13.0, Kemal passes exception text to its development-mode `exception_page` renderer without consistently making it safe for HTML. If an application includes request-derived input in an exception message, a remote a…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
-   "cve": "CVE-2026-55702",
-   "publicado": "2026-12-10",
-   "prioridad": "alta",
-   "cvss": 8.7,
-   "gravedad": "high",
-   "epss": 0.01084,
-   "epss_percentil": 0.66897,
-   "kev": false,
-   "categoria": "oss",
-   "fabricante": "Código abierto (GitHub)",
-   "cwe": [
-    "CWE-22",
-    "CWE-862"
-   ],
-   "estado_nvd": "Received",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "Aerospike Database Server is a flash-optimized, in-memory NoSQL database. From 3.1.3 until 5.7.0.32, 7.1.0.25, 7.2.0.19, 8.0.0.17, and 8.1.2.2, the udf-get info-protocol command on TCP port 3000 passes its filename parameter to file_read() without path canonicalization or validat…",
    "avisos": [],
    "avisos_total": 0
   },
@@ -5818,7 +5358,7 @@
    "cwe": [
     "CWE-647"
    ],
-   "estado_nvd": "Received",
+   "estado_nvd": "Deferred",
    "exploit_publico": null,
    "exploitdb": null,
    "ransomware": false,
@@ -5842,37 +5382,13 @@
    "cwe": [
     "CWE-863"
    ],
-   "estado_nvd": "Received",
+   "estado_nvd": "Awaiting Analysis",
    "exploit_publico": null,
    "exploitdb": null,
    "ransomware": false,
    "dia_cero": false,
    "explotacion_ssvc": "none",
    "descripcion": "Incorrect authorization exists in the Field-Level Security enforcement logic in the OpenSearch Security plugin versions 3.0.0 through 3.9.0. This might allow a remote user with read access to multiple indices to bypass Field-Level Security restrictions and access protected data f…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
-   "cve": "CVE-2026-96796",
-   "publicado": "2026-12-10",
-   "prioridad": "alta",
-   "cvss": 8.8,
-   "gravedad": "high",
-   "epss": 0.01069,
-   "epss_percentil": 0.66507,
-   "kev": false,
-   "categoria": "oss",
-   "fabricante": "Código abierto (GitHub)",
-   "cwe": [
-    "CWE-94"
-   ],
-   "estado_nvd": "Received",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "poc",
-   "descripcion": "Horilla is an HR and CRM software. From 1.2.1 until 1.6.1, a payroll-capable user can store raw Python in FilingStatus.python_code through the filing-status interface or create-filing-status endpoint and select that Filing Status for the relevant employee contract. During payslip…",
    "avisos": [],
    "avisos_total": 0
   },
@@ -5973,36 +5489,6 @@
    "avisos_total": 0
   },
   {
-   "cve": "CVE-2026-149763",
-   "publicado": "2026-12-10",
-   "prioridad": "alta",
-   "cvss": 7.5,
-   "gravedad": "high",
-   "epss": 0.01065,
-   "epss_percentil": 0.66366,
-   "kev": false,
-   "categoria": "otros",
-   "fabricante": "",
-   "cwe": [
-    "CWE-476"
-   ],
-   "estado_nvd": "Awaiting Analysis",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "Sudo 1.9.8 through 1.9.17p2 contains a NULL pointer dereference vulnerability in sudo_logsrvd that allows unauthenticated remote attackers to crash the log server via a RestartMessage. Attackers can obtain a log_id, reconnect with a RestartMessage and ExitMessage to trigger do_sy…",
-   "avisos": [
-    {
-     "fuente": "ubuntu",
-     "nombre": "Ubuntu",
-     "enlace": "https://ubuntu.com/security/notices/USN-9804-1"
-    }
-   ],
-   "avisos_total": 1
-  },
-  {
    "cve": "CVE-2026-146736",
    "publicado": "2026-12-15",
    "prioridad": "alta",
@@ -6040,7 +5526,7 @@
    "cwe": [
     "CWE-460"
    ],
-   "estado_nvd": "Received",
+   "estado_nvd": "Deferred",
    "exploit_publico": null,
    "exploitdb": null,
    "ransomware": false,
@@ -6064,7 +5550,7 @@
    "cwe": [
     "CWE-1333"
    ],
-   "estado_nvd": "Received",
+   "estado_nvd": "Deferred",
    "exploit_publico": null,
    "exploitdb": null,
    "ransomware": false,
@@ -6191,30 +5677,6 @@
    "dia_cero": false,
    "explotacion_ssvc": "none",
    "descripcion": "In Valkey before 7.2.17, 8.0.x before 8.0.14, 8.1.x before 8.1.13, 9.0.x before 9.0.9, 9.1.x before 9.1.5 and 9.2.x before 9.2.2, the script debugger stores the connection of the client that enabled it (SCRIPT DEBUG) in process-wide state and does not clear it when that client di…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
-   "cve": "CVE-2026-86007",
-   "publicado": "2026-12-10",
-   "prioridad": "alta",
-   "cvss": 7.5,
-   "gravedad": "high",
-   "epss": 0.01047,
-   "epss_percentil": 0.65866,
-   "kev": false,
-   "categoria": "oss",
-   "fabricante": "Código abierto (GitHub)",
-   "cwe": [
-    "CWE-22"
-   ],
-   "estado_nvd": "Received",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "poc",
-   "descripcion": "ILDIS is an Indonesian Law Documentation Information System for managing legal documents. From 4.0.0 until 4.2.0, DokumenController::actionDownload($id) in frontend/controllers/DokumenController.php concatenates attacker-controlled $id with common/dokumen and passes an existing p…",
    "avisos": [],
    "avisos_total": 0
   },
@@ -6364,30 +5826,6 @@
    "avisos_total": 0
   },
   {
-   "cve": "CVE-2026-145782",
-   "publicado": "2026-12-10",
-   "prioridad": "alta",
-   "cvss": 7.7,
-   "gravedad": "high",
-   "epss": 0.01031,
-   "epss_percentil": 0.65404,
-   "kev": false,
-   "categoria": "otros",
-   "fabricante": "",
-   "cwe": [
-    "CWE-22"
-   ],
-   "estado_nvd": "Awaiting Analysis",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "In server mode pgAdmin 4 gives each user a private storage directory below the storage root, STORAGE_DIR, and the File Manager, backup and restore, and export features read and write files only inside it. The directory name was built from the user's username with no check that th…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
    "cve": "CVE-2026-150208",
    "publicado": "2026-12-11",
    "prioridad": "alta",
@@ -6463,8 +5901,8 @@
    "cve": "CVE-2026-151570",
    "publicado": "2026-12-15",
    "prioridad": "alta",
-   "cvss": 8.3,
-   "gravedad": "high",
+   "cvss": 5.5,
+   "gravedad": "medium",
    "epss": 0.01008,
    "epss_percentil": 0.64752,
    "kev": false,
@@ -6479,7 +5917,7 @@
    "exploitdb": null,
    "ransomware": false,
    "dia_cero": false,
-   "explotacion_ssvc": null,
+   "explotacion_ssvc": "poc",
    "descripcion": "A vulnerability was found in Linksys WRT320N 1.0.05.002. This affects an unknown part of the file /tmUnblock.cgi of the component httpd. The manipulation results in missing authorization. It is possible to launch the attack remotely. The exploit has been made public and could be …",
    "avisos": [],
    "avisos_total": 0
@@ -6781,30 +6219,6 @@
    "avisos_total": 0
   },
   {
-   "cve": "CVE-2026-133567",
-   "publicado": "2026-12-10",
-   "prioridad": "alta",
-   "cvss": 9.1,
-   "gravedad": "critical",
-   "epss": 0.00981,
-   "epss_percentil": 0.6396,
-   "kev": false,
-   "categoria": "servidores",
-   "fabricante": "Nginx",
-   "cwe": [
-    "CWE-306"
-   ],
-   "estado_nvd": "Awaiting Analysis",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "Malcolm contains an authentication bypass vulnerability affecting multiple NGINX redirect locations. Authentication checks were added to the affected locations, but due to NGINX request-processing order, redirect directives execute before the authentication mechanisms are evaluat…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
    "cve": "CVE-2026-151059",
    "publicado": "2026-12-13",
    "prioridad": "alta",
@@ -6914,7 +6328,7 @@
    "cwe": [
     "CWE-78"
    ],
-   "estado_nvd": "Received",
+   "estado_nvd": "Awaiting Analysis",
    "exploit_publico": null,
    "exploitdb": null,
    "ransomware": false,
@@ -6944,7 +6358,7 @@
    "cwe": [
     "CWE-78"
    ],
-   "estado_nvd": "Received",
+   "estado_nvd": "Awaiting Analysis",
    "exploit_publico": null,
    "exploitdb": null,
    "ransomware": false,
@@ -7115,7 +6529,7 @@
    "cwe": [
     "CWE-306"
    ],
-   "estado_nvd": "Received",
+   "estado_nvd": "Deferred",
    "exploit_publico": null,
    "exploitdb": null,
    "ransomware": false,
@@ -7189,7 +6603,7 @@
    "cwe": [
     "CWE-1394"
    ],
-   "estado_nvd": "Received",
+   "estado_nvd": "Deferred",
    "exploit_publico": null,
    "exploitdb": null,
    "ransomware": false,
@@ -7261,7 +6675,7 @@
    "cwe": [
     "CWE-862"
    ],
-   "estado_nvd": "Received",
+   "estado_nvd": "Deferred",
    "exploit_publico": null,
    "exploitdb": null,
    "ransomware": false,
@@ -7334,7 +6748,7 @@
    "cwe": [
     "CWE-835"
    ],
-   "estado_nvd": "Received",
+   "estado_nvd": "Awaiting Analysis",
    "exploit_publico": null,
    "exploitdb": null,
    "ransomware": false,
@@ -7413,7 +6827,7 @@
    "exploitdb": null,
    "ransomware": false,
    "dia_cero": false,
-   "explotacion_ssvc": null,
+   "explotacion_ssvc": "poc",
    "descripcion": "In Eclipse Grizzly AHC (Async HTTP Client, org.glassfish.grizzly:grizzly-http-client) versions before 5.0.1, when redirect following is enabled and a server redirects a request to a different origin (scheme, host, or port), the Grizzly provider sends the original request's Author…",
    "avisos": [],
    "avisos_total": 0
@@ -7463,30 +6877,6 @@
    "dia_cero": false,
    "explotacion_ssvc": "none",
    "descripcion": "The Zombify plugin for WordPress is vulnerable to arbitrary file uploads due to missing file type validation in the zf_createFileFromChunks function in all versions up to, and including, 1.7.5. This makes it possible for unauthenticated attackers to upload arbitrary files on the …",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
-   "cve": "CVE-2026-145783",
-   "publicado": "2026-12-10",
-   "prioridad": "alta",
-   "cvss": 9.3,
-   "gravedad": "critical",
-   "epss": 0.00954,
-   "epss_percentil": 0.63106,
-   "kev": false,
-   "categoria": "otros",
-   "fabricante": "",
-   "cwe": [
-    "CWE-287"
-   ],
-   "estado_nvd": "Awaiting Analysis",
-   "exploit_publico": "github",
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "In server mode, when kerberos is listed in AUTHENTICATION_SOURCES, pgAdmin 4 logs a user in with a Kerberos ticket that the client presents in an Authorization header of the Negotiate scheme. The code that checks the header started from a successful result and replaced it only wh…",
    "avisos": [],
    "avisos_total": 0
   },
@@ -7559,30 +6949,6 @@
    "dia_cero": false,
    "explotacion_ssvc": "none",
    "descripcion": "Inefficient Algorithmic Complexity vulnerability in Apache Tomact when normalizing the context path after a call to AsyncContext.dispatch() could trigger a DoS. This issue affects Apache Tomcat: from 11.0.0-M1 through 11.0.29, from 10.1.0-M1 through 10.1.62, from 9.0.0.M1 through…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
-   "cve": "CVE-2026-93416",
-   "publicado": "2026-12-10",
-   "prioridad": "alta",
-   "cvss": 6.1,
-   "gravedad": "medium",
-   "epss": 0.00952,
-   "epss_percentil": 0.63058,
-   "kev": false,
-   "categoria": "oss",
-   "fabricante": "Código abierto (GitHub)",
-   "cwe": [
-    "CWE-918"
-   ],
-   "estado_nvd": "Received",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "poc",
-   "descripcion": "HAProxy OpenManager is a web-based platform for centrally managing and monitoring HAProxy environments. Prior to 1.8.10, the GET /api/settings/acme/test-connection?directory_url= endpoint in backend/routers/settings.py allows an administrator to supply an arbitrary URL to test_ac…",
    "avisos": [],
    "avisos_total": 0
   },
@@ -7660,34 +7026,10 @@
    "avisos_total": 0
   },
   {
-   "cve": "CVE-2026-151776",
-   "publicado": "2026-12-15",
-   "prioridad": "alta",
-   "cvss": 7.5,
-   "gravedad": "high",
-   "epss": 0.00948,
-   "epss_percentil": 0.62937,
-   "kev": false,
-   "categoria": "otros",
-   "fabricante": "",
-   "cwe": [
-    "CWE-407"
-   ],
-   "estado_nvd": "Received",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "CryptX versions before 0.091_002 for Perl allow CPU exhaustion via an oversized modulus or public exponent in Crypt::PK::RSA import_key. Crypt::PK::RSA provides RSA public key cryptography. A key given as a hash of hex strings, a JWK or an ssh-rsa key has each component converted…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
    "cve": "CVE-2026-73690",
    "publicado": "2026-12-16",
    "prioridad": "alta",
-   "cvss": 7.2,
+   "cvss": 8.6,
    "gravedad": "high",
    "epss": 0.00948,
    "epss_percentil": 0.62916,
@@ -7702,8 +7044,32 @@
    "exploitdb": null,
    "ransomware": false,
    "dia_cero": false,
-   "explotacion_ssvc": null,
+   "explotacion_ssvc": "poc",
    "descripcion": "ICTBroadcast before 7.3.01 contains a PHP code injection vulnerability in node.php and trunk.php that allows authenticated administrators to execute arbitrary PHP code. The multi-select flag fields gateway_flag and server_flag in node.php and service_flag in trunk.php are expecte…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-151776",
+   "publicado": "2026-12-15",
+   "prioridad": "alta",
+   "cvss": 7.5,
+   "gravedad": "high",
+   "epss": 0.00948,
+   "epss_percentil": 0.62937,
+   "kev": false,
+   "categoria": "otros",
+   "fabricante": "",
+   "cwe": [
+    "CWE-407"
+   ],
+   "estado_nvd": "Awaiting Analysis",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "CryptX versions before 0.091_002 for Perl allow CPU exhaustion via an oversized modulus or public exponent in Crypt::PK::RSA import_key. Crypt::PK::RSA provides RSA public key cryptography. A key given as a hash of hex strings, a JWK or an ssh-rsa key has each component converted…",
    "avisos": [],
    "avisos_total": 0
   },
@@ -7745,61 +7111,13 @@
    "cwe": [
     "CWE-639"
    ],
-   "estado_nvd": "Received",
+   "estado_nvd": "Deferred",
    "exploit_publico": null,
    "exploitdb": null,
    "ransomware": false,
    "dia_cero": false,
    "explotacion_ssvc": "none",
    "descripcion": "Authorization bypass exists in the resource group assignment and stored secret handling in Loom for AWS before 1.10.1. This might allow an authenticated remote user with group administrator permissions to perform actions in other resource groups via changes to agents, authorizers…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
-   "cve": "CVE-2026-63009",
-   "publicado": "2026-12-10",
-   "prioridad": "alta",
-   "cvss": 7.1,
-   "gravedad": "high",
-   "epss": 0.00944,
-   "epss_percentil": 0.62797,
-   "kev": false,
-   "categoria": "oss",
-   "fabricante": "Código abierto (GitHub)",
-   "cwe": [
-    "CWE-22"
-   ],
-   "estado_nvd": "Received",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "poc",
-   "descripcion": "Uyuni is an open-source systems management and configuration platform. Prior to 4.3.92-0, 5.1.28-0, and 5.2.19-0, the POST /manager/upload/image endpoint in java/core/src/main/java/com/suse/manager/webui/controllers/ImageUploadController.java concatenates the raw multipart filena…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
-   "cve": "CVE-2026-84466",
-   "publicado": "2026-12-10",
-   "prioridad": "alta",
-   "cvss": 7.5,
-   "gravedad": "high",
-   "epss": 0.00943,
-   "epss_percentil": 0.62761,
-   "kev": false,
-   "categoria": "oss",
-   "fabricante": "Código abierto (GitHub)",
-   "cwe": [
-    "CWE-22"
-   ],
-   "estado_nvd": "Received",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "poc",
-   "descripcion": "Sync-in Desktop is a full-featured application for file synchronization and server access. Prior to 2.2.0, the server diff endpoint supplied remote file paths, and core/components/handlers/parser.ts parsed the newline-delimited diff response. core/components/models/syncpath.ts im…",
    "avisos": [],
    "avisos_total": 0
   },
@@ -7866,7 +7184,7 @@
     "CWE-281",
     "CWE-639"
    ],
-   "estado_nvd": "Received",
+   "estado_nvd": "Awaiting Analysis",
    "exploit_publico": null,
    "exploitdb": null,
    "ransomware": false,
@@ -8276,7 +7594,7 @@
     "CWE-400",
     "CWE-681"
    ],
-   "estado_nvd": "Received",
+   "estado_nvd": "Awaiting Analysis",
    "exploit_publico": null,
    "exploitdb": null,
    "ransomware": false,
@@ -8376,7 +7694,7 @@
     "CWE-73",
     "CWE-94"
    ],
-   "estado_nvd": "Received",
+   "estado_nvd": "Deferred",
    "exploit_publico": null,
    "exploitdb": null,
    "ransomware": false,
@@ -8400,7 +7718,7 @@
    "cwe": [
     "CWE-1333"
    ],
-   "estado_nvd": "Received",
+   "estado_nvd": "Awaiting Analysis",
    "exploit_publico": null,
    "exploitdb": null,
    "ransomware": false,
@@ -8784,7 +8102,7 @@
    "cwe": [
     "CWE-407"
    ],
-   "estado_nvd": "Received",
+   "estado_nvd": "Awaiting Analysis",
    "exploit_publico": null,
    "exploitdb": null,
    "ransomware": false,
@@ -8808,37 +8126,13 @@
    "cwe": [
     "CWE-1333"
    ],
-   "estado_nvd": "Received",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "Date::Parse versions before 2.37 for Perl take quadratic time to parse a number followed by a long run of whitespace in str2time and strptime. Date::Parse parses date strings into time values. The regex that matches a day before a month name has two \\s* quantifiers separated only…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
-   "cve": "CVE-2026-140180",
-   "publicado": "2026-12-10",
-   "prioridad": "alta",
-   "cvss": 8.6,
-   "gravedad": "high",
-   "epss": 0.0091,
-   "epss_percentil": 0.61712,
-   "kev": false,
-   "categoria": "servidores",
-   "fabricante": "Nginx",
-   "cwe": [
-    "CWE-863"
-   ],
    "estado_nvd": "Awaiting Analysis",
    "exploit_publico": null,
    "exploitdb": null,
    "ransomware": false,
    "dia_cero": false,
    "explotacion_ssvc": "none",
-   "descripcion": "An authorization bypass vulnerability exists in Malcolm's nginx gateway due to inconsistent URI normalization between the Lua-based role-based access control (RBAC) logic and nginx request processing. The RBAC component improperly processes URI fragments (#) during path normaliza…",
+   "descripcion": "Date::Parse versions before 2.37 for Perl take quadratic time to parse a number followed by a long run of whitespace in str2time and strptime. Date::Parse parses date strings into time values. The regex that matches a day before a month name has two \\s* quantifiers separated only…",
    "avisos": [],
    "avisos_total": 0
   },
@@ -8857,7 +8151,7 @@
     "CWE-639",
     "CWE-862"
    ],
-   "estado_nvd": "Received",
+   "estado_nvd": "Deferred",
    "exploit_publico": null,
    "exploitdb": null,
    "ransomware": false,
@@ -9026,7 +8320,7 @@
    "cwe": [
     "CWE-606"
    ],
-   "estado_nvd": "Received",
+   "estado_nvd": "Deferred",
    "exploit_publico": null,
    "exploitdb": null,
    "ransomware": false,
@@ -9400,30 +8694,6 @@
    "avisos_total": 0
   },
   {
-   "cve": "CVE-2026-55869",
-   "publicado": "2026-12-10",
-   "prioridad": "alta",
-   "cvss": 9.1,
-   "gravedad": "critical",
-   "epss": 0.00889,
-   "epss_percentil": 0.61109,
-   "kev": false,
-   "categoria": "oss",
-   "fabricante": "Código abierto (GitHub)",
-   "cwe": [
-    "CWE-121"
-   ],
-   "estado_nvd": "Received",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "Secure Reliable Transport (SRT) is an open source protocol and technology stack for reliable, secure, low-latency video transport. Prior to 1.5.6, a stack-based buffer overflow occurs when SRT processes KMREQ and KMRSP control packets during connection setup and key refresh. A re…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
    "cve": "CVE-2026-137115",
    "publicado": "2026-12-15",
    "prioridad": "alta",
@@ -9496,7 +8766,7 @@
    "exploitdb": null,
    "ransomware": false,
    "dia_cero": false,
-   "explotacion_ssvc": null,
+   "explotacion_ssvc": "poc",
    "descripcion": "Inefficient Algorithmic Complexity vulnerability in Phoenix.LiveView.UploadConfig in phoenixframework phoenix_live_view allows an attacker who can load a LiveView page with a file upload to exhaust server CPU and memory via upload messages that list a large number of entries. put…",
    "avisos": [],
    "avisos_total": 0
@@ -9563,7 +8833,7 @@
    "cwe": [
     "CWE-306"
    ],
-   "estado_nvd": "Received",
+   "estado_nvd": "Deferred",
    "exploit_publico": null,
    "exploitdb": null,
    "ransomware": false,
@@ -9594,8 +8864,14 @@
    "dia_cero": false,
    "explotacion_ssvc": "none",
    "descripcion": "Vulnerability in the Oracle Autonomous Database Serverless product of Oracle Autonomous Database Serverless (component: ADBS Docker Image). Supported versions that are affected are 26.9.4.1-26ai and 26.9.4.2. Easily exploitable vulnerability allows high privileged attacker with n…",
-   "avisos": [],
-   "avisos_total": 0
+   "avisos": [
+    {
+     "fuente": "incibe",
+     "nombre": "INCIBE-CERT",
+     "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-oracle-1"
+    }
+   ],
+   "avisos_total": 1
   },
   {
    "cve": "CVE-2026-152636",
@@ -9635,12 +8911,12 @@
    "cwe": [
     "CWE-470"
    ],
-   "estado_nvd": "Received",
+   "estado_nvd": "Deferred",
    "exploit_publico": null,
    "exploitdb": null,
    "ransomware": false,
    "dia_cero": false,
-   "explotacion_ssvc": null,
+   "explotacion_ssvc": "none",
    "descripcion": "In Wren:AM before 15.3.2, the legacy remote authentication endpoint /authservice accepts XML requests from the client SDK. When it parses a SubmitRequirements request, AuthXMLUtils.createCustomCallback takes the class name of a custom callback from the request, loads the class wi…",
    "avisos": [],
    "avisos_total": 0
@@ -9690,30 +8966,6 @@
    "dia_cero": false,
    "explotacion_ssvc": "none",
    "descripcion": "PostgreSQL Anonymizer provides SECURITY DEFINER functions, owned by the role that installed the extension and executable by PUBLIC, that use unqualified type casts: anon.hash() and anon.random_hash() cast to BYTEA in anon.digest(), and the anon.pseudo_*() functions cast to TEXT i…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
-   "cve": "CVE-2026-55492",
-   "publicado": "2026-12-10",
-   "prioridad": "alta",
-   "cvss": 6.5,
-   "gravedad": "medium",
-   "epss": 0.00874,
-   "epss_percentil": 0.60706,
-   "kev": false,
-   "categoria": "oss",
-   "fabricante": "Código abierto (GitHub)",
-   "cwe": [
-    "CWE-770"
-   ],
-   "estado_nvd": "Received",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "poc",
-   "descripcion": "OpenWrt mdnsd is a multicast DNS daemon used by OpenWrt. Prior to commit 1b5e7bf1cec775b89f1a6068dc0b9df3593b5986, umdns caches unsolicited mDNS answers without an entry limit, relies only on TTL-based eviction, accepts attacker-controlled extreme TTL values, and dereferences unc…",
    "avisos": [],
    "avisos_total": 0
   },
@@ -10003,30 +9255,6 @@
    "dia_cero": false,
    "explotacion_ssvc": "none",
    "descripcion": "Valve Source SDK 2013 before commit f7095e3 contains an incorrect authorization vulnerability in the CC_Ent_Create handler that lets unprivileged players apply arbitrary keyvalues to spawned entities. On servers with sv_cheats 1, attackers can create a logic_auto entity whose OnM…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
-   "cve": "CVE-2026-145791",
-   "publicado": "2026-12-10",
-   "prioridad": "alta",
-   "cvss": 8.7,
-   "gravedad": "high",
-   "epss": 0.00863,
-   "epss_percentil": 0.60351,
-   "kev": false,
-   "categoria": "otros",
-   "fabricante": "",
-   "cwe": [
-    "CWE-78"
-   ],
-   "estado_nvd": "Awaiting Analysis",
-   "exploit_publico": "github",
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "In server mode, pgAdmin restores a plain-format backup file by running psql on it. Since pgAdmin 4 version 9.11 it starts psql with the \\restrict command, so that the file cannot use psql's meta-commands to run shell commands. psql releases before PostgreSQL 14.24, 15.19, 16.15, …",
    "avisos": [],
    "avisos_total": 0
   },
@@ -10405,7 +9633,7 @@
     "CWE-639",
     "CWE-862"
    ],
-   "estado_nvd": "Received",
+   "estado_nvd": "Deferred",
    "exploit_publico": null,
    "exploitdb": null,
    "ransomware": false,
@@ -10534,30 +9762,6 @@
    "dia_cero": false,
    "explotacion_ssvc": "none",
    "descripcion": "In Eclipse Mojarra versions 2.3.3.102 through 4.0.31, 4.1.0 through 4.1.22 and 5.0.0-M1 through 5.0.0-M14, an application which defines a Faces Flow, or otherwise enables the URL client window mode, accepts request parameters which let an anonymous client exhaust the server. The …",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
-   "cve": "CVE-2026-137352",
-   "publicado": "2026-12-10",
-   "prioridad": "alta",
-   "cvss": 7.4,
-   "gravedad": "high",
-   "epss": 0.00841,
-   "epss_percentil": 0.59659,
-   "kev": false,
-   "categoria": "web",
-   "fabricante": "",
-   "cwe": [
-    "CWE-79"
-   ],
-   "estado_nvd": "Deferred",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "LimeSurvey Community Edition versions 7.12.1 through 7.13.1 contain a stored cross-site scripting vulnerability in Map questions. An unauthenticated participant can save a crafted map answer that is later rendered without HTML attribute encoding when a saved response is resumed. …",
    "avisos": [],
    "avisos_total": 0
   },
@@ -10703,32 +9907,6 @@
    "dia_cero": false,
    "explotacion_ssvc": "poc",
    "descripcion": "A security vulnerability has been detected in Imou LC-TA4D 3.010.0000000.1.R.250704. Affected by this vulnerability is an unknown functionality of the component RTSP OPTION Request Handler. The manipulation leads to resource consumption. Remote exploitation of the attack is possi…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
-   "cve": "CVE-2026-63631",
-   "publicado": "2026-12-10",
-   "prioridad": "alta",
-   "cvss": 9.9,
-   "gravedad": "critical",
-   "epss": 0.00835,
-   "epss_percentil": 0.59468,
-   "kev": false,
-   "categoria": "oss",
-   "fabricante": "Código abierto (GitHub)",
-   "cwe": [
-    "CWE-668",
-    "CWE-862",
-    "CWE-923"
-   ],
-   "estado_nvd": "Received",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "Kubeflow Model Registry provides a central interface for indexing and managing machine learning models, versions, and artifact metadata. Prior to 0.3.11 , the core REST server relies on manifests/kustomize/options/istio/istio-authorization-policy.yaml for tenant isolation, but th…",
    "avisos": [],
    "avisos_total": 0
   },
@@ -10890,7 +10068,7 @@
    "cwe": [
     "CWE-407"
    ],
-   "estado_nvd": "Received",
+   "estado_nvd": "Awaiting Analysis",
    "exploit_publico": null,
    "exploitdb": null,
    "ransomware": false,
@@ -10922,30 +10100,6 @@
    "dia_cero": false,
    "explotacion_ssvc": "poc",
    "descripcion": "A flaw has been found in TOTOLINK EX200 5.2.3c.7200_B20190524. The impacted element is the function Form_Login of the file /bin/lighttpd of the component Management Service. This manipulation of the argument flag causes stack-based buffer overflow. It is possible to initiate the …",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
-   "cve": "CVE-2026-129519",
-   "publicado": "2026-12-10",
-   "prioridad": "alta",
-   "cvss": 9.3,
-   "gravedad": "critical",
-   "epss": 0.00826,
-   "epss_percentil": 0.59199,
-   "kev": false,
-   "categoria": "servidores",
-   "fabricante": "Nginx",
-   "cwe": [
-    "CWE-441"
-   ],
-   "estado_nvd": "Awaiting Analysis",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "An authenticated attacker with access to the /extracted-files endpoint and the required role can exploit an improper NGINX regex match to redirect proxied requests to an attacker-controlled host and port. The vulnerable location configuration incorrectly treats dotted suffixes ap…",
    "avisos": [],
    "avisos_total": 0
   },
@@ -10988,7 +10142,7 @@
     "CWE-89"
    ],
    "estado_nvd": "Received",
-   "exploit_publico": null,
+   "exploit_publico": "github",
    "exploitdb": null,
    "ransomware": false,
    "dia_cero": false,
@@ -11086,7 +10240,7 @@
     "CWE-200",
     "CWE-522"
    ],
-   "estado_nvd": "Received",
+   "estado_nvd": "Deferred",
    "exploit_publico": null,
    "exploitdb": null,
    "ransomware": false,
@@ -11110,7 +10264,7 @@
    "cwe": [
     "CWE-863"
    ],
-   "estado_nvd": "Received",
+   "estado_nvd": "Deferred",
    "exploit_publico": null,
    "exploitdb": null,
    "ransomware": false,
@@ -11182,7 +10336,7 @@
    "cwe": [
     "CWE-288"
    ],
-   "estado_nvd": "Received",
+   "estado_nvd": "Awaiting Analysis",
    "exploit_publico": null,
    "exploitdb": null,
    "ransomware": false,
@@ -11206,7 +10360,7 @@
    "cwe": [
     "CWE-303"
    ],
-   "estado_nvd": "Received",
+   "estado_nvd": "Awaiting Analysis",
    "exploit_publico": null,
    "exploitdb": null,
    "ransomware": false,
@@ -11230,7 +10384,7 @@
    "cwe": [
     "CWE-22"
    ],
-   "estado_nvd": "Received",
+   "estado_nvd": "Awaiting Analysis",
    "exploit_publico": null,
    "exploitdb": null,
    "ransomware": false,
@@ -11244,7 +10398,7 @@
    "cve": "CVE-2026-151767",
    "publicado": "2026-12-14",
    "prioridad": "alta",
-   "cvss": 7.5,
+   "cvss": 8.7,
    "gravedad": "high",
    "epss": 0.00816,
    "epss_percentil": 0.5889,
@@ -11259,7 +10413,7 @@
    "exploitdb": null,
    "ransomware": false,
    "dia_cero": false,
-   "explotacion_ssvc": null,
+   "explotacion_ssvc": "none",
    "descripcion": "ImageMagick before 6.9.13-63 and 7.1.2-38 contains an uncontrolled resource consumption vulnerability in the MVG decoder that allows attackers to hang decoding threads. Attackers can supply a crafted MVG file combining large viewbox canvases or push pattern tiles with nested patt…",
    "avisos": [],
    "avisos_total": 0
@@ -11284,7 +10438,7 @@
    "exploitdb": null,
    "ransomware": false,
    "dia_cero": false,
-   "explotacion_ssvc": null,
+   "explotacion_ssvc": "none",
    "descripcion": "Improper limitation of a pathname to a restricted directory in the file name conversion code (unicode.cpp) of RARLAB UnRAR and RAR for Unix before 7.30 allows an attacker to create a file at a chosen path outside the extraction directory, or to copy a file the extracting user can…",
    "avisos": [],
    "avisos_total": 0
@@ -11328,7 +10482,7 @@
    "cwe": [
     "CWE-184"
    ],
-   "estado_nvd": "Received",
+   "estado_nvd": "Awaiting Analysis",
    "exploit_publico": null,
    "exploitdb": null,
    "ransomware": false,
@@ -11376,7 +10530,7 @@
    "cwe": [
     "CWE-639"
    ],
-   "estado_nvd": "Received",
+   "estado_nvd": "Deferred",
    "exploit_publico": null,
    "exploitdb": null,
    "ransomware": false,
@@ -11400,7 +10554,7 @@
    "cwe": [
     "CWE-686"
    ],
-   "estado_nvd": "Received",
+   "estado_nvd": "Awaiting Analysis",
    "exploit_publico": null,
    "exploitdb": null,
    "ransomware": false,
@@ -11496,7 +10650,7 @@
    "cwe": [
     "CWE-770"
    ],
-   "estado_nvd": "Received",
+   "estado_nvd": "Awaiting Analysis",
    "exploit_publico": null,
    "exploitdb": null,
    "ransomware": false,
@@ -11520,7 +10674,7 @@
    "cwe": [
     "CWE-674"
    ],
-   "estado_nvd": "Received",
+   "estado_nvd": "Awaiting Analysis",
    "exploit_publico": null,
    "exploitdb": null,
    "ransomware": false,
@@ -11743,7 +10897,7 @@
     "CWE-522",
     "CWE-918"
    ],
-   "estado_nvd": "Received",
+   "estado_nvd": "Deferred",
    "exploit_publico": null,
    "exploitdb": null,
    "ransomware": false,
@@ -11850,31 +11004,6 @@
    "avisos_total": 0
   },
   {
-   "cve": "CVE-2026-147818",
-   "publicado": "2026-12-10",
-   "prioridad": "alta",
-   "cvss": 7.1,
-   "gravedad": "high",
-   "epss": 0.00802,
-   "epss_percentil": 0.58444,
-   "kev": false,
-   "categoria": "web",
-   "fabricante": "",
-   "cwe": [
-    "CWE-22",
-    "CWE-79"
-   ],
-   "estado_nvd": "Deferred",
-   "exploit_publico": "github",
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "poc",
-   "descripcion": "Open-Generative-AI desktop (Electron) through build 2.1.0, prior to commit 33a4c53, contains a DOM-based cross-site scripting vulnerability that allows an attacker controlling or intercepting the configured Wan2GP MCP server to inject unescaped progress status strings into the ge…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
    "cve": "CVE-2026-150329",
    "publicado": "2026-12-11",
    "prioridad": "alta",
@@ -11937,7 +11066,7 @@
     "CWE-470",
     "CWE-497"
    ],
-   "estado_nvd": "Received",
+   "estado_nvd": "Deferred",
    "exploit_publico": null,
    "exploitdb": null,
    "ransomware": false,
@@ -12038,7 +11167,7 @@
    "exploitdb": null,
    "ransomware": false,
    "dia_cero": false,
-   "explotacion_ssvc": null,
+   "explotacion_ssvc": "none",
    "descripcion": "Axoflow AxoSyslog 4.7.1 through 4.30.x before 4.31.0 has an out-of-bounds read in the opentelemetry() destination. In modules/grpc/otel/otel-protobuf-formatter.cpp, _get_string() returns an empty string when a field that must be a string has another type, but leaves the length of…",
    "avisos": [],
    "avisos_total": 0
@@ -12195,9 +11324,14 @@
      "fuente": "seguinfo",
      "nombre": "Segu-Info",
      "enlace": "http://blog.segu-info.com.ar/2026/12/oracle24shell-vulnerabilidad-critica-en.html"
+    },
+    {
+     "fuente": "incibe",
+     "nombre": "INCIBE-CERT",
+     "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-oracle-1"
     }
    ],
-   "avisos_total": 1
+   "avisos_total": 2
   },
   {
    "cve": "CVE-2026-154817",
@@ -12488,30 +11622,6 @@
    "avisos_total": 0
   },
   {
-   "cve": "CVE-2026-144709",
-   "publicado": "2026-12-10",
-   "prioridad": "alta",
-   "cvss": 8.6,
-   "gravedad": "high",
-   "epss": 0.00782,
-   "epss_percentil": 0.57784,
-   "kev": false,
-   "categoria": "otros",
-   "fabricante": "",
-   "cwe": [
-    "CWE-863"
-   ],
-   "estado_nvd": "Received",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "OpenStack Mistral before 23.0.1 mishandles request context. When a request carries an X-Target-Auth-Uri header, Mistral builds the authorization context from the client-supplied X-Target-Project-Id header without validating the accompanying X-Target-Auth-Token, letting those head…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
    "cve": "CVE-2026-149969",
    "publicado": "2026-12-11",
    "prioridad": "alta",
@@ -12586,30 +11696,6 @@
    "avisos_total": 0
   },
   {
-   "cve": "CVE-2026-149798",
-   "publicado": "2026-12-10",
-   "prioridad": "alta",
-   "cvss": 8.7,
-   "gravedad": "high",
-   "epss": 0.0078,
-   "epss_percentil": 0.57709,
-   "kev": false,
-   "categoria": "web",
-   "fabricante": "",
-   "cwe": [
-    "CWE-639"
-   ],
-   "estado_nvd": "Deferred",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "poc",
-   "descripcion": "Sharry 1.9.0 through 1.17.0 contains an authorization bypass vulnerability that allows authenticated attackers to modify other accounts' alias members via POST /api/v2/sec/alias/{id}. Attackers who know a victim's alias id can replace its member list with their own account to lis…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
    "cve": "CVE-2026-125947",
    "publicado": "2026-12-14",
    "prioridad": "alta",
@@ -12678,6 +11764,31 @@
    "dia_cero": false,
    "explotacion_ssvc": "poc",
    "descripcion": "MaxKB 2.10.2 before 2.10.9 contains a server-side request forgery vulnerability that allows unauthenticated attackers to make the server fetch arbitrary URLs through the Gemini image-to-video model. Attackers can send an image_list item URL to a public chat whose image-to-video n…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-149857",
+   "publicado": "2026-12-15",
+   "prioridad": "alta",
+   "cvss": 9.8,
+   "gravedad": "critical",
+   "epss": 0.00779,
+   "epss_percentil": 0.57678,
+   "kev": false,
+   "categoria": "otros",
+   "fabricante": "",
+   "cwe": [
+    "CWE-78",
+    "CWE-89"
+   ],
+   "estado_nvd": "Deferred",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "Cookie::Jar versions before 0.5.0 for Perl allow SQL and command injection via cookie values when save_as_mozilla uses the sqlite3 binary. Cookie::Jar is a cookie jar for HTTP servers and clients. When save_as_mozilla writes through the sqlite3 command-line program, it formats ea…",
    "avisos": [],
    "avisos_total": 0
   },
@@ -12772,7 +11883,7 @@
    "exploitdb": null,
    "ransomware": false,
    "dia_cero": false,
-   "explotacion_ssvc": null,
+   "explotacion_ssvc": "poc",
    "descripcion": "In Eclipse Grizzly versions before 4.1.0, and 5.x versions before 5.0.3, the HTTP/1.1 parser treats a request body as chunked when the Transfer-Encoding header value starts with \"chunked\", instead of checking that chunked is the final transfer coding and a complete token as RFC 9…",
    "avisos": [],
    "avisos_total": 0
@@ -12815,7 +11926,7 @@
    "cwe": [
     "CWE-190"
    ],
-   "estado_nvd": "Received",
+   "estado_nvd": "Awaiting Analysis",
    "exploit_publico": null,
    "exploitdb": null,
    "ransomware": false,
@@ -13043,30 +12154,6 @@
    "avisos_total": 0
   },
   {
-   "cve": "CVE-2026-131837",
-   "publicado": "2026-12-10",
-   "prioridad": "alta",
-   "cvss": 8.1,
-   "gravedad": "high",
-   "epss": 0.00775,
-   "epss_percentil": 0.57564,
-   "kev": false,
-   "categoria": "otros",
-   "fabricante": "",
-   "cwe": [
-    "CWE-416"
-   ],
-   "estado_nvd": "Awaiting Analysis",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "llama.cpp server_context_impl destroy vocab Use-After-Free Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of llama.cpp. Authentication is not required to exploit this vulnerability. The specific …",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
    "cve": "CVE-2026-153297",
    "publicado": "2026-12-16",
    "prioridad": "alta",
@@ -13104,7 +12191,7 @@
    "cwe": [
     "CWE-407"
    ],
-   "estado_nvd": "Received",
+   "estado_nvd": "Awaiting Analysis",
    "exploit_publico": null,
    "exploitdb": null,
    "ransomware": false,
@@ -13331,31 +12418,6 @@
    "avisos_total": 0
   },
   {
-   "cve": "CVE-2026-87006",
-   "publicado": "2026-12-10",
-   "prioridad": "alta",
-   "cvss": 6.5,
-   "gravedad": "medium",
-   "epss": 0.0077,
-   "epss_percentil": 0.57418,
-   "kev": false,
-   "categoria": "oss",
-   "fabricante": "Código abierto (GitHub)",
-   "cwe": [
-    "CWE-284",
-    "CWE-862"
-   ],
-   "estado_nvd": "Received",
-   "exploit_publico": "github",
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "poc",
-   "descripcion": "Terrapod is a self-hosted, open-source platform for OpenTofu, Terraform, Pulumi, and Ansible. Prior to 1.2.3 and 1.3.3, the GPG-key management routes in services/terrapod/api/routers/gpg_keys.py require only an authenticated principal and do not enforce an authorization capabilit…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
    "cve": "CVE-2026-149355",
    "publicado": "2026-12-15",
    "prioridad": "alta",
@@ -13404,35 +12466,10 @@
    "avisos_total": 0
   },
   {
-   "cve": "CVE-2026-145795",
-   "publicado": "2026-12-10",
-   "prioridad": "alta",
-   "cvss": 7.3,
-   "gravedad": "high",
-   "epss": 0.00768,
-   "epss_percentil": 0.57361,
-   "kev": false,
-   "categoria": "otros",
-   "fabricante": "",
-   "cwe": [
-    "CWE-176",
-    "CWE-78"
-   ],
-   "estado_nvd": "Awaiting Analysis",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "The Import/Export Data tool of pgAdmin 4 built a psql \\copy command from a query or object names and passed it to psql, which splits the command into tokens itself, stepping through each quoted token by the length of a character in the current client encoding. The server decides …",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
    "cve": "CVE-2026-151972",
    "publicado": "2026-12-14",
    "prioridad": "alta",
-   "cvss": 7.5,
+   "cvss": 8.7,
    "gravedad": "high",
    "epss": 0.00767,
    "epss_percentil": 0.57327,
@@ -13447,8 +12484,32 @@
    "exploitdb": null,
    "ransomware": false,
    "dia_cero": false,
-   "explotacion_ssvc": null,
+   "explotacion_ssvc": "none",
    "descripcion": "ION-DTN through 4.2.1-a.2 contains a memory leak in ltpei_parse_extension() that allows unauthenticated remote attackers to exhaust ION working memory via malformed LTP header extensions. Attackers can send six-byte UDP datagrams with zero, truncated, or oversized extension lengt…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-154826",
+   "publicado": "2026-12-17",
+   "prioridad": "alta",
+   "cvss": 7.1,
+   "gravedad": "high",
+   "epss": 0.00767,
+   "epss_percentil": 0.573,
+   "kev": false,
+   "categoria": "otros",
+   "fabricante": "",
+   "cwe": [
+    "CWE-22"
+   ],
+   "estado_nvd": "Received",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "poc",
+   "descripcion": "FolderHost before 26.10.1 contains a path traversal vulnerability in WebSocket handlers because IsSafePath() checks paths only against the global storage root, not the user's scoped folder. Authenticated low-privilege users with change, extract or archive permission can supply ..…",
    "avisos": [],
    "avisos_total": 0
   },
@@ -13538,7 +12599,7 @@
    "cwe": [
     "CWE-306"
    ],
-   "estado_nvd": "Received",
+   "estado_nvd": "Awaiting Analysis",
    "exploit_publico": null,
    "exploitdb": null,
    "ransomware": false,
@@ -13664,7 +12725,7 @@
    "exploitdb": null,
    "ransomware": false,
    "dia_cero": false,
-   "explotacion_ssvc": null,
+   "explotacion_ssvc": "poc",
    "descripcion": "In Eclipse Grizzly versions before 4.1.0, and 5.x versions before 5.0.3, the HTTP/2 implementation does not reset the truncated flag of a header block frame when the frame object is recycled into its per-thread cache. After a client sends a header block larger than the maximum he…",
    "avisos": [],
    "avisos_total": 0
@@ -13827,7 +12888,7 @@
    "cwe": [
     "CWE-120"
    ],
-   "estado_nvd": "Received",
+   "estado_nvd": "Awaiting Analysis",
    "exploit_publico": null,
    "exploitdb": null,
    "ransomware": false,
@@ -13955,7 +13016,7 @@
    "cwe": [
     "CWE-1333"
    ],
-   "estado_nvd": "Received",
+   "estado_nvd": "Deferred",
    "exploit_publico": null,
    "exploitdb": null,
    "ransomware": false,
@@ -14420,7 +13481,7 @@
    "cwe": [
     "CWE-95"
    ],
-   "estado_nvd": "Received",
+   "estado_nvd": "Awaiting Analysis",
    "exploit_publico": null,
    "exploitdb": null,
    "ransomware": false,
@@ -14455,32 +13516,6 @@
    "avisos_total": 0
   },
   {
-   "cve": "CVE-2026-71860",
-   "publicado": "2026-12-10",
-   "prioridad": "alta",
-   "cvss": 8.4,
-   "gravedad": "high",
-   "epss": 0.00746,
-   "epss_percentil": 0.56578,
-   "kev": false,
-   "categoria": "oss",
-   "fabricante": "Código abierto (GitHub)",
-   "cwe": [
-    "CWE-639",
-    "CWE-862",
-    "CWE-863"
-   ],
-   "estado_nvd": "Received",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "poc",
-   "descripcion": "Kubeflow Model Registry provides a central interface for indexing and managing machine learning models, versions, and artifact metadata. Prior to 0.3.11, six model-transfer-job routes authorize the namespace query parameter while their handlers operate on the jobNamespace query p…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
    "cve": "CVE-2026-112580",
    "publicado": "2026-12-14",
    "prioridad": "alta",
@@ -14505,30 +13540,6 @@
    "avisos_total": 0
   },
   {
-   "cve": "CVE-2026-55756",
-   "publicado": "2026-12-10",
-   "prioridad": "alta",
-   "cvss": 9.3,
-   "gravedad": "critical",
-   "epss": 0.00744,
-   "epss_percentil": 0.56533,
-   "kev": false,
-   "categoria": "oss",
-   "fabricante": "Código abierto (GitHub)",
-   "cwe": [
-    "CWE-94"
-   ],
-   "estado_nvd": "Received",
-   "exploit_publico": "github",
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "Aerospike Database Server is a flash-optimized, in-memory NoSQL database. From 3.1.3 until 5.7.0.32, 7.1.0.25, 7.2.0.19, 8.0.0.17, and 8.1.2.2, create_state() and validate() in modules/mod-lua/src/main/mod_lua.c call luaL_openlibs() without applying a sandbox, leaving the os, io,…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
    "cve": "CVE-2026-150443",
    "publicado": "2026-12-11",
    "prioridad": "alta",
@@ -14542,7 +13553,7 @@
    "cwe": [
     "CWE-89"
    ],
-   "estado_nvd": "Received",
+   "estado_nvd": "Awaiting Analysis",
    "exploit_publico": null,
    "exploitdb": null,
    "ransomware": false,
@@ -14719,6 +13730,1028 @@
    "descripcion": "Hacdias WebDAV 5.14.2 before 5.15.1 contains an incorrect authorization vulnerability in UserPermissions.allowedAt in lib/permissions.go that applies broader path rules to bare collection requests. Attackers can MOVE, COPY, DELETE, or PROPFIND a denied collection like /data/secre…",
    "avisos": [],
    "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-150644",
+   "publicado": "2026-12-12",
+   "prioridad": "alta",
+   "cvss": 8.6,
+   "gravedad": "high",
+   "epss": 0.00737,
+   "epss_percentil": 0.56268,
+   "kev": false,
+   "categoria": "otros",
+   "fabricante": "",
+   "cwe": [
+    "CWE-1394"
+   ],
+   "estado_nvd": "Deferred",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "poc",
+   "descripcion": "Hanko before 3.2.2 contains a use of default cryptographic key vulnerability that allows unauthenticated attackers to take over accounts on deployments that do not set secret_keys. Attackers can forge third-party OAuth state with a chosen redirect_to and code_verifier to capture …",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-154141",
+   "publicado": "2026-12-16",
+   "prioridad": "alta",
+   "cvss": 7.7,
+   "gravedad": "high",
+   "epss": 0.00737,
+   "epss_percentil": 0.56267,
+   "kev": false,
+   "categoria": "iot",
+   "fabricante": "Tenda",
+   "cwe": [
+    "CWE-119",
+    "CWE-121"
+   ],
+   "estado_nvd": "Deferred",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "poc",
+   "descripcion": "A weakness has been identified in Tenda AC18 15.03.05.19(6318). This impacts the function formGetSysToolDDNS of the component httpd. This manipulation causes stack-based buffer overflow. The attack can be initiated remotely. The exploit has been made available to the public and c…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-144899",
+   "publicado": "2026-12-14",
+   "prioridad": "alta",
+   "cvss": 9.2,
+   "gravedad": "critical",
+   "epss": 0.00736,
+   "epss_percentil": 0.56261,
+   "kev": false,
+   "categoria": "web",
+   "fabricante": "Prestashop",
+   "cwe": [
+    "CWE-532"
+   ],
+   "estado_nvd": "Deferred",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "Exposure of sensitive information in the log files of the NACEX module for PrestaShop. The module stores NACEX service login credentials in plain text in these files, together with customers' contact and delivery details, order references and error messages. An unauthenticated re…",
+   "avisos": [
+    {
+     "fuente": "incibe",
+     "nombre": "INCIBE-CERT",
+     "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-el-modulo-de-nacex-para-prestashop"
+    }
+   ],
+   "avisos_total": 1
+  },
+  {
+   "cve": "CVE-2026-149921",
+   "publicado": "2026-12-10",
+   "prioridad": "alta",
+   "cvss": 8.3,
+   "gravedad": "high",
+   "epss": 0.00736,
+   "epss_percentil": 0.56234,
+   "kev": false,
+   "categoria": "otros",
+   "fabricante": "",
+   "cwe": [
+    "CWE-943"
+   ],
+   "estado_nvd": "Awaiting Analysis",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "The MongoDB Python Driver's GridFS file API does not validate the type of a caller-supplied file name before using it to build a database query. An application that forwards an externally supplied value into the affected file-management operations may have that value treated as q…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-140329",
+   "publicado": "2026-12-12",
+   "prioridad": "alta",
+   "cvss": 8.2,
+   "gravedad": "high",
+   "epss": 0.00735,
+   "epss_percentil": 0.5622,
+   "kev": false,
+   "categoria": "otros",
+   "fabricante": "",
+   "cwe": [
+    "CWE-770"
+   ],
+   "estado_nvd": "Received",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "Allocation of resources without limits vulnerability in elixir-mint mint allows a malicious HTTP/2 server to exhaust memory on the client host and cause a denial of service. Mint.HTTP2 bounds a pending header block by counting the bytes of its HEADERS and CONTINUATION fragments a…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-154361",
+   "publicado": "2026-12-16",
+   "prioridad": "alta",
+   "cvss": 7.1,
+   "gravedad": "high",
+   "epss": 0.00735,
+   "epss_percentil": 0.56228,
+   "kev": false,
+   "categoria": "web",
+   "fabricante": "",
+   "cwe": [
+    "CWE-22"
+   ],
+   "estado_nvd": "Received",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "rotki through 1.44.3 contains a path traversal vulnerability in rotkehlchen/api/v1/resources.py that allows API users to write files outside the temporary directory via multipart filenames. Attackers can send absolute paths or ../ sequences to the asset icon or snapshot upload en…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-151569",
+   "publicado": "2026-12-15",
+   "prioridad": "alta",
+   "cvss": 5.5,
+   "gravedad": "medium",
+   "epss": 0.00735,
+   "epss_percentil": 0.56214,
+   "kev": false,
+   "categoria": "iot",
+   "fabricante": "D-Link",
+   "cwe": [
+    "CWE-862",
+    "CWE-863"
+   ],
+   "estado_nvd": "Deferred",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "poc",
+   "descripcion": "A vulnerability has been found in D-Link DIR-665 1.00NA. Affected by this issue is some unknown functionality of the file /router_info.xml of the component httpd. The manipulation leads to missing authorization. It is possible to initiate the attack remotely. The exploit has been…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-151572",
+   "publicado": "2026-12-15",
+   "prioridad": "alta",
+   "cvss": 5.5,
+   "gravedad": "medium",
+   "epss": 0.00735,
+   "epss_percentil": 0.56214,
+   "kev": false,
+   "categoria": "iot",
+   "fabricante": "D-Link",
+   "cwe": [
+    "CWE-200",
+    "CWE-284"
+   ],
+   "estado_nvd": "Deferred",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "poc",
+   "descripcion": "A vulnerability was identified in D-Link DIR-651 1.10NA B02. This issue affects some unknown processing of the file /caKey.pem. Such manipulation leads to information disclosure. The attack can be launched remotely. The exploit is publicly available and might be used.",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-148246",
+   "publicado": "2026-12-17",
+   "prioridad": "alta",
+   "cvss": 8.7,
+   "gravedad": "high",
+   "epss": 0.00734,
+   "epss_percentil": 0.56172,
+   "kev": false,
+   "categoria": "otros",
+   "fabricante": "",
+   "cwe": [
+    "CWE-470"
+   ],
+   "estado_nvd": "Received",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "GroupSession provided by Japan Total System Co.,Ltd. contains an unsafe reflection vulnerability, which may allow an authenticated attacker to create an arbitrary file or execute an arbitrary command on the server by sending a crafted request.",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-151516",
+   "publicado": "2026-12-14",
+   "prioridad": "alta",
+   "cvss": 8.7,
+   "gravedad": "high",
+   "epss": 0.00734,
+   "epss_percentil": 0.56173,
+   "kev": false,
+   "categoria": "otros",
+   "fabricante": "",
+   "cwe": [
+    "CWE-789"
+   ],
+   "estado_nvd": "Awaiting Analysis",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "Axios 0.27.0 before 0.35.0 and 1.0.0 before 1.21.0 contains an uncontrolled resource consumption vulnerability in the default toFormData visitor and utils.toArray, which trust an unbounded numeric length for values of top-level keys ending in []. Attackers who influence objects a…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-151517",
+   "publicado": "2026-12-14",
+   "prioridad": "alta",
+   "cvss": 8.7,
+   "gravedad": "high",
+   "epss": 0.00734,
+   "epss_percentil": 0.56173,
+   "kev": false,
+   "categoria": "otros",
+   "fabricante": "",
+   "cwe": [
+    "CWE-835"
+   ],
+   "estado_nvd": "Awaiting Analysis",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "poc",
+   "descripcion": "Axios from 1.0.0 before 1.21.0 contains an event-loop starvation vulnerability in the Node.js HTTP adapter that allows malicious servers to cause denial of service when maxRate is below 2 bytes per second. Attackers can return a response chunk of at least 101 bytes that AxiosTran…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-150326",
+   "publicado": "2026-12-11",
+   "prioridad": "alta",
+   "cvss": 7.1,
+   "gravedad": "high",
+   "epss": 0.00734,
+   "epss_percentil": 0.56171,
+   "kev": false,
+   "categoria": "otros",
+   "fabricante": "",
+   "cwe": [
+    "CWE-770"
+   ],
+   "estado_nvd": "Deferred",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "Incus before 7.7.0 contains an uncontrolled resource consumption vulnerability that allows authenticated clients to exhaust incusd memory or stall it via attacker-controlled image servers, backup targets, or archives. Attackers can send oversized or stalled replies, crafted tar/u…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-150328",
+   "publicado": "2026-12-11",
+   "prioridad": "alta",
+   "cvss": 7.1,
+   "gravedad": "high",
+   "epss": 0.00734,
+   "epss_percentil": 0.5617,
+   "kev": false,
+   "categoria": "otros",
+   "fabricante": "",
+   "cwe": [
+    "CWE-400"
+   ],
+   "estado_nvd": "Deferred",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "Incus before 7.7.0 contains multiple denial of service vulnerabilities that allow clients restricted to a single project to crash, exhaust, or stall the daemon by sending untrusted API input. Attackers can trigger unrecovered Go panics, unbounded expansion of CPU sets, filter exp…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-150345",
+   "publicado": "2026-12-11",
+   "prioridad": "alta",
+   "cvss": 7.1,
+   "gravedad": "high",
+   "epss": 0.00734,
+   "epss_percentil": 0.56171,
+   "kev": false,
+   "categoria": "otros",
+   "fabricante": "",
+   "cwe": [
+    "CWE-770"
+   ],
+   "estado_nvd": "Deferred",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "LXC Incus before 7.7.0 contains an unbounded memory allocation vulnerability that allows authenticated migration clients or peers to exhaust daemon memory by sending oversized migration messages. Attackers can send repeated or concurrent large messages over migration websockets l…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-150348",
+   "publicado": "2026-12-11",
+   "prioridad": "alta",
+   "cvss": 7.1,
+   "gravedad": "high",
+   "epss": 0.00734,
+   "epss_percentil": 0.56171,
+   "kev": false,
+   "categoria": "virtualizacion",
+   "fabricante": "AWS",
+   "cwe": [
+    "CWE-789"
+   ],
+   "estado_nvd": "Deferred",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "Incus before 7.7.0 contains a memory exhaustion vulnerability in its built-in S3 server that allows bucket key holders to crash incusd by declaring oversized aws-chunked chunk sizes. Attackers can send requests with large chunk headers that trigger unbounded buffer allocation, te…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-150352",
+   "publicado": "2026-12-11",
+   "prioridad": "alta",
+   "cvss": 7.1,
+   "gravedad": "high",
+   "epss": 0.00734,
+   "epss_percentil": 0.5617,
+   "kev": false,
+   "categoria": "otros",
+   "fabricante": "",
+   "cwe": [
+    "CWE-770"
+   ],
+   "estado_nvd": "Deferred",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "Incus before 7.7.0 contains a memory exhaustion vulnerability that allows restricted clients to crash incusd by sending unbounded JSON or symlink target bodies to upload endpoints. Attackers can send repeated or concurrent oversized requests to instance creation, custom volume cr…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-143989",
+   "publicado": "2026-12-11",
+   "prioridad": "alta",
+   "cvss": 9.8,
+   "gravedad": "critical",
+   "epss": 0.00733,
+   "epss_percentil": 0.56135,
+   "kev": false,
+   "categoria": "web",
+   "fabricante": "WordPress (plugins)",
+   "cwe": [
+    "CWE-266"
+   ],
+   "estado_nvd": "Deferred",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "Incorrect Privilege Assignment vulnerability in Jonathan Daggerhart OpenID Connect Generic Client daggerhart-openid-connect-generic allows Privilege Escalation.This issue affects OpenID Connect Generic Client: from n/a before 3.11.7.",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-63327",
+   "publicado": "2026-12-11",
+   "prioridad": "alta",
+   "cvss": 6.1,
+   "gravedad": "medium",
+   "epss": 0.00733,
+   "epss_percentil": 0.56127,
+   "kev": false,
+   "categoria": "oss",
+   "fabricante": "Código abierto (GitHub)",
+   "cwe": [
+    "CWE-601"
+   ],
+   "estado_nvd": "Received",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "poc",
+   "descripcion": "e107 is a content management system (CMS). Prior to 2.3.8, the enabled Download plugin permits an unauthenticated attacker to redirect visitors to arbitrary external sites through /e107_plugins/download/request.php. When the raw e_QUERY value begins with an HTTP, HTTPS or FTP pro…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-133468",
+   "publicado": "2026-12-15",
+   "prioridad": "alta",
+   "cvss": 9.2,
+   "gravedad": "critical",
+   "epss": 0.00732,
+   "epss_percentil": 0.56125,
+   "kev": false,
+   "categoria": "oss",
+   "fabricante": "Código abierto (GitHub)",
+   "cwe": [
+    "CWE-290",
+    "CWE-807"
+   ],
+   "estado_nvd": "Deferred",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "GLPI is a free asset and IT management software package. From 0.71 until 11.0.12 and 12.0.1, when GLPI is configured to authenticate users directly using variables provided by the web server, the configuration may rely on an unsecured server variable. In this case, an attacker ca…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-151155",
+   "publicado": "2026-12-14",
+   "prioridad": "alta",
+   "cvss": 9.2,
+   "gravedad": "critical",
+   "epss": 0.00731,
+   "epss_percentil": 0.56055,
+   "kev": false,
+   "categoria": "otros",
+   "fabricante": "",
+   "cwe": [
+    "CWE-121"
+   ],
+   "estado_nvd": "Awaiting Analysis",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "NASA SBN-Client through v1.0_cfe_6.7 contains a stack-based buffer overflow vulnerability in recv_msg() and ingest_app_message() caused by an unchecked MsgSz header field. Attackers controlling or injecting into the SBN connection can send a header with MsgSz up to 65535 to overf…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-151768",
+   "publicado": "2026-12-14",
+   "prioridad": "alta",
+   "cvss": 6.8,
+   "gravedad": "medium",
+   "epss": 0.00731,
+   "epss_percentil": 0.56046,
+   "kev": false,
+   "categoria": "web",
+   "fabricante": "",
+   "cwe": [
+    "CWE-863"
+   ],
+   "estado_nvd": "Deferred",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "poc",
+   "descripcion": "MikroDash before 0.9.4 contains an incorrect authorization vulnerability in POST /api/settings that allows non-administrator users with system:settings permission to modify AI provider settings. Attackers can set aiBaseUrl to a controlled host and clear aiTlsPin, causing the next…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-150346",
+   "publicado": "2026-12-11",
+   "prioridad": "alta",
+   "cvss": 9.4,
+   "gravedad": "critical",
+   "epss": 0.0073,
+   "epss_percentil": 0.56037,
+   "kev": false,
+   "categoria": "otros",
+   "fabricante": "",
+   "cwe": [
+    "CWE-88"
+   ],
+   "estado_nvd": "Deferred",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "Incus before 7.7.0 fails to enforce the block.create_options restriction on instance root volumes, allowing restricted project users to pass arguments to a root-run filesystem formatter. Attackers can set the option through root disk initial. values, crafted instance backups, or …",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-101297",
+   "publicado": "2026-12-14",
+   "prioridad": "alta",
+   "cvss": 8.8,
+   "gravedad": "high",
+   "epss": 0.0073,
+   "epss_percentil": 0.56027,
+   "kev": false,
+   "categoria": "empresarial",
+   "fabricante": "Apache",
+   "cwe": [
+    "CWE-862"
+   ],
+   "estado_nvd": "Deferred",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "Missing Authorization vulnerability in Apache StreamPipes. The REST endpoints for managing roles and privileges did not enforce the intended administrator-only authorization check. This issue affects Apache StreamPipes: from 0.97.0 before 0.99.0. Users are recommended to upgrade …",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-32793",
+   "publicado": "2026-12-16",
+   "prioridad": "alta",
+   "cvss": 8.8,
+   "gravedad": "high",
+   "epss": 0.0073,
+   "epss_percentil": 0.56013,
+   "kev": false,
+   "categoria": "otros",
+   "fabricante": "",
+   "cwe": [
+    "CWE-732"
+   ],
+   "estado_nvd": "Received",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "A privilege escalation vulnerability exists in the S02prescript functionality of Econolite Cobalt 03.02.20. A specially crafted .zip file can lead to privilege escalation. An attacker can upload a malicious file to trigger this vulnerability.",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-153278",
+   "publicado": "2026-12-16",
+   "prioridad": "alta",
+   "cvss": 8.8,
+   "gravedad": "high",
+   "epss": 0.00728,
+   "epss_percentil": 0.55921,
+   "kev": false,
+   "categoria": "navegadores",
+   "fabricante": "Google Chrome",
+   "cwe": [
+    "CWE-416"
+   ],
+   "estado_nvd": "Awaiting Analysis",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "Use after free in WebCodecs in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-150512",
+   "publicado": "2026-12-12",
+   "prioridad": "alta",
+   "cvss": 6.9,
+   "gravedad": "medium",
+   "epss": 0.00728,
+   "epss_percentil": 0.55945,
+   "kev": false,
+   "categoria": "otros",
+   "fabricante": "",
+   "cwe": [
+    "CWE-200"
+   ],
+   "estado_nvd": "Deferred",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "poc",
+   "descripcion": "Tandoor Recipes before 2.7.4 contains an information disclosure vulnerability in cookbook/serializer.py that allows unauthenticated share link holders to obtain recipe owner account details. Attackers with a valid share link token can request the recipe through the API to learn t…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-153115",
+   "publicado": "2026-12-16",
+   "prioridad": "alta",
+   "cvss": 9.6,
+   "gravedad": "critical",
+   "epss": 0.00726,
+   "epss_percentil": 0.55856,
+   "kev": false,
+   "categoria": "navegadores",
+   "fabricante": "Google",
+   "cwe": [
+    "CWE-416"
+   ],
+   "estado_nvd": "Analyzed",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "Use after free in Views in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-153117",
+   "publicado": "2026-12-16",
+   "prioridad": "alta",
+   "cvss": 9.6,
+   "gravedad": "critical",
+   "epss": 0.00726,
+   "epss_percentil": 0.55856,
+   "kev": false,
+   "categoria": "navegadores",
+   "fabricante": "Google",
+   "cwe": [
+    "CWE-416"
+   ],
+   "estado_nvd": "Analyzed",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "Use after free in WebAppInstalls in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-150703",
+   "publicado": "2026-12-12",
+   "prioridad": "alta",
+   "cvss": 9.4,
+   "gravedad": "critical",
+   "epss": 0.00726,
+   "epss_percentil": 0.55879,
+   "kev": false,
+   "categoria": "otros",
+   "fabricante": "",
+   "cwe": [
+    "CWE-863"
+   ],
+   "estado_nvd": "Deferred",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "The Postiz support bot serves the Postiz community server on Discord. Its administrator commands, its web configuration panel and its billing commands decided who may use them only by asking whether the person held the Administrator permission in the server where the command was …",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-147410",
+   "publicado": "2026-12-15",
+   "prioridad": "alta",
+   "cvss": 7.5,
+   "gravedad": "high",
+   "epss": 0.00724,
+   "epss_percentil": 0.55782,
+   "kev": false,
+   "categoria": "linux",
+   "fabricante": "Red Hat",
+   "cwe": [
+    "CWE-775"
+   ],
+   "estado_nvd": "Awaiting Analysis",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": null,
+   "descripcion": "The kqueue transport in Netty fails to handle a TCP connection that the client resets before the server accepts it. On macOS, `setsockopt` on an already-reset socket fails with `EINVAL`. The `KQueueSocketChannelConfig` constructor enables `TCP_NODELAY` by default without a try/ca…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-149964",
+   "publicado": "2026-12-11",
+   "prioridad": "alta",
+   "cvss": 6.0,
+   "gravedad": "medium",
+   "epss": 0.00724,
+   "epss_percentil": 0.55794,
+   "kev": false,
+   "categoria": "ia",
+   "fabricante": "Openai",
+   "cwe": [
+    "CWE-639"
+   ],
+   "estado_nvd": "Deferred",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "poc",
+   "descripcion": "GPT-Load 2.0.0-beta.1 before 2.0.0-rc.64 contains an authorization bypass vulnerability in its OpenAI Responses gateway that skips response ownership checks on /v1/responses/{id} resource paths. Attackers holding a valid AccessKey sharing an upstream credential can send GET, DELE…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-151114",
+   "publicado": "2026-12-14",
+   "prioridad": "alta",
+   "cvss": 5.5,
+   "gravedad": "medium",
+   "epss": 0.00724,
+   "epss_percentil": 0.558,
+   "kev": false,
+   "categoria": "web",
+   "fabricante": "",
+   "cwe": [
+    "CWE-697"
+   ],
+   "estado_nvd": "Deferred",
+   "exploit_publico": "github",
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "poc",
+   "descripcion": "A security vulnerability has been detected in BeikeShop up to 2.0.0.32. This impacts the function verifyAndChangePassword of the file beike/Shop/Services/AccountService.php of the component Password Recovery. Such manipulation of the argument code leads to incorrect comparison. T…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-154150",
+   "publicado": "2026-12-16",
+   "prioridad": "alta",
+   "cvss": 5.5,
+   "gravedad": "medium",
+   "epss": 0.00724,
+   "epss_percentil": 0.55801,
+   "kev": false,
+   "categoria": "otros",
+   "fabricante": "",
+   "cwe": [
+    "CWE-200",
+    "CWE-538"
+   ],
+   "estado_nvd": "Deferred",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "poc",
+   "descripcion": "A weakness has been identified in itsourcecode Electronic Judging System 1.0. The impacted element is an unknown function of the file db/cultural.sql. Executing a manipulation can lead to file and directory information exposure. It is possible to launch the attack remotely. The e…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-150206",
+   "publicado": "2026-12-11",
+   "prioridad": "alta",
+   "cvss": 8.7,
+   "gravedad": "high",
+   "epss": 0.00723,
+   "epss_percentil": 0.55747,
+   "kev": false,
+   "categoria": "web",
+   "fabricante": "",
+   "cwe": [
+    "CWE-89"
+   ],
+   "estado_nvd": "Deferred",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "Seafile Seafevents through 13.0.32 and 14.0.0 through 14.0.12 contains an SQL injection vulnerability in create_fileuuidmap_by_uuid() that allows authenticated users to read arbitrary database values via crafted Markdown filenames. Attackers owning a legacy wiki can upload a file…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-150774",
+   "publicado": "2026-12-14",
+   "prioridad": "alta",
+   "cvss": 5.5,
+   "gravedad": "medium",
+   "epss": 0.00723,
+   "epss_percentil": 0.55731,
+   "kev": false,
+   "categoria": "otros",
+   "fabricante": "",
+   "cwe": [
+    "CWE-259",
+    "CWE-798"
+   ],
+   "estado_nvd": "Deferred",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "poc",
+   "descripcion": "A flaw has been found in the-momentum open-wearables up to 0.10.0. Affected is the function seed_admin of the file backend/app/config.py of the component Backend Admin Account Seeding. Executing a manipulation can lead to hard-coded credentials. The attack can be executed remotel…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-145678",
+   "publicado": "2026-12-16",
+   "prioridad": "alta",
+   "cvss": 9.1,
+   "gravedad": "critical",
+   "epss": 0.00722,
+   "epss_percentil": 0.55696,
+   "kev": false,
+   "categoria": "otros",
+   "fabricante": "",
+   "cwe": [
+    "CWE-287",
+    "CWE-453"
+   ],
+   "estado_nvd": "Awaiting Analysis",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "In PgBouncer 1.6.0 through 1.26.1, when auth_query returns a NULL password for a user, the string \"md5\" is stored as that user's password and accepted as valid. With the default auth_query, this applies to roles whose password has expired; with any auth_query, to roles without a …",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-132205",
+   "publicado": "2026-12-17",
+   "prioridad": "alta",
+   "cvss": 7.2,
+   "gravedad": "high",
+   "epss": 0.00722,
+   "epss_percentil": 0.55702,
+   "kev": false,
+   "categoria": "web",
+   "fabricante": "WordPress (plugins)",
+   "cwe": [
+    "CWE-79"
+   ],
+   "estado_nvd": "Deferred",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "The YITH WooCommerce Subscription plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'billing_address.first_name / billing_address.last_name' parameter in all versions up to, and including, 4.24.0 due to insufficient input sanitization and output escaping. …",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-151303",
+   "publicado": "2026-12-14",
+   "prioridad": "alta",
+   "cvss": 5.5,
+   "gravedad": "medium",
+   "epss": 0.00722,
+   "epss_percentil": 0.55724,
+   "kev": false,
+   "categoria": "iot",
+   "fabricante": "Tenda",
+   "cwe": [
+    "CWE-200",
+    "CWE-284"
+   ],
+   "estado_nvd": "Deferred",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "poc",
+   "descripcion": "A security flaw has been discovered in Tenda W18E 16.01.0.23(5258). Impacted is an unknown function of the component Password Change Handler. The manipulation results in information disclosure. The attack may be launched remotely. The exploit has been released to the public and m…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-79612",
+   "publicado": "2026-12-10",
+   "prioridad": "alta",
+   "cvss": 7.1,
+   "gravedad": "high",
+   "epss": 0.0072,
+   "epss_percentil": 0.55652,
+   "kev": false,
+   "categoria": "otros",
+   "fabricante": "",
+   "cwe": [
+    "CWE-862"
+   ],
+   "estado_nvd": "Deferred",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "Postiz limited only the invoice list of an organization's billing to its administrators. The other billing actions, such as subscribing to a plan, changing or cancelling the subscription, ending the trial, opening the payment portal and requesting a refund, accepted any member of…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-150357",
+   "publicado": "2026-12-11",
+   "prioridad": "alta",
+   "cvss": 8.7,
+   "gravedad": "high",
+   "epss": 0.00718,
+   "epss_percentil": 0.5557,
+   "kev": false,
+   "categoria": "web",
+   "fabricante": "",
+   "cwe": [
+    "CWE-862"
+   ],
+   "estado_nvd": "Deferred",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "53AIHub through 0.5.5 contains a missing authorization vulnerability that allows authenticated common users to call administrator-only tenant user-management endpoints under /api/users. Attackers can send PUT /api/users/batch/admin with their own user_id to become tenant administ…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-154858",
+   "publicado": "2026-12-17",
+   "prioridad": "alta",
+   "cvss": 7.5,
+   "gravedad": "high",
+   "epss": 0.00718,
+   "epss_percentil": 0.55565,
+   "kev": false,
+   "categoria": "otros",
+   "fabricante": "",
+   "cwe": [
+    "CWE-476"
+   ],
+   "estado_nvd": "Received",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "Axoflow AxoSyslog 4.7.1 through 4.30.x before 4.31.0 has a NULL pointer dereference in the opentelemetry() destination. type_cast_to_boolean() in lib/logmsg/type-hinting.c returns failure for a zero-length value without setting the error object, and _set_AnyValue() in modules/grp…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-151519",
+   "publicado": "2026-12-14",
+   "prioridad": "alta",
+   "cvss": 6.9,
+   "gravedad": "medium",
+   "epss": 0.00718,
+   "epss_percentil": 0.5559,
+   "kev": false,
+   "categoria": "otros",
+   "fabricante": "",
+   "cwe": [
+    "CWE-441"
+   ],
+   "estado_nvd": "Awaiting Analysis",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "poc",
+   "descripcion": "Axios from 1.16.1 before 1.21.0 contains a proxy-policy bypass in the Node.js HTTP adapter that reuses a stale CONNECT-tunneling agent in options.agents.https after HTTPS redirects. Remote origins can return a redirect to a NO_PROXY-excluded HTTPS host, causing the proxy to obser…",
+   "avisos": [],
+   "avisos_total": 0
   }
  ],
  "cves_publicados": 600,
@@ -14735,7 +14768,7 @@
     "explotados": [],
     "explotados_total": 0
    },
-   "maliciosos": 274,
+   "maliciosos": 278,
    "maliciosos_mas": false,
    "avisos": 42,
    "avisos_mas": false,
@@ -14743,54 +14776,54 @@
    "altos": 20,
    "ejemplos_maliciosos": [
     {
+     "ghsa": "GHSA-8m76-5v43-xrmr",
+     "cve": null,
+     "paquete": "@winstonts/winston2",
+     "resumen": "Malware in @winstonts/winston2",
+     "gravedad": "critical",
+     "cvss": null,
+     "epss": null,
+     "corregido_en": null,
+     "publicado": "2026-12-17"
+    },
+    {
+     "ghsa": "GHSA-9hgm-2p3p-636c",
+     "cve": null,
+     "paquete": "@slackgram/logger",
+     "resumen": "Malware in @slackgram/logger",
+     "gravedad": "critical",
+     "cvss": null,
+     "epss": null,
+     "corregido_en": null,
+     "publicado": "2026-12-17"
+    },
+    {
+     "ghsa": "GHSA-23p7-qhqw-5v6x",
+     "cve": null,
+     "paquete": "@bnjs/bs58",
+     "resumen": "Malware in @bnjs/bs58",
+     "gravedad": "critical",
+     "cvss": null,
+     "epss": null,
+     "corregido_en": null,
+     "publicado": "2026-12-17"
+    },
+    {
+     "ghsa": "GHSA-4f5r-mwcj-r7h4",
+     "cve": null,
+     "paquete": "@tsjunk/chalk",
+     "resumen": "Malware in @tsjunk/chalk",
+     "gravedad": "critical",
+     "cvss": null,
+     "epss": null,
+     "corregido_en": null,
+     "publicado": "2026-12-17"
+    },
+    {
      "ghsa": "GHSA-wfmp-hq6m-rvfr",
      "cve": null,
      "paquete": "@logforge/pino-pretty-logger",
      "resumen": "Malware in @logforge/pino-pretty-logger",
-     "gravedad": "critical",
-     "cvss": null,
-     "epss": null,
-     "corregido_en": null,
-     "publicado": "2026-12-17"
-    },
-    {
-     "ghsa": "GHSA-9x75-j8rc-73pg",
-     "cve": null,
-     "paquete": "@etherprojects/logger",
-     "resumen": "Malware in @etherprojects/logger",
-     "gravedad": "critical",
-     "cvss": null,
-     "epss": null,
-     "corregido_en": null,
-     "publicado": "2026-12-17"
-    },
-    {
-     "ghsa": "GHSA-3wfc-4h6j-3r2f",
-     "cve": null,
-     "paquete": "@asuly/check-logger",
-     "resumen": "Malware in @asuly/check-logger",
-     "gravedad": "critical",
-     "cvss": null,
-     "epss": null,
-     "corregido_en": null,
-     "publicado": "2026-12-17"
-    },
-    {
-     "ghsa": "GHSA-3p27-qm8r-qh64",
-     "cve": null,
-     "paquete": "boevtracker-frontend",
-     "resumen": "Malware in boevtracker-frontend",
-     "gravedad": "critical",
-     "cvss": null,
-     "epss": null,
-     "corregido_en": null,
-     "publicado": "2026-12-17"
-    },
-    {
-     "ghsa": "GHSA-rwvx-m6pq-9hhq",
-     "cve": null,
-     "paquete": "boevtracker-backend",
-     "resumen": "Malware in boevtracker-backend",
      "gravedad": "critical",
      "cvss": null,
      "epss": null,
@@ -14869,13 +14902,46 @@
     "explotados": [],
     "explotados_total": 0
    },
-   "maliciosos": 25,
+   "maliciosos": 28,
    "maliciosos_mas": false,
    "avisos": 15,
    "avisos_mas": false,
    "criticos": 1,
    "altos": 6,
    "ejemplos_maliciosos": [
+    {
+     "ghsa": "GHSA-253g-xm2p-f65x",
+     "cve": null,
+     "paquete": "pyhrev200",
+     "resumen": "Malicious code in pyhrev200 (PyPI)",
+     "gravedad": "critical",
+     "cvss": null,
+     "epss": null,
+     "corregido_en": null,
+     "publicado": "2026-12-17"
+    },
+    {
+     "ghsa": "GHSA-944x-43mc-7ww5",
+     "cve": null,
+     "paquete": "pysyshelper201",
+     "resumen": "Malicious code in pysyshelper201 (PyPI)",
+     "gravedad": "critical",
+     "cvss": null,
+     "epss": null,
+     "corregido_en": null,
+     "publicado": "2026-12-17"
+    },
+    {
+     "ghsa": "GHSA-8r33-8vmg-g3c8",
+     "cve": null,
+     "paquete": "pyhrev201",
+     "resumen": "Malicious code in pyhrev201 (PyPI)",
+     "gravedad": "critical",
+     "cvss": null,
+     "epss": null,
+     "corregido_en": null,
+     "publicado": "2026-12-17"
+    },
     {
      "ghsa": "GHSA-37qx-gpfc-wh82",
      "cve": null,
@@ -14892,39 +14958,6 @@
      "cve": null,
      "paquete": "ttl-cache-py",
      "resumen": "Malicious code in ttl-cache-py (PyPI)",
-     "gravedad": "critical",
-     "cvss": null,
-     "epss": null,
-     "corregido_en": null,
-     "publicado": "2026-12-17"
-    },
-    {
-     "ghsa": "GHSA-8qr8-jvf5-xgq3",
-     "cve": null,
-     "paquete": "httpx-retry-kit",
-     "resumen": "Malicious code in httpx-retry-kit (PyPI)",
-     "gravedad": "critical",
-     "cvss": null,
-     "epss": null,
-     "corregido_en": null,
-     "publicado": "2026-12-17"
-    },
-    {
-     "ghsa": "GHSA-rw2r-43h2-2rc2",
-     "cve": null,
-     "paquete": "tronspec",
-     "resumen": "Malicious code in tronspec (PyPI)",
-     "gravedad": "critical",
-     "cvss": null,
-     "epss": null,
-     "corregido_en": null,
-     "publicado": "2026-12-17"
-    },
-    {
-     "ghsa": "GHSA-77j7-5m86-pvw9",
-     "cve": null,
-     "paquete": "pyhrev99",
-     "resumen": "Malicious code in pyhrev99 (PyPI)",
      "gravedad": "critical",
      "cvss": null,
      "epss": null,
@@ -15159,7 +15192,7 @@
    },
    "maliciosos": 0,
    "maliciosos_mas": false,
-   "avisos": 6,
+   "avisos": 8,
    "avisos_mas": false,
    "criticos": 1,
    "altos": 1,
@@ -15327,10 +15360,10 @@
    },
    "maliciosos": 0,
    "maliciosos_mas": false,
-   "avisos": 1,
+   "avisos": 2,
    "avisos_mas": false,
    "criticos": 0,
-   "altos": 1,
+   "altos": 2,
    "ejemplos_maliciosos": [],
    "ejemplos_graves": [
     {
@@ -15343,6 +15376,17 @@
      "epss": 0.01329,
      "corregido_en": "0.30.0",
      "publicado": "2026-12-11"
+    },
+    {
+     "ghsa": "GHSA-v8x5-rchq-jr47",
+     "cve": "CVE-2026-68540",
+     "paquete": "fulgur",
+     "resumen": "fulgur denial of service via quadratic style processing",
+     "gravedad": "high",
+     "cvss": 7.5,
+     "epss": 0.00659,
+     "corregido_en": "0.33.0",
+     "publicado": "2026-12-17"
     }
    ],
    "estado": "alto"
@@ -15547,19 +15591,27 @@
    "categoria": "web",
    "nombre": "Aplicaciones web y CMS",
    "estado": "explotacion_activa",
-   "cves": 1062,
-   "criticos": 51,
-   "altos": 302,
+   "cves": 1088,
+   "criticos": 53,
+   "altos": 305,
    "urgentes": 16,
-   "epss_max": 0.0561,
+   "epss_max": 0.0335,
    "fabricantes": [
     "WordPress (plugins)",
     "Joomla",
     "Wordpress",
-    "Prestashop",
-    "Eclipse"
+    "Drupal",
+    "Prestashop"
    ],
    "kev_recientes": [
+    {
+     "cve": "CVE-2026-154269",
+     "fabricante": "Drupal",
+     "producto": "Core",
+     "nombre": "Drupal Core Missing Authorization Vulnerability",
+     "anadido": "2026-12-17",
+     "ransomware": false
+    },
     {
      "cve": "CVE-2025-4576",
      "fabricante": "Liferay",
@@ -15591,18 +15643,17 @@
      "nombre": "ADOdb SQL Injection Vulnerability",
      "anadido": "2026-12-16",
      "ransomware": false
-    },
-    {
-     "cve": "CVE-2024-37152",
-     "fabricante": "Argo Project",
-     "producto": "Argo CD",
-     "nombre": "Argo Project Argo CD Improper Authentication Vulnerability",
-     "anadido": "2026-12-16",
-     "ransomware": false
     }
    ],
-   "kev_recientes_total": 10,
+   "kev_recientes_total": 11,
    "destacados": [
+    {
+     "cve": "CVE-2026-154269",
+     "fabricante": "Drupal",
+     "cvss": 5.3,
+     "epss": null,
+     "prioridad": "explotada"
+    },
     {
      "cve": "CVE-2026-83529",
      "fabricante": "WordPress (plugins)",
@@ -15630,110 +15681,6 @@
      "cvss": 9.8,
      "epss": 0.01814,
      "prioridad": "urgente"
-    },
-    {
-     "cve": "CVE-2026-141463",
-     "fabricante": "WordPress (plugins)",
-     "cvss": 9.8,
-     "epss": 0.01638,
-     "prioridad": "urgente"
-    }
-   ]
-  },
-  {
-   "categoria": "empresarial",
-   "nombre": "Software empresarial",
-   "estado": "explotacion_activa",
-   "cves": 388,
-   "criticos": 58,
-   "altos": 130,
-   "urgentes": 9,
-   "epss_max": 0.0231,
-   "fabricantes": [
-    "Apache",
-    "Oracle",
-    "SolarWinds",
-    "IBM",
-    "Gitlab"
-   ],
-   "kev_recientes": [
-    {
-     "cve": "CVE-2026-120017",
-     "fabricante": "SAP",
-     "producto": "NetWeaver AS ABAP and ABAP Platform",
-     "nombre": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
-     "anadido": "2026-12-16",
-     "ransomware": false
-    },
-    {
-     "cve": "CVE-2026-58072",
-     "fabricante": "Veeam",
-     "producto": "Service Provider Console",
-     "nombre": "Veeam Service Provider Console Path Traversal Vulnerability",
-     "anadido": "2026-12-16",
-     "ransomware": false
-    },
-    {
-     "cve": "CVE-2026-58073",
-     "fabricante": "Veeam",
-     "producto": "Service Provider Console",
-     "nombre": "Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-     "anadido": "2026-12-16",
-     "ransomware": false
-    },
-    {
-     "cve": "CVE-2025-54249",
-     "fabricante": "Adobe",
-     "producto": "Experience Manager",
-     "nombre": "Adobe Experience Manager Server-Side Request Forgery Vulnerability",
-     "anadido": "2026-12-16",
-     "ransomware": false
-    },
-    {
-     "cve": "CVE-2024-38474",
-     "fabricante": "Apache",
-     "producto": "HTTP Server",
-     "nombre": "Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability",
-     "anadido": "2026-12-16",
-     "ransomware": false
-    }
-   ],
-   "kev_recientes_total": 9,
-   "destacados": [
-    {
-     "cve": "CVE-2026-28333",
-     "fabricante": "SolarWinds",
-     "cvss": 9.9,
-     "epss": 0.02305,
-     "prioridad": "urgente"
-    },
-    {
-     "cve": "CVE-2026-28334",
-     "fabricante": "SolarWinds",
-     "cvss": 9.1,
-     "epss": 0.02239,
-     "prioridad": "urgente"
-    },
-    {
-     "cve": "CVE-2026-135912",
-     "fabricante": "Apache",
-     "cvss": 9.8,
-     "epss": 0.0194,
-     "prioridad": "urgente"
-    },
-    {
-     "cve": "CVE-2026-127507",
-     "fabricante": "Oracle",
-     "cvss": 9.8,
-     "epss": 0.01502,
-     "prioridad": "urgente"
-    },
-    {
-     "cve": "CVE-2026-127238",
-     "fabricante": "SolarWinds",
-     "cvss": 9.8,
-     "epss": 0.01378,
-     "prioridad": "urgente"
     }
    ]
   },
@@ -15741,17 +15688,16 @@
    "categoria": "linux",
    "nombre": "Linux",
    "estado": "explotacion_activa",
-   "cves": 531,
-   "criticos": 27,
-   "altos": 135,
+   "cves": 536,
+   "criticos": 29,
+   "altos": 133,
    "urgentes": 8,
    "epss_max": 0.0158,
    "fabricantes": [
     "Linux",
     "Red Hat",
     "NVIDIA",
-    "Canonical",
-    "Canonical (Ubuntu)"
+    "Canonical"
    ],
    "kev_recientes": [
     {
@@ -15811,12 +15757,109 @@
    ]
   },
   {
+   "categoria": "empresarial",
+   "nombre": "Software empresarial",
+   "estado": "explotacion_activa",
+   "cves": 484,
+   "criticos": 60,
+   "altos": 199,
+   "urgentes": 6,
+   "epss_max": 0.0194,
+   "fabricantes": [
+    "Apache",
+    "Oracle",
+    "IBM",
+    "SolarWinds",
+    "Servicenow"
+   ],
+   "kev_recientes": [
+    {
+     "cve": "CVE-2026-120017",
+     "fabricante": "SAP",
+     "producto": "NetWeaver AS ABAP and ABAP Platform",
+     "nombre": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
+     "anadido": "2026-12-16",
+     "ransomware": false
+    },
+    {
+     "cve": "CVE-2026-58072",
+     "fabricante": "Veeam",
+     "producto": "Service Provider Console",
+     "nombre": "Veeam Service Provider Console Path Traversal Vulnerability",
+     "anadido": "2026-12-16",
+     "ransomware": false
+    },
+    {
+     "cve": "CVE-2026-58073",
+     "fabricante": "Veeam",
+     "producto": "Service Provider Console",
+     "nombre": "Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+     "anadido": "2026-12-16",
+     "ransomware": false
+    },
+    {
+     "cve": "CVE-2025-54249",
+     "fabricante": "Adobe",
+     "producto": "Experience Manager",
+     "nombre": "Adobe Experience Manager Server-Side Request Forgery Vulnerability",
+     "anadido": "2026-12-16",
+     "ransomware": false
+    },
+    {
+     "cve": "CVE-2024-38474",
+     "fabricante": "Apache",
+     "producto": "HTTP Server",
+     "nombre": "Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability",
+     "anadido": "2026-12-16",
+     "ransomware": false
+    }
+   ],
+   "kev_recientes_total": 9,
+   "destacados": [
+    {
+     "cve": "CVE-2026-135912",
+     "fabricante": "Apache",
+     "cvss": 9.8,
+     "epss": 0.0194,
+     "prioridad": "urgente"
+    },
+    {
+     "cve": "CVE-2026-127507",
+     "fabricante": "Oracle",
+     "cvss": 9.8,
+     "epss": 0.01502,
+     "prioridad": "urgente"
+    },
+    {
+     "cve": "CVE-2026-149052",
+     "fabricante": "Apache",
+     "cvss": 9.8,
+     "epss": 0.01266,
+     "prioridad": "urgente"
+    },
+    {
+     "cve": "CVE-2026-138046",
+     "fabricante": "Apache",
+     "cvss": 9.8,
+     "epss": 0.01041,
+     "prioridad": "urgente"
+    },
+    {
+     "cve": "CVE-2026-105940",
+     "fabricante": "Apache",
+     "cvss": 9.8,
+     "epss": 0.0103,
+     "prioridad": "urgente"
+    }
+   ]
+  },
+  {
    "categoria": "apple",
    "nombre": "Apple (macOS · iOS)",
    "estado": "explotacion_activa",
-   "cves": 342,
-   "criticos": 21,
-   "altos": 96,
+   "cves": 344,
+   "criticos": 39,
+   "altos": 106,
    "urgentes": 4,
    "epss_max": 0.0152,
    "fabricantes": [
@@ -15883,7 +15926,7 @@
    "categoria": "red",
    "nombre": "Red, VPN y firewalls",
    "estado": "explotacion_activa",
-   "cves": 21,
+   "cves": 22,
    "criticos": 3,
    "altos": 9,
    "urgentes": 3,
@@ -15891,11 +15934,19 @@
    "fabricantes": [
     "Cisco",
     "Watchguard",
-    "Openvpn",
     "Sonicwall",
+    "Openvpn",
     "Checkpoint"
    ],
    "kev_recientes": [
+    {
+     "cve": "CVE-2026-151754",
+     "fabricante": "Barracuda Networks",
+     "producto": "Email Security Gateway (ESG)",
+     "nombre": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
+     "anadido": "2026-12-17",
+     "ransomware": false
+    },
     {
      "cve": "CVE-2026-41225",
      "fabricante": "F5",
@@ -15927,17 +15978,9 @@
      "nombre": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
      "anadido": "2026-12-16",
      "ransomware": false
-    },
-    {
-     "cve": "CVE-2026-147577",
-     "fabricante": "Fortinet",
-     "producto": "FortiAnalyzer and FortiManager",
-     "nombre": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
-     "anadido": "2026-12-10",
-     "ransomware": false
     }
    ],
-   "kev_recientes_total": 11,
+   "kev_recientes_total": 12,
    "destacados": [
     {
      "cve": "CVE-2026-131524",
@@ -15948,10 +15991,10 @@
     },
     {
      "cve": "CVE-2026-151754",
-     "fabricante": "Barracuda",
-     "cvss": 9.2,
+     "fabricante": "Barracuda Networks",
+     "cvss": 9.8,
      "epss": 0.01145,
-     "prioridad": "urgente"
+     "prioridad": "explotada"
     },
     {
      "cve": "CVE-2026-151937",
@@ -15977,100 +16020,12 @@
    ]
   },
   {
-   "categoria": "microsoft",
-   "nombre": "Windows y Microsoft",
-   "estado": "explotacion_activa",
-   "cves": 30,
-   "criticos": 2,
-   "altos": 18,
-   "urgentes": 2,
-   "epss_max": 0.9857,
-   "fabricantes": [
-    "Windows",
-    "Microsoft",
-    "Azure",
-    "Sharepoint"
-   ],
-   "kev_recientes": [
-    {
-     "cve": "CVE-2026-145705",
-     "fabricante": "Microsoft",
-     "producto": "Windows",
-     "nombre": "Microsoft Windows Out-of-bounds Read Vulnerability",
-     "anadido": "2026-12-16",
-     "ransomware": false
-    },
-    {
-     "cve": "CVE-2026-105519",
-     "fabricante": "Microsoft",
-     "producto": "Windows",
-     "nombre": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
-     "anadido": "2026-12-10",
-     "ransomware": false
-    },
-    {
-     "cve": "CVE-2026-145693",
-     "fabricante": "Microsoft",
-     "producto": "Exchange Server",
-     "nombre": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
-     "anadido": "2026-12-07",
-     "ransomware": false
-    },
-    {
-     "cve": "CVE-2026-139934",
-     "fabricante": "Microsoft",
-     "producto": "Azure API Management (APIM)",
-     "nombre": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
-     "anadido": "2026-12-04",
-     "ransomware": false
-    }
-   ],
-   "kev_recientes_total": 4,
-   "destacados": [
-    {
-     "cve": "CVE-2026-105519",
-     "fabricante": "Microsoft",
-     "cvss": 8.1,
-     "epss": 0.98573,
-     "prioridad": "explotada"
-    },
-    {
-     "cve": "CVE-2026-123004",
-     "fabricante": "Windows",
-     "cvss": 9.4,
-     "epss": 0.01256,
-     "prioridad": "urgente"
-    },
-    {
-     "cve": "CVE-2026-145711",
-     "fabricante": "Microsoft",
-     "cvss": 8.8,
-     "epss": 0.01756,
-     "prioridad": "alta"
-    },
-    {
-     "cve": "CVE-2026-139933",
-     "fabricante": "Microsoft",
-     "cvss": 9.1,
-     "epss": 0.00994,
-     "prioridad": "alta"
-    },
-    {
-     "cve": "CVE-2026-150360",
-     "fabricante": "Windows",
-     "cvss": 8.7,
-     "epss": 0.00862,
-     "prioridad": "alta"
-    }
-   ]
-  },
-  {
    "categoria": "virtualizacion",
    "nombre": "Virtualización y nube",
    "estado": "explotacion_activa",
-   "cves": 60,
-   "criticos": 5,
-   "altos": 27,
+   "cves": 67,
+   "criticos": 6,
+   "altos": 34,
    "urgentes": 1,
    "epss_max": 0.024,
    "fabricantes": [
@@ -16116,13 +16071,6 @@
      "prioridad": "urgente"
     },
     {
-     "cve": "CVE-2026-140264",
-     "fabricante": "Docker",
-     "cvss": 7.7,
-     "epss": 0.01277,
-     "prioridad": "alta"
-    },
-    {
      "cve": "CVE-2026-150127",
      "fabricante": "AWS",
      "cvss": 8.7,
@@ -16142,6 +16090,101 @@
      "cvss": 8.7,
      "epss": 0.00941,
      "prioridad": "alta"
+    },
+    {
+     "cve": "CVE-2026-150126",
+     "fabricante": "AWS",
+     "cvss": 9.3,
+     "epss": 0.00909,
+     "prioridad": "alta"
+    }
+   ]
+  },
+  {
+   "categoria": "microsoft",
+   "nombre": "Windows y Microsoft",
+   "estado": "explotacion_activa",
+   "cves": 30,
+   "criticos": 2,
+   "altos": 16,
+   "urgentes": 1,
+   "epss_max": 0.0176,
+   "fabricantes": [
+    "Windows",
+    "Microsoft",
+    "Azure",
+    "Sharepoint"
+   ],
+   "kev_recientes": [
+    {
+     "cve": "CVE-2026-145705",
+     "fabricante": "Microsoft",
+     "producto": "Windows",
+     "nombre": "Microsoft Windows Out-of-bounds Read Vulnerability",
+     "anadido": "2026-12-16",
+     "ransomware": false
+    },
+    {
+     "cve": "CVE-2026-105519",
+     "fabricante": "Microsoft",
+     "producto": "Windows",
+     "nombre": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+     "anadido": "2026-12-10",
+     "ransomware": false
+    },
+    {
+     "cve": "CVE-2026-145693",
+     "fabricante": "Microsoft",
+     "producto": "Exchange Server",
+     "nombre": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
+     "anadido": "2026-12-07",
+     "ransomware": false
+    },
+    {
+     "cve": "CVE-2026-139934",
+     "fabricante": "Microsoft",
+     "producto": "Azure API Management (APIM)",
+     "nombre": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
+     "anadido": "2026-12-04",
+     "ransomware": false
+    }
+   ],
+   "kev_recientes_total": 4,
+   "destacados": [
+    {
+     "cve": "CVE-2026-123004",
+     "fabricante": "Windows",
+     "cvss": 9.4,
+     "epss": 0.01256,
+     "prioridad": "urgente"
+    },
+    {
+     "cve": "CVE-2026-145711",
+     "fabricante": "Microsoft",
+     "cvss": 8.8,
+     "epss": 0.01756,
+     "prioridad": "alta"
+    },
+    {
+     "cve": "CVE-2026-139933",
+     "fabricante": "Microsoft",
+     "cvss": 9.1,
+     "epss": 0.00994,
+     "prioridad": "alta"
+    },
+    {
+     "cve": "CVE-2026-150360",
+     "fabricante": "Windows",
+     "cvss": 8.7,
+     "epss": 0.00862,
+     "prioridad": "alta"
+    },
+    {
+     "cve": "CVE-2026-154174",
+     "fabricante": "Windows",
+     "cvss": 6.0,
+     "epss": 0.0071,
+     "prioridad": "alta"
     }
    ]
   },
@@ -16149,16 +16192,16 @@
    "categoria": "navegadores",
    "nombre": "Navegadores",
    "estado": "explotacion_activa",
-   "cves": 238,
-   "criticos": 58,
-   "altos": 122,
+   "cves": 256,
+   "criticos": 60,
+   "altos": 137,
    "urgentes": 0,
    "epss_max": 0.008,
    "fabricantes": [
     "Google Chrome",
     "Google",
-    "Mozilla",
-    "Chrome"
+    "Chrome",
+    "Mozilla"
    ],
    "kev_recientes": [
     {
@@ -16236,17 +16279,26 @@
    "categoria": "otros",
    "nombre": "Otros",
    "estado": "explotacion_activa",
-   "cves": 1481,
-   "criticos": 129,
-   "altos": 574,
-   "urgentes": 40,
+   "cves": 1426,
+   "criticos": 133,
+   "altos": 537,
+   "urgentes": 38,
    "epss_max": 0.0526,
    "fabricantes": [
     "Eclipse",
     "Zephyr RTOS",
-    "NVIDIA"
+    "NVIDIA",
+    "Ping Identity"
    ],
    "kev_recientes": [
+    {
+     "cve": "CVE-2026-133146",
+     "fabricante": "Ping Identity",
+     "producto": "PingAM",
+     "nombre": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+     "anadido": "2026-12-17",
+     "ransomware": false
+    },
     {
      "cve": "CVE-2025-29927",
      "fabricante": "Vercel",
@@ -16278,24 +16330,16 @@
      "nombre": "Vite Improper Encoding or Escaping of Output Vulnerability",
      "anadido": "2026-12-11",
      "ransomware": false
-    },
-    {
-     "cve": "CVE-2026-136858",
-     "fabricante": "JetBrains",
-     "producto": "TeamCity",
-     "nombre": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
-     "anadido": "2026-12-10",
-     "ransomware": false
     }
    ],
-   "kev_recientes_total": 26,
+   "kev_recientes_total": 27,
    "destacados": [
     {
-     "cve": "CVE-2026-100284",
-     "fabricante": "",
-     "cvss": 9.3,
-     "epss": 0.05029,
-     "prioridad": "urgente"
+     "cve": "CVE-2026-133146",
+     "fabricante": "Ping Identity",
+     "cvss": 9.5,
+     "epss": null,
+     "prioridad": "explotada"
     },
     {
      "cve": "CVE-2026-151154",
@@ -16332,7 +16376,7 @@
    "nombre": "Routers domésticos, IoT y cámaras",
    "estado": "riesgo_alto",
    "cves": 69,
-   "criticos": 22,
+   "criticos": 21,
    "altos": 28,
    "urgentes": 20,
    "epss_max": 0.0519,
@@ -16387,10 +16431,10 @@
    "categoria": "oss",
    "nombre": "Librerías de código abierto",
    "estado": "riesgo_alto",
-   "cves": 153,
-   "criticos": 21,
-   "altos": 73,
-   "urgentes": 11,
+   "cves": 107,
+   "criticos": 12,
+   "altos": 47,
+   "urgentes": 8,
    "epss_max": 0.0149,
    "fabricantes": [
     "Código abierto (GitHub)"
@@ -16398,13 +16442,6 @@
    "kev_recientes": [],
    "kev_recientes_total": 0,
    "destacados": [
-    {
-     "cve": "CVE-2026-57482",
-     "fabricante": "Código abierto (GitHub)",
-     "cvss": 9.3,
-     "epss": 0.01381,
-     "prioridad": "urgente"
-    },
     {
      "cve": "CVE-2026-86037",
      "fabricante": "Código abierto (GitHub)",
@@ -16420,17 +16457,24 @@
      "prioridad": "urgente"
     },
     {
-     "cve": "CVE-2026-93415",
-     "fabricante": "Código abierto (GitHub)",
-     "cvss": 9.9,
-     "epss": 0.01169,
-     "prioridad": "urgente"
-    },
-    {
      "cve": "CVE-2026-62261",
      "fabricante": "Código abierto (GitHub)",
      "cvss": 9.9,
      "epss": 0.01072,
+     "prioridad": "urgente"
+    },
+    {
+     "cve": "CVE-2026-137009",
+     "fabricante": "Código abierto (GitHub)",
+     "cvss": 9.9,
+     "epss": 0.01071,
+     "prioridad": "urgente"
+    },
+    {
+     "cve": "CVE-2026-84979",
+     "fabricante": "Código abierto (GitHub)",
+     "cvss": 9.9,
+     "epss": 0.01071,
      "prioridad": "urgente"
     }
    ]
@@ -16543,63 +16587,10 @@
    ]
   },
   {
-   "categoria": "servidores",
-   "nombre": "Servidores y servicios",
-   "estado": "riesgo_alto",
-   "cves": 70,
-   "criticos": 2,
-   "altos": 23,
-   "urgentes": 0,
-   "epss_max": 0.0104,
-   "fabricantes": [
-    "Ffmpeg",
-    "Nginx"
-   ],
-   "kev_recientes": [],
-   "kev_recientes_total": 0,
-   "destacados": [
-    {
-     "cve": "CVE-2026-149986",
-     "fabricante": "Nginx",
-     "cvss": 8.7,
-     "epss": 0.01037,
-     "prioridad": "alta"
-    },
-    {
-     "cve": "CVE-2026-133567",
-     "fabricante": "Nginx",
-     "cvss": 9.1,
-     "epss": 0.00981,
-     "prioridad": "alta"
-    },
-    {
-     "cve": "CVE-2026-140180",
-     "fabricante": "Nginx",
-     "cvss": 8.6,
-     "epss": 0.0091,
-     "prioridad": "alta"
-    },
-    {
-     "cve": "CVE-2026-129519",
-     "fabricante": "Nginx",
-     "cvss": 9.3,
-     "epss": 0.00826,
-     "prioridad": "alta"
-    },
-    {
-     "cve": "CVE-2026-151423",
-     "fabricante": "Nginx",
-     "cvss": 8.6,
-     "epss": 0.00667,
-     "prioridad": "alta"
-    }
-   ]
-  },
-  {
    "categoria": "android",
    "nombre": "Android",
    "estado": "riesgo_alto",
-   "cves": 5,
+   "cves": 6,
    "criticos": 1,
    "altos": 1,
    "urgentes": 0,
@@ -16620,7 +16611,7 @@
     {
      "cve": "CVE-2026-127225",
      "fabricante": "Android",
-     "cvss": 9.1,
+     "cvss": 9.3,
      "epss": null,
      "prioridad": "alta"
     },
@@ -16644,6 +16635,59 @@
      "cvss": 6.8,
      "epss": 0.00236,
      "prioridad": "media"
+    }
+   ]
+  },
+  {
+   "categoria": "servidores",
+   "nombre": "Servidores y servicios",
+   "estado": "vigilar",
+   "cves": 67,
+   "criticos": 0,
+   "altos": 22,
+   "urgentes": 0,
+   "epss_max": 0.0104,
+   "fabricantes": [
+    "Ffmpeg",
+    "Nginx"
+   ],
+   "kev_recientes": [],
+   "kev_recientes_total": 0,
+   "destacados": [
+    {
+     "cve": "CVE-2026-149986",
+     "fabricante": "Nginx",
+     "cvss": 8.7,
+     "epss": 0.01037,
+     "prioridad": "alta"
+    },
+    {
+     "cve": "CVE-2026-151423",
+     "fabricante": "Nginx",
+     "cvss": 8.6,
+     "epss": 0.00667,
+     "prioridad": "alta"
+    },
+    {
+     "cve": "CVE-2026-73681",
+     "fabricante": "Ffmpeg",
+     "cvss": 7.1,
+     "epss": 0.00585,
+     "prioridad": "alta"
+    },
+    {
+     "cve": "CVE-2026-150654",
+     "fabricante": "Nginx",
+     "cvss": 8.2,
+     "epss": 0.00508,
+     "prioridad": "alta"
+    },
+    {
+     "cve": "CVE-2026-150513",
+     "fabricante": "Nginx",
+     "cvss": 8.6,
+     "epss": 0.0044,
+     "prioridad": "alta"
     }
    ]
   }
