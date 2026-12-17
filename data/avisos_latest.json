@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-16 19:28",
+ "generado_utc": "2026-12-17 01:53",
  "ventana_dias": 7,
  "tipos": {
   "fabricante": "Fabricantes",
@@ -16,7 +16,7 @@
    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/feed",
    "estado": "error",
    "avisos": 15,
-   "detalle": "ConnectionError: HTTPSConnectionPool(host='www.incibe.es', port=443): Read timed out."
+   "detalle": "ConnectTimeout: HTTPSConnectionPool(host='www.incibe.es', port=443): Max retries exceeded with url: /incibe-cert/alerta-temprana/avisos/feed (Caused by ConnectT"
   },
   {
    "id": "incibe_sci",
@@ -24,8 +24,9 @@
    "tipo": "cert",
    "idioma": "es",
    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/feed",
-   "estado": "ok",
-   "avisos": 10
+   "estado": "error",
+   "avisos": 10,
+   "detalle": "ConnectTimeout: HTTPSConnectionPool(host='www.incibe.es', port=443): Max retries exceeded with url: /incibe-cert/alerta-temprana/avisos-sci/feed (Caused by Conn"
   },
   {
    "id": "cisa",
@@ -34,7 +35,7 @@
    "idioma": "en",
    "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
    "estado": "ok",
-   "avisos": 32
+   "avisos": 33
   },
   {
    "id": "cert_eu",
@@ -52,7 +53,7 @@
    "idioma": "fr",
    "url": "https://www.cert.ssi.gouv.fr/alerte/feed/",
    "estado": "ok",
-   "avisos": 1
+   "avisos": 0
   },
   {
    "id": "cert_fr_avis",
@@ -61,7 +62,7 @@
    "idioma": "fr",
    "url": "https://www.cert.ssi.gouv.fr/avis/feed/",
    "estado": "ok",
-   "avisos": 28
+   "avisos": 19
   },
   {
    "id": "certcc",
@@ -106,7 +107,7 @@
    "idioma": "en",
    "url": "https://security.paloaltonetworks.com/rss.xml",
    "estado": "ok",
-   "avisos": 12
+   "avisos": 3
   },
   {
    "id": "ivanti",
@@ -124,7 +125,7 @@
    "idioma": "en",
    "url": "https://chromereleases.googleblog.com/feeds/posts/default",
    "estado": "ok",
-   "avisos": 3
+   "avisos": 2
   },
   {
    "id": "siemens",
@@ -133,7 +134,7 @@
    "idioma": "en",
    "url": "https://cert-portal.siemens.com/productcert/rss/advisories.atom",
    "estado": "ok",
-   "avisos": 7
+   "avisos": 5
   },
   {
    "id": "gitlab",
@@ -151,7 +152,7 @@
    "idioma": "en",
    "url": "https://ubuntu.com/security/notices/rss.xml",
    "estado": "ok",
-   "avisos": 54
+   "avisos": 51
   },
   {
    "id": "debian",
@@ -160,7 +161,7 @@
    "idioma": "en",
    "url": "https://www.debian.org/security/dsa-long",
    "estado": "ok",
-   "avisos": 19
+   "avisos": 13
   },
   {
    "id": "zdi",
@@ -214,7 +215,7 @@
    "idioma": "es",
    "url": "https://blog.segu-info.com.ar/feeds/posts/default",
    "estado": "ok",
-   "avisos": 9
+   "avisos": 8
   },
   {
    "id": "thehackernews",
@@ -223,7 +224,7 @@
    "idioma": "en",
    "url": "https://feeds.feedburner.com/TheHackersNews",
    "estado": "ok",
-   "avisos": 31
+   "avisos": 33
   },
   {
    "id": "bleeping",
@@ -232,7 +233,7 @@
    "idioma": "en",
    "url": "https://www.bleepingcomputer.com/feed/",
    "estado": "ok",
-   "avisos": 18
+   "avisos": 19
   },
   {
    "id": "securityweek",
@@ -245,20 +246,20 @@
   }
  ],
  "resumen": {
-  "avisos": 357,
+  "avisos": 329,
   "por_tipo": {
-   "noticia": 75,
-   "cert": 94,
-   "fabricante": 164,
+   "noticia": 77,
+   "fabricante": 143,
+   "cert": 85,
    "exploit": 24
   },
-  "explotados": 71,
+  "explotados": 72,
   "dia_cero": 11,
   "sin_parche": 20,
-  "criticos": 47,
-  "exploit_publico": 2,
-  "cves_citados": 490,
-  "fuentes_ok": 25,
+  "criticos": 46,
+  "exploit_publico": 3,
+  "cves_citados": 467,
+  "fuentes_ok": 24,
   "fuentes_total": 26
  },
  "mas_citados": [
@@ -274,7 +275,7 @@
     "siemens",
     "thehackernews"
    ],
-   "avisos": 16,
+   "avisos": 15,
    "kev": true,
    "cvss": null,
    "epss": 0.99986,
@@ -306,26 +307,11 @@
     "siemens",
     "thehackernews"
    ],
-   "avisos": 9,
-   "kev": false,
+   "avisos": 8,
+   "kev": true,
    "cvss": null,
    "epss": 0.76908,
    "ultimo": "2026-12-15T08:21Z"
-  },
-  {
-   "cve": "CVE-2026-131530",
-   "fuentes": [
-    "cert_fr",
-    "cert_fr_avis",
-    "incibe",
-    "securityweek",
-    "thehackernews"
-   ],
-   "avisos": 5,
-   "kev": true,
-   "cvss": 6.5,
-   "epss": 0.09974,
-   "ultimo": "2026-12-10T09:04Z"
   },
   {
    "cve": "CVE-2026-147577",
@@ -338,7 +324,7 @@
    ],
    "avisos": 5,
    "kev": true,
-   "cvss": 9.8,
+   "cvss": null,
    "epss": 0.04002,
    "ultimo": "2026-12-10T18:44Z"
   },
@@ -352,7 +338,7 @@
    ],
    "avisos": 4,
    "kev": true,
-   "cvss": 7.5,
+   "cvss": null,
    "epss": 0.04324,
    "ultimo": "2026-12-14T04:45Z"
   },
@@ -368,6 +354,31 @@
    "cvss": null,
    "epss": 0.56382,
    "ultimo": "2026-12-14T13:30Z"
+  },
+  {
+   "cve": "CVE-2026-131530",
+   "fuentes": [
+    "incibe",
+    "securityweek",
+    "thehackernews"
+   ],
+   "avisos": 3,
+   "kev": true,
+   "cvss": null,
+   "epss": 0.09974,
+   "ultimo": "2026-12-10T09:04Z"
+  },
+  {
+   "cve": "CVE-2026-131524",
+   "fuentes": [
+    "cisco",
+    "thehackernews"
+   ],
+   "avisos": 3,
+   "kev": true,
+   "cvss": 10.0,
+   "epss": null,
+   "ultimo": "2026-12-16T18:49Z"
   },
   {
    "cve": "CVE-2026-105819",
@@ -416,21 +427,49 @@
    "cvss": null,
    "epss": 0.01717,
    "ultimo": "2026-12-11T09:14Z"
-  },
-  {
-   "cve": "CVE-2026-114938",
-   "fuentes": [
-    "cisa",
-    "cisco"
-   ],
-   "avisos": 2,
-   "kev": false,
-   "cvss": null,
-   "epss": 0.71965,
-   "ultimo": "2026-12-16T16:44Z"
   }
  ],
  "avisos": [
+  {
+   "fuente": "bleeping",
+   "titulo": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+   "enlace": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+   "fecha": "2026-12-16T20:42Z",
+   "cves": [],
+   "cves_total": 0,
+   "texto_explotada": true,
+   "texto_critica": true,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": true,
+   "critica": true,
+   "cvss_max": null,
+   "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "thehackernews",
+   "titulo": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+   "enlace": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+   "fecha": "2026-12-16T19:26Z",
+   "cves": [
+    "CVE-2026-145930"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
   {
    "fuente": "bleeping",
    "titulo": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
@@ -444,6 +483,48 @@
    "sin_parche": false,
    "kev": [],
    "explotada": true,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "thehackernews",
+   "titulo": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+   "enlace": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+   "fecha": "2026-12-16T18:49Z",
+   "cves": [
+    "CVE-2026-131524"
+   ],
+   "cves_total": 1,
+   "texto_explotada": true,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [
+    "CVE-2026-131524"
+   ],
+   "explotada": true,
+   "critica": true,
+   "cvss_max": 10.0,
+   "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "ubuntu",
+   "titulo": "USN-9854-1: RRDtool vulnerability",
+   "enlace": "https://ubuntu.com/security/notices/USN-9854-1",
+   "fecha": "2026-12-16T18:33Z",
+   "cves": [],
+   "cves_total": 0,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
    "critica": false,
    "cvss_max": null,
    "epss_max": null,
@@ -566,6 +647,69 @@
    "critica": true,
    "cvss_max": null,
    "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "Chromium CVE-2026-134401: Improper input validation",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134401",
+   "fecha": "2026-12-16T16:00Z",
+   "cves": [
+    "CVE-2026-134401"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0223,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "Chromium CVE-2026-126882: Information leak",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-126882",
+   "fecha": "2026-12-16T16:00Z",
+   "cves": [
+    "CVE-2026-126882"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0024,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "CVE-2026-118740 Aspire Security Feature Bypass Vulnerability",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118740",
+   "fecha": "2026-12-16T16:00Z",
+   "cves": [
+    "CVE-2026-118740"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0092,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -920,8 +1064,8 @@
     "CVE-2026-142383"
    ],
    "explotada": true,
-   "critica": true,
-   "cvss_max": 9.8,
+   "critica": false,
+   "cvss_max": null,
    "epss_max": 0.0247,
    "exploit_publico": false,
    "exploitdb": null
@@ -965,6 +1109,51 @@
    "exploitdb": null
   },
   {
+   "fuente": "cisa",
+   "titulo": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+   "enlace": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+   "fecha": "2026-12-16T12:00Z",
+   "cves": [
+    "CVE-2022-0342",
+    "CVE-2022-26771",
+    "CVE-2022-32793",
+    "CVE-2023-45648",
+    "CVE-2024-3157",
+    "CVE-2024-25608",
+    "CVE-2024-37152",
+    "CVE-2024-38474",
+    "CVE-2025-4123",
+    "CVE-2025-4388",
+    "CVE-2025-4576",
+    "CVE-2025-29927"
+   ],
+   "cves_total": 22,
+   "texto_explotada": true,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [
+    "CVE-2022-0342",
+    "CVE-2022-26771",
+    "CVE-2022-32793",
+    "CVE-2023-45648",
+    "CVE-2024-3157",
+    "CVE-2024-25608",
+    "CVE-2024-37152",
+    "CVE-2024-38474",
+    "CVE-2025-4123",
+    "CVE-2025-4388",
+    "CVE-2025-4576",
+    "CVE-2025-29927"
+   ],
+   "explotada": true,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.9922,
+   "exploit_publico": true,
+   "exploitdb": 52491
+  },
+  {
    "fuente": "seguinfo",
    "titulo": "Oracle24Shell: vulnerabilidad crítica en Oracle >9 y con 24 años de antiguedad",
    "enlace": "http://blog.segu-info.com.ar/2026/12/oracle24shell-vulnerabilidad-critica-en.html",
@@ -981,7 +1170,7 @@
    "kev": [],
    "explotada": false,
    "critica": true,
-   "cvss_max": 9.8,
+   "cvss_max": 9.9,
    "epss_max": 0.0092,
    "exploit_publico": false,
    "exploitdb": null
@@ -1779,6 +1968,44 @@
    "fuente": "siemens",
    "titulo": "SSA-282898 V1.0: Insufficiently Protected Credential Vulnerability in Mendix Forgot Password Module",
    "enlace": "https://cert-portal.siemens.com/productcert/html/ssa-282898.html",
+   "fecha": "2026-12-16T00:00Z",
+   "cves": [],
+   "cves_total": 0,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "debian",
+   "titulo": "DSA-6718-1 ark - security update",
+   "enlace": "https://lists.debian.org/debian-security-announce/2026/msg00641.html",
+   "fecha": "2026-12-16T00:00Z",
+   "cves": [],
+   "cves_total": 0,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "debian",
+   "titulo": "DSA-6717-1 puppetserver - security update",
+   "enlace": "https://lists.debian.org/debian-security-announce/2026/msg00640.html",
    "fecha": "2026-12-16T00:00Z",
    "cves": [],
    "cves_total": 0,
@@ -3001,7 +3228,7 @@
    "kev": [],
    "explotada": false,
    "critica": false,
-   "cvss_max": 7.5,
+   "cvss_max": null,
    "epss_max": 0.0109,
    "exploit_publico": false,
    "exploitdb": null
@@ -3114,7 +3341,8 @@
    "dia_cero": false,
    "sin_parche": false,
    "kev": [
-    "CVE-2026-142748"
+    "CVE-2026-142748",
+    "CVE-2026-145705"
    ],
    "explotada": true,
    "critica": false,
@@ -3522,7 +3750,8 @@
    "sin_parche": true,
    "kev": [
     "CVE-2026-142748",
-    "CVE-2026-105519"
+    "CVE-2026-105519",
+    "CVE-2026-145705"
    ],
    "explotada": true,
    "critica": false,
@@ -3912,7 +4141,8 @@
    "dia_cero": false,
    "sin_parche": false,
    "kev": [
-    "CVE-2026-142748"
+    "CVE-2026-142748",
+    "CVE-2026-145705"
    ],
    "explotada": true,
    "critica": false,
@@ -3958,8 +4188,8 @@
    "sin_parche": true,
    "kev": [],
    "explotada": false,
-   "critica": false,
-   "cvss_max": null,
+   "critica": true,
+   "cvss_max": 9.2,
    "epss_max": 0.0079,
    "exploit_publico": false,
    "exploitdb": null
@@ -4183,7 +4413,7 @@
    ],
    "explotada": true,
    "critica": false,
-   "cvss_max": 7.5,
+   "cvss_max": null,
    "epss_max": 0.0432,
    "exploit_publico": false,
    "exploitdb": null
@@ -4243,7 +4473,8 @@
    "dia_cero": false,
    "sin_parche": false,
    "kev": [
-    "CVE-2026-142748"
+    "CVE-2026-142748",
+    "CVE-2026-145705"
    ],
    "explotada": true,
    "critica": false,
@@ -4459,7 +4690,8 @@
    "sin_parche": false,
    "kev": [
     "CVE-2026-142748",
-    "CVE-2026-105519"
+    "CVE-2026-105519",
+    "CVE-2026-145705"
    ],
    "explotada": true,
    "critica": false,
@@ -4624,8 +4856,10 @@
    "texto_critica": false,
    "dia_cero": false,
    "sin_parche": false,
-   "kev": [],
-   "explotada": false,
+   "kev": [
+    "CVE-2026-145705"
+   ],
+   "explotada": true,
    "critica": false,
    "cvss_max": null,
    "epss_max": 0.7691,
@@ -4673,7 +4907,7 @@
    ],
    "explotada": true,
    "critica": false,
-   "cvss_max": 7.5,
+   "cvss_max": null,
    "epss_max": 0.0432,
    "exploit_publico": false,
    "exploitdb": null
@@ -4769,6 +5003,25 @@
    "exploitdb": null
   },
   {
+   "fuente": "thehackernews",
+   "titulo": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+   "enlace": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+   "fecha": "2026-12-11T09:19Z",
+   "cves": [],
+   "cves_total": 0,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": true,
+   "sin_parche": true,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
    "fuente": "incibe_sci",
    "titulo": "Múltiples vulnerabilidades en Logger1000A de Sungrow",
    "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-logger1000a-de-sungrow",
@@ -4789,25 +5042,6 @@
    "critica": false,
    "cvss_max": null,
    "epss_max": 0.006,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "thehackernews",
-   "titulo": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
-   "enlace": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
-   "fecha": "2026-12-11T09:19Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": true,
-   "sin_parche": true,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -5433,6 +5667,7 @@
    "sin_parche": false,
    "kev": [
     "CVE-2026-142748",
+    "CVE-2026-145705",
     "CVE-2026-105519"
    ],
    "explotada": true,
@@ -5509,7 +5744,7 @@
    "kev": [],
    "explotada": false,
    "critica": false,
-   "cvss_max": null,
+   "cvss_max": 8.2,
    "epss_max": 0.0073,
    "exploit_publico": false,
    "exploitdb": null
@@ -5592,7 +5827,7 @@
    ],
    "explotada": true,
    "critica": true,
-   "cvss_max": 9.8,
+   "cvss_max": null,
    "epss_max": 0.04,
    "exploit_publico": false,
    "exploitdb": null
@@ -5647,7 +5882,7 @@
    ],
    "explotada": true,
    "critica": false,
-   "cvss_max": 7.5,
+   "cvss_max": null,
    "epss_max": 0.0432,
    "exploit_publico": false,
    "exploitdb": null
@@ -5737,7 +5972,7 @@
    ],
    "explotada": true,
    "critica": true,
-   "cvss_max": 9.8,
+   "cvss_max": null,
    "epss_max": 0.04,
    "exploit_publico": false,
    "exploitdb": null
@@ -6031,69 +6266,6 @@
    "exploitdb": null
   },
   {
-   "fuente": "msrc",
-   "titulo": "CVE-2026-132572 Microsoft Exchange Server Remote Code Execution Vulnerability",
-   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132572",
-   "fecha": "2026-12-10T16:00Z",
-   "cves": [
-    "CVE-2026-132572"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0164,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "msrc",
-   "titulo": "CVE-2026-132573 Microsoft Exchange Server Spoofing Vulnerability",
-   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132573",
-   "fecha": "2026-12-10T16:00Z",
-   "cves": [
-    "CVE-2026-132573"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0102,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "msrc",
-   "titulo": "CVE-2026-132575 Microsoft Exchange Server Remote Code Execution Vulnerability",
-   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132575",
-   "fecha": "2026-12-10T16:00Z",
-   "cves": [
-    "CVE-2026-132575"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0554,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
    "fuente": "securityweek",
    "titulo": "Exploitation of NemesIIS .NET Framework Flaw Surges",
    "enlace": "https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges/",
@@ -6286,34 +6458,13 @@
    "kev": [
     "CVE-2026-139934",
     "CVE-2026-145693",
-    "CVE-2026-142748"
+    "CVE-2026-142748",
+    "CVE-2026-145705"
    ],
    "explotada": true,
    "critica": false,
    "cvss_max": null,
    "epss_max": 0.9999,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "cisa",
-   "titulo": "Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition",
-   "enlace": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01",
-   "fecha": "2026-12-10T12:00Z",
-   "cves": [
-    "CVE-2026-129747",
-    "CVE-2026-134908"
-   ],
-   "cves_total": 2,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": true,
-   "cvss_max": 9.3,
-   "epss_max": 0.0118,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -6487,6 +6638,28 @@
   },
   {
    "fuente": "cisa",
+   "titulo": "Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition",
+   "enlace": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01",
+   "fecha": "2026-12-10T12:00Z",
+   "cves": [
+    "CVE-2026-129747",
+    "CVE-2026-134908"
+   ],
+   "cves_total": 2,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": true,
+   "cvss_max": 9.3,
+   "epss_max": 0.0118,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "cisa",
    "titulo": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
    "enlace": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
    "fecha": "2026-12-10T12:00Z",
@@ -6508,8 +6681,8 @@
     "CVE-2026-147577"
    ],
    "explotada": true,
-   "critica": true,
-   "cvss_max": 9.8,
+   "critica": false,
+   "cvss_max": 8.1,
    "epss_max": 0.9576,
    "exploit_publico": false,
    "exploitdb": null
@@ -6554,8 +6727,8 @@
     "CVE-2026-147577"
    ],
    "explotada": true,
-   "critica": true,
-   "cvss_max": 9.8,
+   "critica": false,
+   "cvss_max": null,
    "epss_max": 0.04,
    "exploit_publico": false,
    "exploitdb": null
@@ -6662,8 +6835,8 @@
     "CVE-2026-147577"
    ],
    "explotada": true,
-   "critica": true,
-   "cvss_max": 9.8,
+   "critica": false,
+   "cvss_max": null,
    "epss_max": 0.04,
    "exploit_publico": false,
    "exploitdb": null
@@ -6741,7 +6914,7 @@
    ],
    "explotada": true,
    "critica": false,
-   "cvss_max": 6.5,
+   "cvss_max": null,
    "epss_max": 0.0997,
    "exploit_publico": false,
    "exploitdb": null
@@ -6809,7 +6982,7 @@
    ],
    "explotada": true,
    "critica": false,
-   "cvss_max": 6.5,
+   "cvss_max": null,
    "epss_max": 0.0997,
    "exploit_publico": false,
    "exploitdb": null
@@ -6931,7 +7104,7 @@
    ],
    "explotada": true,
    "critica": false,
-   "cvss_max": 6.5,
+   "cvss_max": null,
    "epss_max": 0.0997,
    "exploit_publico": false,
    "exploitdb": null
@@ -7412,744 +7585,6 @@
    "critica": false,
    "cvss_max": null,
    "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "ubuntu",
-   "titulo": "USN-9757-1: DCMTK vulnerabilities",
-   "enlace": "https://ubuntu.com/security/notices/USN-9757-1",
-   "fecha": "2026-12-10T00:16Z",
-   "cves": [
-    "CVE-2022-2120",
-    "CVE-2022-4981",
-    "CVE-2022-43272",
-    "CVE-2024-28130",
-    "CVE-2024-34508",
-    "CVE-2024-34509",
-    "CVE-2024-47796",
-    "CVE-2024-52333",
-    "CVE-2025-2357",
-    "CVE-2025-9732",
-    "CVE-2025-14607",
-    "CVE-2025-14841"
-   ],
-   "cves_total": 14,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0347,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "cert_fr",
-   "titulo": "Vulnérabilité dans Cisco Secure Email Gateway (10 décembre 2026)",
-   "enlace": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-022/",
-   "fecha": "2026-12-10T00:00Z",
-   "cves": [
-    "CVE-2026-131530"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [
-    "CVE-2026-131530"
-   ],
-   "explotada": true,
-   "critica": false,
-   "cvss_max": 6.5,
-   "epss_max": 0.0997,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "cert_fr_avis",
-   "titulo": "Multiples vulnérabilités dans Xen (10 décembre 2026)",
-   "enlace": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1713/",
-   "fecha": "2026-12-10T00:00Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "cert_fr_avis",
-   "titulo": "Multiples vulnérabilités dans Apache HTTP Server (10 décembre 2026)",
-   "enlace": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1714/",
-   "fecha": "2026-12-10T00:00Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "cert_fr_avis",
-   "titulo": "Multiples vulnérabilités dans LibreNMS (10 décembre 2026)",
-   "enlace": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1715/",
-   "fecha": "2026-12-10T00:00Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "cert_fr_avis",
-   "titulo": "Multiples vulnérabilités dans les produits Palo Alto Networks (10 décembre 2026)",
-   "enlace": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1716/",
-   "fecha": "2026-12-10T00:00Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "cert_fr_avis",
-   "titulo": "Multiples vulnérabilités dans Traefik (10 décembre 2026)",
-   "enlace": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1717/",
-   "fecha": "2026-12-10T00:00Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "cert_fr_avis",
-   "titulo": "Vulnérabilité dans Cisco Secure Email Gateway (10 décembre 2026)",
-   "enlace": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1719/",
-   "fecha": "2026-12-10T00:00Z",
-   "cves": [
-    "CVE-2026-131530"
-   ],
-   "cves_total": 1,
-   "texto_explotada": true,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [
-    "CVE-2026-131530"
-   ],
-   "explotada": true,
-   "critica": false,
-   "cvss_max": 6.5,
-   "epss_max": 0.0997,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "cert_fr_avis",
-   "titulo": "Multiples vulnérabilités dans MongoDB (10 décembre 2026)",
-   "enlace": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1720/",
-   "fecha": "2026-12-10T00:00Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "cert_fr_avis",
-   "titulo": "Multiples vulnérabilités dans Papercut (10 décembre 2026)",
-   "enlace": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1721/",
-   "fecha": "2026-12-10T00:00Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "cert_fr_avis",
-   "titulo": "Multiples vulnérabilités dans les produits Fortinet (10 décembre 2026)",
-   "enlace": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1718/",
-   "fecha": "2026-12-10T00:00Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "siemens",
-   "titulo": "SSA-339744 V1.1 (Last Update: 2026-12-10): Two Vulnerabilities in SIMATIC S7 PLC Web Server",
-   "enlace": "https://cert-portal.siemens.com/productcert/html/ssa-339744.html",
-   "fecha": "2026-12-10T00:00Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "siemens",
-   "titulo": "SSA-100665 V1.1 (Last Update: 2026-12-10): Two Vulnerabilities in SIMATIC S7-1500",
-   "enlace": "https://cert-portal.siemens.com/productcert/html/ssa-100665.html",
-   "fecha": "2026-12-10T00:00Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "debian",
-   "titulo": "DSA-6705-1 chromium - security update",
-   "enlace": "https://lists.debian.org/debian-security-announce/2026/msg00628.html",
-   "fecha": "2026-12-10T00:00Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "debian",
-   "titulo": "DSA-6704-1 nsd - security update",
-   "enlace": "https://lists.debian.org/debian-security-announce/2026/msg00627.html",
-   "fecha": "2026-12-10T00:00Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "debian",
-   "titulo": "DSA-6703-1 emacs - security update",
-   "enlace": "https://lists.debian.org/debian-security-announce/2026/msg00626.html",
-   "fecha": "2026-12-10T00:00Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "debian",
-   "titulo": "DSA-6702-1 tryton-server - security update",
-   "enlace": "https://lists.debian.org/debian-security-announce/2026/msg00625.html",
-   "fecha": "2026-12-10T00:00Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "debian",
-   "titulo": "DSA-6701-1 samba - security update",
-   "enlace": "https://lists.debian.org/debian-security-announce/2026/msg00624.html",
-   "fecha": "2026-12-10T00:00Z",
-   "cves": [
-    "CVE-2026-110538",
-    "CVE-2026-120378",
-    "CVE-2026-120972",
-    "CVE-2026-126983"
-   ],
-   "cves_total": 4,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": 8.8,
-   "epss_max": 0.0133,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "debian",
-   "titulo": "DSA-6700-1 containerd - security update",
-   "enlace": "https://lists.debian.org/debian-security-announce/2026/msg00623.html",
-   "fecha": "2026-12-10T00:00Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "debian",
-   "titulo": "DSA-6699-1 apache2 - security update",
-   "enlace": "https://lists.debian.org/debian-security-announce/2026/msg00622.html",
-   "fecha": "2026-12-10T00:00Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "debian",
-   "titulo": "DSA-6698-1 imagemagick - security update",
-   "enlace": "https://lists.debian.org/debian-security-announce/2026/msg00621.html",
-   "fecha": "2026-12-10T00:00Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "paloalto",
-   "titulo": "CVE-2026-0335 Idira PAM Self-Hosted- Digital Vault: Improper Authorization Vulnerability (Severity: MEDIUM)",
-   "enlace": "https://security.paloaltonetworks.com/CVE-2026-0335",
-   "fecha": "2026-12-09T22:20Z",
-   "cves": [
-    "CVE-2026-0335"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0061,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "paloalto",
-   "titulo": "CVE-2026-0334 Idira PAM Self-Hosted - Digital Vault: Improper Authorization Vulnerability in PKI Implementation (Severity: MEDIUM)",
-   "enlace": "https://security.paloaltonetworks.com/CVE-2026-0334",
-   "fecha": "2026-12-09T22:20Z",
-   "cves": [
-    "CVE-2026-0334"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0032,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "paloalto",
-   "titulo": "CVE-2026-0333 Idira Secrets Manager: Man-in-the-Middle Code Execution on Windows (Severity: MEDIUM)",
-   "enlace": "https://security.paloaltonetworks.com/CVE-2026-0333",
-   "fecha": "2026-12-09T22:20Z",
-   "cves": [
-    "CVE-2026-0333"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.003,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "paloalto",
-   "titulo": "CVE-2026-0336 Idira PAM Self-Hosted - Digital Vault: Sensitive Information Disclosure in Deployment Logs (Severity: MEDIUM)",
-   "enlace": "https://security.paloaltonetworks.com/CVE-2026-0336",
-   "fecha": "2026-12-09T22:20Z",
-   "cves": [
-    "CVE-2026-0336"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0021,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "paloalto",
-   "titulo": "CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)",
-   "enlace": "https://security.paloaltonetworks.com/CVE-2026-0340",
-   "fecha": "2026-12-09T22:20Z",
-   "cves": [
-    "CVE-2026-0340"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.007,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "paloalto",
-   "titulo": "CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)",
-   "enlace": "https://security.paloaltonetworks.com/CVE-2026-0332",
-   "fecha": "2026-12-09T22:20Z",
-   "cves": [
-    "CVE-2026-0332"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0077,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "paloalto",
-   "titulo": "PAN-SA-2026-0016 Chromium: Monthly Vulnerability Update (December 2026) (Severity: HIGH)",
-   "enlace": "https://security.paloaltonetworks.com/PAN-SA-2026-0016",
-   "fecha": "2026-12-09T22:20Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "paloalto",
-   "titulo": "CVE-2026-0341 Idira Secrets Manager: Improper Check for Unusual or Exceptional Conditions Vulnerability (Severity: MEDIUM)",
-   "enlace": "https://security.paloaltonetworks.com/CVE-2026-0341",
-   "fecha": "2026-12-09T22:20Z",
-   "cves": [
-    "CVE-2026-0341"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0052,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "paloalto",
-   "titulo": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
-   "enlace": "https://security.paloaltonetworks.com/CVE-2026-0339",
-   "fecha": "2026-12-09T22:20Z",
-   "cves": [
-    "CVE-2026-0339"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0025,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "ubuntu",
-   "titulo": "USN-9755-1: tar vulnerabilities",
-   "enlace": "https://ubuntu.com/security/notices/USN-9755-1",
-   "fecha": "2026-12-09T22:15Z",
-   "cves": [
-    "CVE-2026-18477",
-    "CVE-2026-18508"
-   ],
-   "cves_total": 2,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0018,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "ubuntu",
-   "titulo": "USN-9756-1: libXi vulnerabilities",
-   "enlace": "https://ubuntu.com/security/notices/USN-9756-1",
-   "fecha": "2026-12-09T21:41Z",
-   "cves": [
-    "CVE-2026-93541",
-    "CVE-2026-93542",
-    "CVE-2026-93543",
-    "CVE-2026-93544",
-    "CVE-2026-93545",
-    "CVE-2026-94281",
-    "CVE-2026-94282",
-    "CVE-2026-109089",
-    "CVE-2026-109090"
-   ],
-   "cves_total": 9,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0031,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "seguinfo",
-   "titulo": "#IIS2Bleed: Investigadores convierten una falla de Windows en un RCE no autenticado en servidores IIS (CVE-2026-145705)",
-   "enlace": "http://blog.segu-info.com.ar/2026/12/iis2bleed-investigadores-convierten-una.html",
-   "fecha": "2026-12-09T21:07Z",
-   "cves": [
-    "CVE-2026-145705",
-    "CVE-2026-142748"
-   ],
-   "cves_total": 2,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [
-    "CVE-2026-142748"
-   ],
-   "explotada": true,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.9999,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "chrome",
-   "titulo": "Stable Channel Update for ChromeOS / ChromeOS Flex",
-   "enlace": "http://chromereleases.googleblog.com/2026/12/stable-channel-update-for-chromeos_01698210247.html",
-   "fecha": "2026-12-09T21:05Z",
-   "cves": [
-    "CVE-2026-148024"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0048,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "ubuntu",
-   "titulo": "USN-9754-1: Icinga 2 vulnerabilities",
-   "enlace": "https://ubuntu.com/security/notices/USN-9754-1",
-   "fecha": "2026-12-09T20:04Z",
-   "cves": [
-    "CVE-2021-32739",
-    "CVE-2021-32743",
-    "CVE-2021-37698",
-    "CVE-2024-49369",
-    "CVE-2025-61907",
-    "CVE-2025-61908",
-    "CVE-2025-61909",
-    "CVE-2026-61550",
-    "CVE-2026-61551",
-    "CVE-2026-61552"
-   ],
-   "cves_total": 10,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0294,
    "exploit_publico": false,
    "exploitdb": null
   }
