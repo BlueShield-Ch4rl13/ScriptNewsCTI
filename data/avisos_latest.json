@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-17 01:53",
+ "generado_utc": "2026-12-17 09:22",
  "ventana_dias": 7,
  "tipos": {
   "fabricante": "Fabricantes",
@@ -15,7 +15,7 @@
    "idioma": "es",
    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/feed",
    "estado": "error",
-   "avisos": 15,
+   "avisos": 10,
    "detalle": "ConnectTimeout: HTTPSConnectionPool(host='www.incibe.es', port=443): Max retries exceeded with url: /incibe-cert/alerta-temprana/avisos/feed (Caused by ConnectT"
   },
   {
@@ -25,7 +25,7 @@
    "idioma": "es",
    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/feed",
    "estado": "error",
-   "avisos": 10,
+   "avisos": 9,
    "detalle": "ConnectTimeout: HTTPSConnectionPool(host='www.incibe.es', port=443): Max retries exceeded with url: /incibe-cert/alerta-temprana/avisos-sci/feed (Caused by Conn"
   },
   {
@@ -98,7 +98,7 @@
    "idioma": "en",
    "url": "https://filestore.fortinet.com/fortiguard/rss/ir.xml",
    "estado": "ok",
-   "avisos": 2
+   "avisos": 1
   },
   {
    "id": "paloalto",
@@ -152,7 +152,7 @@
    "idioma": "en",
    "url": "https://ubuntu.com/security/notices/rss.xml",
    "estado": "ok",
-   "avisos": 51
+   "avisos": 58
   },
   {
    "id": "debian",
@@ -170,7 +170,7 @@
    "idioma": "en",
    "url": "https://www.zerodayinitiative.com/rss/published/",
    "estado": "ok",
-   "avisos": 23
+   "avisos": 2
   },
   {
    "id": "exploitdb",
@@ -224,7 +224,7 @@
    "idioma": "en",
    "url": "https://feeds.feedburner.com/TheHackersNews",
    "estado": "ok",
-   "avisos": 33
+   "avisos": 31
   },
   {
    "id": "bleeping",
@@ -233,7 +233,7 @@
    "idioma": "en",
    "url": "https://www.bleepingcomputer.com/feed/",
    "estado": "ok",
-   "avisos": 19
+   "avisos": 18
   },
   {
    "id": "securityweek",
@@ -242,23 +242,23 @@
    "idioma": "en",
    "url": "https://www.securityweek.com/feed/",
    "estado": "ok",
-   "avisos": 17
+   "avisos": 16
   }
  ],
  "resumen": {
-  "avisos": 329,
+  "avisos": 304,
   "por_tipo": {
-   "noticia": 77,
-   "fabricante": 143,
-   "cert": 85,
-   "exploit": 24
+   "noticia": 73,
+   "fabricante": 149,
+   "cert": 79,
+   "exploit": 3
   },
-  "explotados": 72,
+  "explotados": 66,
   "dia_cero": 11,
-  "sin_parche": 20,
-  "criticos": 46,
+  "sin_parche": 19,
+  "criticos": 44,
   "exploit_publico": 3,
-  "cves_citados": 467,
+  "cves_citados": 430,
   "fuentes_ok": 24,
   "fuentes_total": 26
  },
@@ -314,21 +314,6 @@
    "ultimo": "2026-12-15T08:21Z"
   },
   {
-   "cve": "CVE-2026-147577",
-   "fuentes": [
-    "bleeping",
-    "cisa",
-    "incibe",
-    "securityweek",
-    "thehackernews"
-   ],
-   "avisos": 5,
-   "kev": true,
-   "cvss": null,
-   "epss": 0.04002,
-   "ultimo": "2026-12-10T18:44Z"
-  },
-  {
    "cve": "CVE-2026-0342",
    "fuentes": [
     "cisa",
@@ -343,6 +328,20 @@
    "ultimo": "2026-12-14T04:45Z"
   },
   {
+   "cve": "CVE-2026-147577",
+   "fuentes": [
+    "bleeping",
+    "cisa",
+    "securityweek",
+    "thehackernews"
+   ],
+   "avisos": 4,
+   "kev": true,
+   "cvss": null,
+   "epss": 0.04002,
+   "ultimo": "2026-12-10T18:44Z"
+  },
+  {
    "cve": "CVE-2026-140097",
    "fuentes": [
     "cisa",
@@ -354,19 +353,6 @@
    "cvss": null,
    "epss": 0.56382,
    "ultimo": "2026-12-14T13:30Z"
-  },
-  {
-   "cve": "CVE-2026-131530",
-   "fuentes": [
-    "incibe",
-    "securityweek",
-    "thehackernews"
-   ],
-   "avisos": 3,
-   "kev": true,
-   "cvss": null,
-   "epss": 0.09974,
-   "ultimo": "2026-12-10T09:04Z"
   },
   {
    "cve": "CVE-2026-131524",
@@ -427,9 +413,267 @@
    "cvss": null,
    "epss": 0.01717,
    "ultimo": "2026-12-11T09:14Z"
+  },
+  {
+   "cve": "CVE-2026-114938",
+   "fuentes": [
+    "cisa",
+    "cisco"
+   ],
+   "avisos": 2,
+   "kev": false,
+   "cvss": null,
+   "epss": 0.71965,
+   "ultimo": "2026-12-16T16:44Z"
   }
  ],
  "avisos": [
+  {
+   "fuente": "thehackernews",
+   "titulo": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+   "enlace": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+   "fecha": "2026-12-17T07:14Z",
+   "cves": [],
+   "cves_total": 0,
+   "texto_explotada": true,
+   "texto_critica": true,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": true,
+   "critica": true,
+   "cvss_max": null,
+   "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "thehackernews",
+   "titulo": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+   "enlace": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+   "fecha": "2026-12-17T05:16Z",
+   "cves": [
+    "CVE-2026-142383"
+   ],
+   "cves_total": 1,
+   "texto_explotada": true,
+   "texto_critica": true,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [
+    "CVE-2026-142383"
+   ],
+   "explotada": true,
+   "critica": true,
+   "cvss_max": null,
+   "epss_max": 0.0247,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "ubuntu",
+   "titulo": "USN-9878-1: GStreamer vulnerability",
+   "enlace": "https://ubuntu.com/security/notices/USN-9878-1",
+   "fecha": "2026-12-17T02:34Z",
+   "cves": [],
+   "cves_total": 0,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "ubuntu",
+   "titulo": "USN-9877-1: kdcproxy vulnerabilities",
+   "enlace": "https://ubuntu.com/security/notices/USN-9877-1",
+   "fecha": "2026-12-17T01:46Z",
+   "cves": [
+    "CVE-2025-59088",
+    "CVE-2025-59089"
+   ],
+   "cves_total": 2,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0056,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "ubuntu",
+   "titulo": "USN-9876-1: Keystone Middleware vulnerabilities",
+   "enlace": "https://ubuntu.com/security/notices/USN-9876-1",
+   "fecha": "2026-12-17T01:37Z",
+   "cves": [
+    "CVE-2026-115642",
+    "CVE-2026-131922"
+   ],
+   "cves_total": 2,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0041,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "ubuntu",
+   "titulo": "USN-9875-1: GNU Chess vulnerabilities",
+   "enlace": "https://ubuntu.com/security/notices/USN-9875-1",
+   "fecha": "2026-12-17T01:02Z",
+   "cves": [
+    "CVE-2015-8972",
+    "CVE-2019-15767"
+   ],
+   "cves_total": 2,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0376,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "ubuntu",
+   "titulo": "USN-9874-1: Murano Client vulnerability",
+   "enlace": "https://ubuntu.com/security/notices/USN-9874-1",
+   "fecha": "2026-12-17T00:31Z",
+   "cves": [],
+   "cves_total": 0,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "ubuntu",
+   "titulo": "USN-9873-1: pylxd vulnerability",
+   "enlace": "https://ubuntu.com/security/notices/USN-9873-1",
+   "fecha": "2026-12-17T00:14Z",
+   "cves": [],
+   "cves_total": 0,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "ubuntu",
+   "titulo": "USN-9870-1: cookie-signature vulnerability",
+   "enlace": "https://ubuntu.com/security/notices/USN-9870-1",
+   "fecha": "2026-12-16T23:44Z",
+   "cves": [],
+   "cves_total": 0,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "ubuntu",
+   "titulo": "USN-9869-1: nvi vulnerability",
+   "enlace": "https://ubuntu.com/security/notices/USN-9869-1",
+   "fecha": "2026-12-16T23:44Z",
+   "cves": [],
+   "cves_total": 0,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "ubuntu",
+   "titulo": "USN-9865-1: game-music-emu vulnerabilities",
+   "enlace": "https://ubuntu.com/security/notices/USN-9865-1",
+   "fecha": "2026-12-16T23:37Z",
+   "cves": [
+    "CVE-2026-111152",
+    "CVE-2026-111153",
+    "CVE-2026-151647",
+    "CVE-2026-151648"
+   ],
+   "cves_total": 4,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0026,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "ubuntu",
+   "titulo": "USN-9867-1: shadow vulnerability",
+   "enlace": "https://ubuntu.com/security/notices/USN-9867-1",
+   "fecha": "2026-12-16T23:36Z",
+   "cves": [],
+   "cves_total": 0,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
   {
    "fuente": "bleeping",
    "titulo": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
@@ -3300,7 +3544,7 @@
    "kev": [],
    "explotada": false,
    "critica": false,
-   "cvss_max": null,
+   "cvss_max": 8.7,
    "epss_max": 0.007,
    "exploit_publico": false,
    "exploitdb": null
@@ -3367,7 +3611,7 @@
    "kev": [],
    "explotada": false,
    "critica": false,
-   "cvss_max": null,
+   "cvss_max": 8.7,
    "epss_max": 0.007,
    "exploit_publico": false,
    "exploitdb": null
@@ -6784,804 +7028,6 @@
    "sin_parche": false,
    "kev": [],
    "explotada": true,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "incibe_sci",
-   "titulo": "Múltiples vulnerabilidades en HikCentral Professional de Hikvision",
-   "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-hikcentral-professional-de-hikvision",
-   "fecha": "2026-12-10T09:04Z",
-   "cves": [
-    "CVE-2026-57591",
-    "CVE-2026-57594",
-    "CVE-2026-57593",
-    "CVE-2026-57592"
-   ],
-   "cves_total": 4,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": true,
-   "cvss_max": 9.1,
-   "epss_max": 0.0464,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "incibe",
-   "titulo": "Múltiples vulnerabilidades en productos de Fortinet",
-   "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-fortinet-5",
-   "fecha": "2026-12-10T09:04Z",
-   "cves": [
-    "CVE-2026-149138",
-    "CVE-2026-142383",
-    "CVE-2026-149137",
-    "CVE-2026-147577"
-   ],
-   "cves_total": 4,
-   "texto_explotada": true,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [
-    "CVE-2026-142383",
-    "CVE-2026-147577"
-   ],
-   "explotada": true,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.04,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "incibe",
-   "titulo": "Boletín de seguridad de Atlassian: diciembre de 2026",
-   "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/boletin-de-seguridad-de-atlassian-diciembre-de-2026",
-   "fecha": "2026-12-10T09:04Z",
-   "cves": [
-    "CVE-2026-110879",
-    "CVE-2026-59313",
-    "CVE-2026-65637",
-    "CVE-2026-76183",
-    "CVE-2026-75595",
-    "CVE-2026-47890",
-    "CVE-2026-92414",
-    "CVE-2026-86246",
-    "CVE-2026-78847",
-    "CVE-2026-47884",
-    "CVE-2026-71290",
-    "CVE-2026-101296"
-   ],
-   "cves_total": 14,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0107,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "incibe",
-   "titulo": "Inyección de código en BIG-IP APM de F5",
-   "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/inyeccion-de-codigo-en-big-ip-apm-de-f5",
-   "fecha": "2026-12-10T09:04Z",
-   "cves": [
-    "CVE-2026-145717"
-   ],
-   "cves_total": 1,
-   "texto_explotada": true,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [
-    "CVE-2026-145717"
-   ],
-   "explotada": true,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.1246,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "incibe",
-   "titulo": "Inyección de código en Secure Email Gateway de Cisco",
-   "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/inyeccion-de-codigo-en-secure-email-gateway-de-cisco",
-   "fecha": "2026-12-10T09:04Z",
-   "cves": [
-    "CVE-2026-131530"
-   ],
-   "cves_total": 1,
-   "texto_explotada": true,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [
-    "CVE-2026-131530"
-   ],
-   "explotada": true,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0997,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "incibe",
-   "titulo": "Validación incorrecta de certificados X.509 en Mbed TLS",
-   "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/validacion-incorrecta-de-certificados-x509-en-mbed-tls",
-   "fecha": "2026-12-10T08:31Z",
-   "cves": [
-    "CVE-2026-10728"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": true,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "ubuntu",
-   "titulo": "USN-8913-2: libx11 vulnerabilities",
-   "enlace": "https://ubuntu.com/security/notices/USN-8913-2",
-   "fecha": "2026-12-10T08:29Z",
-   "cves": [
-    "CVE-2026-88806",
-    "CVE-2026-94283",
-    "CVE-2026-94284",
-    "CVE-2026-94285"
-   ],
-   "cves_total": 4,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0021,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "securityweek",
-   "titulo": "Cisco Warns of Another Exploited Secure Email Gateway Vulnerability",
-   "enlace": "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/",
-   "fecha": "2026-12-10T07:40Z",
-   "cves": [
-    "CVE-2026-131530"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [
-    "CVE-2026-131530"
-   ],
-   "explotada": true,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0997,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "bleeping",
-   "titulo": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
-   "enlace": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
-   "fecha": "2026-12-10T07:35Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": true,
-   "texto_critica": true,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": true,
-   "critica": true,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "thehackernews",
-   "titulo": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
-   "enlace": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
-   "fecha": "2026-12-10T07:27Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": true,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": true,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "fortinet",
-   "titulo": "Out-of-bound write",
-   "enlace": "https://fortiguard.fortinet.com/psirt/FG-IR-26-281",
-   "fecha": "2026-12-10T07:00Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "thehackernews",
-   "titulo": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
-   "enlace": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
-   "fecha": "2026-12-10T06:41Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": true,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": true,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "thehackernews",
-   "titulo": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
-   "enlace": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
-   "fecha": "2026-12-10T06:25Z",
-   "cves": [
-    "CVE-2026-144435"
-   ],
-   "cves_total": 1,
-   "texto_explotada": true,
-   "texto_critica": true,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [
-    "CVE-2026-144435"
-   ],
-   "explotada": true,
-   "critica": true,
-   "cvss_max": null,
-   "epss_max": 0.051,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "thehackernews",
-   "titulo": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
-   "enlace": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
-   "fecha": "2026-12-10T06:20Z",
-   "cves": [
-    "CVE-2026-131530"
-   ],
-   "cves_total": 1,
-   "texto_explotada": true,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [
-    "CVE-2026-131530"
-   ],
-   "explotada": true,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0997,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "zdi",
-   "titulo": "ZDI-26-1266: MariaDB CONNECT Storage Engine Stack-based Buffer Overflow Remote Code Execution Vulnerability",
-   "enlace": "http://www.zerodayinitiative.com/advisories/ZDI-26-1266/",
-   "fecha": "2026-12-10T06:00Z",
-   "cves": [
-    "CVE-2026-149741"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "zdi",
-   "titulo": "ZDI-26-1265: (Pwn2Own) Philips Hue Bridge Pro Race Condition Local Privilege Escalation Vulnerability",
-   "enlace": "http://www.zerodayinitiative.com/advisories/ZDI-26-1265/",
-   "fecha": "2026-12-10T06:00Z",
-   "cves": [
-    "CVE-2026-149734"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "zdi",
-   "titulo": "ZDI-26-1264: (Pwn2Own) Philips Hue Bridge Pro Improper Handling of Exceptional Conditions Denial-of-Service Vulnerability",
-   "enlace": "http://www.zerodayinitiative.com/advisories/ZDI-26-1264/",
-   "fecha": "2026-12-10T06:00Z",
-   "cves": [
-    "CVE-2026-149733"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "zdi",
-   "titulo": "ZDI-26-1263: (Pwn2Own) Philips Hue Bridge Pro Zigbee Firmware Fetcher Link Following Local Privilege Escalation Vulnerability",
-   "enlace": "http://www.zerodayinitiative.com/advisories/ZDI-26-1263/",
-   "fecha": "2026-12-10T06:00Z",
-   "cves": [
-    "CVE-2026-149731"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "zdi",
-   "titulo": "ZDI-26-1262: (Pwn2Own) Philips Hue Bridge Pro Zigbee Firmware Fetcher External Control of File Path Arbitrary File Deletion Vulnerability",
-   "enlace": "http://www.zerodayinitiative.com/advisories/ZDI-26-1262/",
-   "fecha": "2026-12-10T06:00Z",
-   "cves": [
-    "CVE-2026-149730"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "zdi",
-   "titulo": "ZDI-26-1261: (Pwn2Own) Philips Hue Bridge Pro 050_load_container_image Unchecked Return Value Remote Code Execution Vulnerability",
-   "enlace": "http://www.zerodayinitiative.com/advisories/ZDI-26-1261/",
-   "fecha": "2026-12-10T06:00Z",
-   "cves": [
-    "CVE-2026-149729"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "zdi",
-   "titulo": "ZDI-26-1260: (Pwn2Own) Philips Hue Bridge Pro Firmware Upload Incorrect Behaviour Order Remote Code Execution Vulnerability",
-   "enlace": "http://www.zerodayinitiative.com/advisories/ZDI-26-1260/",
-   "fecha": "2026-12-10T06:00Z",
-   "cves": [
-    "CVE-2026-149728"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "zdi",
-   "titulo": "ZDI-26-1259: (Pwn2Own) Philips Hue Bridge Pro Firmware Upload Race Condition Authentication Bypass Vulnerability",
-   "enlace": "http://www.zerodayinitiative.com/advisories/ZDI-26-1259/",
-   "fecha": "2026-12-10T06:00Z",
-   "cves": [
-    "CVE-2026-149727"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "zdi",
-   "titulo": "ZDI-26-1258: (Pwn2Own) Philips Hue Bridge Pro updated Race Condition Authentication Bypass Vulnerability",
-   "enlace": "http://www.zerodayinitiative.com/advisories/ZDI-26-1258/",
-   "fecha": "2026-12-10T06:00Z",
-   "cves": [
-    "CVE-2026-149726"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "zdi",
-   "titulo": "ZDI-26-1257: (Pwn2Own) Philips Hue Bridge Pro Firmware Upload Reliance on Untrusted Inputs Authentication Bypass Vulnerability",
-   "enlace": "http://www.zerodayinitiative.com/advisories/ZDI-26-1257/",
-   "fecha": "2026-12-10T06:00Z",
-   "cves": [
-    "CVE-2026-149725"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "zdi",
-   "titulo": "ZDI-26-1256: Philips Hue Bridge Pro Stack-based Buffer Overflow Remote Code Execution Vulnerability",
-   "enlace": "http://www.zerodayinitiative.com/advisories/ZDI-26-1256/",
-   "fecha": "2026-12-10T06:00Z",
-   "cves": [
-    "CVE-2026-149724"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "zdi",
-   "titulo": "ZDI-26-1255: Philips Hue Bridge Pro NULL Pointer Dereference Denial-of-Service Vulnerability",
-   "enlace": "http://www.zerodayinitiative.com/advisories/ZDI-26-1255/",
-   "fecha": "2026-12-10T06:00Z",
-   "cves": [
-    "CVE-2026-149722"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "zdi",
-   "titulo": "ZDI-26-1254: (Pwn2Own) Philips Hue Bridge HomeKit Authentication Bypass Vulnerability",
-   "enlace": "http://www.zerodayinitiative.com/advisories/ZDI-26-1254/",
-   "fecha": "2026-12-10T06:00Z",
-   "cves": [
-    "CVE-2026-149721"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "zdi",
-   "titulo": "ZDI-26-1253: (Pwn2Own) Philips Hue Bridge HomeKit Accessory Protocol Out-of-Bounds Read Information Disclosure Vulnerability",
-   "enlace": "http://www.zerodayinitiative.com/advisories/ZDI-26-1253/",
-   "fecha": "2026-12-10T06:00Z",
-   "cves": [
-    "CVE-2026-149720"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "zdi",
-   "titulo": "ZDI-26-1252: (Pwn2Own) Philips Hue Bridge HomeKit Accessory Protocol http_parser_update Integer Overflow Information Disclosure Vulnerability",
-   "enlace": "http://www.zerodayinitiative.com/advisories/ZDI-26-1252/",
-   "fecha": "2026-12-10T06:00Z",
-   "cves": [
-    "CVE-2026-149719"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "zdi",
-   "titulo": "ZDI-26-1251: e2fsprogs tune2fs EXT4 File System Heap-based Buffer Overflow Remote Code Execution Vulnerability",
-   "enlace": "http://www.zerodayinitiative.com/advisories/ZDI-26-1251/",
-   "fecha": "2026-12-10T06:00Z",
-   "cves": [
-    "CVE-2026-149743"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "zdi",
-   "titulo": "ZDI-26-1250: Arista NG Firewall upload Command Injection Remote Code Execution Vulnerability",
-   "enlace": "http://www.zerodayinitiative.com/advisories/ZDI-26-1250/",
-   "fecha": "2026-12-10T06:00Z",
-   "cves": [
-    "CVE-2026-136817"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0143,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "zdi",
-   "titulo": "ZDI-26-1249: Adobe Acrobat Reader DC JBIG2 File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
-   "enlace": "http://www.zerodayinitiative.com/advisories/ZDI-26-1249/",
-   "fecha": "2026-12-10T06:00Z",
-   "cves": [
-    "CVE-2026-140208"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0028,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "zdi",
-   "titulo": "ZDI-26-1248: Adobe Acrobat Reader DC JPEG2000 File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
-   "enlace": "http://www.zerodayinitiative.com/advisories/ZDI-26-1248/",
-   "fecha": "2026-12-10T06:00Z",
-   "cves": [
-    "CVE-2026-140198"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0028,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "zdi",
-   "titulo": "ZDI-26-1247: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
-   "enlace": "http://www.zerodayinitiative.com/advisories/ZDI-26-1247/",
-   "fecha": "2026-12-10T06:00Z",
-   "cves": [
-    "CVE-2026-140195"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0028,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "zdi",
-   "titulo": "ZDI-26-1246: Adobe Acrobat Reader DC Annotation Use-After-Free Information Disclosure Vulnerability",
-   "enlace": "http://www.zerodayinitiative.com/advisories/ZDI-26-1246/",
-   "fecha": "2026-12-10T06:00Z",
-   "cves": [
-    "CVE-2026-140192"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0037,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "ubuntu",
-   "titulo": "USN-9760-1: AsyncSSH vulnerability",
-   "enlace": "https://ubuntu.com/security/notices/USN-9760-1",
-   "fecha": "2026-12-10T05:06Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "ubuntu",
-   "titulo": "USN-9759-1: cloud-init vulnerability",
-   "enlace": "https://ubuntu.com/security/notices/USN-9759-1",
-   "fecha": "2026-12-10T03:46Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
    "critica": false,
    "cvss_max": null,
    "epss_max": null,
