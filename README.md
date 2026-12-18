@@ -223,15 +223,13 @@ python main.py
 ## 📊 Datos en vivo
 
 <!-- CTI:START -->
-**Última actualización:** 2026-12-18 12:04 UTC · **IOCs recolectados:** 3946 · **CVEs KEV recientes:** 42
+**Última actualización:** 2026-12-18 17:27 UTC · **IOCs recolectados:** 2944 · **CVEs KEV recientes:** 42
 
 ### Últimos IOCs (defangueados, máx. 25)
 
 | Score | Gravedad | IOC | Tipo | Amenaza | Fuente | Visto |
 |---|---|---|---|---|---|---|
-| 79 (alta) | alta | `176[.]65[.]132[.]66:38419` | ip:port | Mirai | ThreatFox | 2026-12-17 16:59:03 UTC |
-| 75 (alta) | media | `102[.]220[.]160[.]173:10213` | ip:port | CECbot | ThreatFox | 2026-12-17 16:36:30 UTC |
-| 75 (alta) | alta | `169[.]40[.]142[.]144:80` | ip:port | Unknown Stealer | ThreatFox | 2026-12-17 14:12:47 UTC |
+| 77 (alta) | alta | `45[.]198[.]224[.]76:1875` | ip:port | Mirai | ThreatFox | 2026-12-18 16:45:43 UTC |
 | 74 (alta) | alta | `209[.]99[.]185[.]133:8443` | ip:port | Unknown Loader | ThreatFox | 2026-12-18 06:25:50 UTC |
 | 74 (alta) | media | `45[.]148[.]10[.]183:8899` | ip:port | XMRIG | ThreatFox | 2026-12-18 06:25:46 UTC |
 | 74 (alta) | alta | `102[.]135[.]110[.]21:8080` | ip:port | Mirai | ThreatFox | 2026-12-18 06:25:46 UTC |
@@ -243,17 +241,19 @@ python main.py
 | 68 (media) | media | `128[.]14[.]230[.]99:8787` | ip:port | Unknown malware | ThreatFox | 2026-12-18 00:28:54 UTC |
 | 64 (media) | alta | `82[.]22[.]62[.]147:8080` | ip:port | Mirai | ThreatFox | 2026-12-18 06:25:48 UTC |
 | 64 (media) | alta | `172[.]93[.]215[.]118` | ipv4 | Unknown Loader | ThreatFox, OTX | 2026-12-18 06:25:42 UTC |
-| 63 (media) | media | `82[.]180[.]155[.]124:8787` | ip:port | Unknown malware | ThreatFox | 2026-12-17 16:20:20 UTC |
 | 62 (media) | alta | `13be24b348c396da264a09ba371efb4dcaf862b443e13bb8ce94d54a589c4590` | filehash-sha256 | Mirai | ThreatFox | 2026-12-18 11:17:39 UTC |
 | 62 (media) | alta | `20f708a02adb1a2f7a21e1d34f12444efabfefdc2e46dab8476ffad8b84689f8` | filehash-sha256 | Mirai | ThreatFox | 2026-12-18 11:17:37 UTC |
 | 62 (media) | media | `34[.]74[.]249[.]208` | ipv4 | php.shin\_webshell | ThreatFox | 2026-12-18 11:02:18 UTC |
 | 60 (media) | alta | `hxxp://31[.]220[.]40[.]22/~lahtipre/dwise/fre[.]php` | url | Loki Password Stealer (PWS) | ThreatFox | 2026-12-18 11:30:05 UTC |
+| 58 (media) | media | `hxxps://rbxtools[.]io[.]vn/api/io[.]php` | url | Unknown malware | ThreatFox | 2026-12-18 17:12:56 UTC |
 | 58 (media) | alta | `hxxp://31[.]76[.]240[.]150:9099/qv3-bot-mips` | url | Mirai | ThreatFox | 2026-12-18 11:17:40 UTC |
 | 58 (media) | alta | `hxxp://31[.]76[.]240[.]150:9099/qv3-bot-i686` | url | Mirai | ThreatFox | 2026-12-18 11:17:37 UTC |
 | 58 (media) | alta | `170[.]84[.]133[.]235:41270` | ip:port | Mirai | ThreatFox | 2026-12-18 08:47:10 UTC |
 | 58 (media) | media | `unan-zone[.]ink` | domain | SnappyClient | ThreatFox | 2026-12-18 06:26:31 UTC |
+| 57 (media) | media | `cfb6d23db47093cf7bd0f5aa60366cad264f5f8a2310a1a32d50253d01091b20` | filehash-sha256 | AMOS | ThreatFox | 2026-12-18 16:40:10 UTC |
 | 57 (media) | alta | `103[.]215[.]218[.]5:18676` | ip:port | NjRAT | ThreatFox | 2026-12-18 11:50:10 UTC |
 | 57 (media) | media | `hxxp://snipca[.]usa[.]cc/mkv/panelnew/gate[.]php` | url | Pony | ThreatFox | 2026-12-18 11:50:05 UTC |
+| 57 (media) | alta | `hxxp://45[.]152[.]65[.]39:8001/mirai[.]mips[.]v4` | url | Mirai | ThreatFox | 2026-12-18 11:17:40 UTC |
 
 ### CVEs explotados activamente (CISA KEV, últimos 14 días)
 
@@ -287,78 +287,78 @@ python main.py
 
 ### Avisos de seguridad de los últimos 7 días
 
-**335** avisos de 26/26 fuentes (fabricantes, CERT, exploits y noticias) · **64** de algo que ya se explota · **9** de día cero · **23** sin parche
+**339** avisos de 26/26 fuentes (fabricantes, CERT, exploits y noticias) · **62** de algo que ya se explota · **9** de día cero · **24** sin parche
 
-**Lo más citado:** CVE-2026-142748 (6 fuentes, KEV) · CVE-2026-145705 (6 fuentes, KEV) · CVE-2026-131524 (6 fuentes, KEV) · CVE-2026-105519 (5 fuentes, KEV) · CVE-2026-114938 (4 fuentes) · CVE-2026-127507 (3 fuentes) · CVE-2026-154269 (3 fuentes, KEV) · CVE-2026-111497 (2 fuentes, KEV)
+**Lo más citado:** CVE-2026-142748 (6 fuentes, KEV) · CVE-2026-145705 (6 fuentes, KEV) · CVE-2026-131524 (6 fuentes, KEV) · CVE-2026-105519 (5 fuentes, KEV) · CVE-2026-114938 (4 fuentes) · CVE-2026-127507 (3 fuentes) · CVE-2026-152654 (3 fuentes) · CVE-2026-154269 (3 fuentes, KEV)
 
 | Fecha | Fuente | Aviso | Señales |
 |---|---|---|---|
+| 2026-12-18 | Segu-Info | [Vulnerabilidad crítica en JSON.parse de Node.js 26 permitiría la ejecución remota de código sin necesidad de a](http://blog.segu-info.com.ar/2026/12/vulnerabilidad-critica-en-jsonparse-de.html) | crítica |
+| 2026-12-18 | The Hacker News | [Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft](https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html) | crítica |
 | 2026-12-18 | SecurityWeek | [Critical Ping Identity Vulnerability Exploited in Attacks](https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/) | explotada, crítica |
 | 2026-12-18 | BleepingComputer | [New Barracuda ESG vulnerability exploited in zero-day attacks](https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/) | explotada, día cero |
 | 2026-12-18 | SecurityWeek | [Second Anthropic-Found Drupal Flaw Comes Under Attack](https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/) | explotada |
 | 2026-12-18 | INCIBE-CERT | [Omisión de autenticación en Keycloak y Red Hat Single Sign-On](https://www.incibe.es/incibe-cert/alerta-temprana/avisos/omision-de-autenticacion-en-keycloak-y-red-hat-single-sign) | crítica |
 | 2026-12-18 | INCIBE-CERT · industrial | [Múltiples vulnerabilidades en productos de Siemens](https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-siemens-3) | explotada |
+| 2026-12-18 | INCIBE-CERT · industrial | [Múltiples vulnerabilidades en TPDIN-SC48-20 de Tycon Systems](https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-tpdin-sc48-20-de-tycon-systems) | crítica |
 | 2026-12-18 | BleepingComputer | [SonicWall warns of critical SMA1000 flaw targeted in attacks](https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/) | crítica |
 | 2026-12-18 | SecurityWeek | [Barracuda Warns of Third Exploited ESG Vulnerability Since November](https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/) | explotada, crítica |
+| 2026-12-18 | INCIBE-CERT | [Corrupción de memoria en Node.js](https://www.incibe.es/incibe-cert/alerta-temprana/avisos/corrupcion-de-memoria-en-nodejs) | crítica |
 | 2026-12-18 | INCIBE-CERT | [Desbordamiento de búfer en CI Server de Yokogawa](https://www.incibe.es/incibe-cert/alerta-temprana/avisos/desbordamiento-de-bufer-en-ci-server-de-yokogawa) | explotada |
+| 2026-12-18 | INCIBE-CERT | [Múltiples vulnerabilidades en PHP](https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-php-1) | crítica |
 | 2026-12-18 | INCIBE-CERT | [Múltiples vulnerabilidades en productos de Mitel](https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-mitel-1) | explotada |
-| 2026-12-18 | The Hacker News | [CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal](https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html) | explotada, crítica |
+| 2026-12-18 | The Hacker News | [CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal](https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html) | explotada |
 | 2026-12-18 | The Hacker News | [Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks](https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html) | explotada |
 | 2026-12-18 | The Hacker News | [Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution](https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html) | explotada, crítica |
 | 2026-12-18 | The Hacker News | [SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability](https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html) | crítica |
 | 2026-12-18 | The Hacker News | [Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts](https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html) | crítica |
 | 2026-12-18 | Ubuntu | [USN-9884-1: Perl vulnerabilities](https://ubuntu.com/security/notices/USN-9884-1) | crítica |
 | 2026-12-17 | The Hacker News | [Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution](https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html) | crítica |
-| 2026-12-17 | Google Chrome | [Extended Stable Update for Desktop](http://chromereleases.googleblog.com/2026/12/extended-stable-update-for-desktop_01884818848.html) | crítica |
 | 2026-12-17 | Google Chrome | [Long Term Support Channel Update for ChromeOS](http://chromereleases.googleblog.com/2026/12/long-term-support-channel-update-for.html) | crítica |
 | 2026-12-17 | The Hacker News | [ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories](https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html) | crítica |
 | 2026-12-17 | SecurityWeek | [PHP Security Updates Resolve Critical Code Execution Vulnerabilities](https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/) | crítica |
 | 2026-12-17 | BleepingComputer | [PHP fixes two critical RCE flaws in Apache mod\_php](https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/) | crítica |
-| 2026-12-17 | The Hacker News | [PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module](https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html) | crítica |
-| 2026-12-17 | BleepingComputer | [Hackers now exploit max-severity SAP NetWeaver flaw in attacks](https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/) | explotada |
-| 2026-12-17 | Segu-Info | [Vulnerabilidad crítica en VPN Cisco ASA y FTD (CVE-2026-131524 - CVSS 10 de 10)](http://blog.segu-info.com.ar/2026/12/vulnerabilidad-critica-de-vpn-cisco-asa.html) | explotada, día cero, sin parche, crítica |
-| 2026-12-17 | CISA | [CISA Adds Three Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog) | explotada, crítica |
 
 ### Vulnerabilidades de los últimos 7 días
 
-**4696** CVE publicados · **4** ya explotados · **95** urgentes · **448** con CVSS ≥ 9 · **318** paquetes maliciosos en los registros · **0** con exploit en Exploit-DB · **4** explotados desde el primer día
+**4810** CVE publicados · **5** ya explotados · **111** urgentes · **467** con CVSS ≥ 9 · **330** paquetes maliciosos en los registros · **0** con exploit en Exploit-DB · **4** explotados desde el primer día
 
 Prioridad: *explotada* (CISA KEV o SSVC «active») > *urgente* (EPSS ≥ 10 %, o CVSS ≥ 9 con EPSS ≥ 1 % o prueba de concepto) > *alta* (CVSS ≥ 7, percentil EPSS ≥ 90 o PoC). Un exploit de Exploit-DB cuenta como prueba de concepto.
 
 | Prioridad | CVE | Fabricante | CVSS | EPSS | Publicado |
 |---|---|---|---|---|---|
-| explotada | CVE-2026-131524 | Cisco | 10.0 | 9.4 % | 2026-12-16 |
-| explotada | CVE-2026-151754 | Barracuda Networks | 9.8 | 1.1 % | 2026-12-16 |
-| explotada | CVE-2026-133146 | Ping Identity | 9.5 | — | 2026-12-17 |
-| explotada | CVE-2026-154269 | Drupal | 5.3 | — | 2026-12-17 |
+| explotada | CVE-2026-131524 | Cisco | 10.0 | 9.8 % | 2026-12-16 |
+| explotada | CVE-2026-151754 | Barracuda Networks | 9.8 | 2.3 % | 2026-12-16 |
+| explotada | CVE-2026-133146 | Ping Identity | 8.1 | 0.9 % | 2026-12-17 |
+| explotada | CVE-2026-154269 | Drupal | 5.3 | 0.6 % | 2026-12-17 |
+| explotada | CVE-2026-155261 | — | 6.9 | — | 2026-12-18 |
+| urgente | CVE-2026-127507 | Oracle | 9.8 | 6.5 % | 2026-12-15 |
 | urgente | CVE-2026-151073 | D-Link | 9.3 | 5.2 % | 2026-12-13 |
 | urgente | CVE-2026-151154 | — | 9.3 | 4.7 % | 2026-12-14 |
-| urgente | CVE-2026-91031 | — | 9.3 | 3.7 % | 2026-12-11 |
 | urgente | CVE-2026-151105 | — | 9.3 | 3.7 % | 2026-12-14 |
 | urgente | CVE-2026-83529 | WordPress (plugins) | 9.8 | 3.3 % | 2026-12-15 |
 | urgente | CVE-2026-150428 | — | 9.4 | 3.3 % | 2026-12-12 |
+| urgente | CVE-2026-155181 | Draytek | 9.9 | 3.1 % | 2026-12-18 |
+| urgente | CVE-2026-155182 | Draytek | 9.9 | 3.1 % | 2026-12-18 |
+| urgente | CVE-2026-155217 | Tenda | 10.0 | 3.1 % | 2026-12-18 |
 | urgente | CVE-2026-152163 | D-Link | 10.0 | 3.0 % | 2026-12-15 |
 | urgente | CVE-2026-151118 | Trendnet | 9.3 | 2.9 % | 2026-12-14 |
 | urgente | CVE-2026-151302 | Tenda | 10.0 | 2.8 % | 2026-12-14 |
 | urgente | CVE-2026-153349 | Tenda | 10.0 | 2.7 % | 2026-12-16 |
 | urgente | CVE-2026-153405 | Tenda | 10.0 | 2.7 % | 2026-12-16 |
-| urgente | CVE-2026-132226 | — | 9.2 | 2.6 % | 2026-12-11 |
-| urgente | CVE-2026-152164 | D-Link | 10.0 | 2.5 % | 2026-12-15 |
+| urgente | CVE-2026-147761 | — | 9.4 | 2.6 % | 2026-12-17 |
+| urgente | CVE-2026-152164 | D-Link | 9.3 | 2.5 % | 2026-12-15 |
 | urgente | CVE-2026-151104 | — | 9.3 | 2.3 % | 2026-12-14 |
 | urgente | CVE-2026-152161 | — | 9.3 | 2.3 % | 2026-12-15 |
-| urgente | CVE-2026-152160 | — | 10.0 | 2.3 % | 2026-12-15 |
+| urgente | CVE-2026-152160 | — | 9.3 | 2.3 % | 2026-12-15 |
 | urgente | CVE-2026-152162 | Trendnet | 9.4 | 2.1 % | 2026-12-15 |
-| urgente | CVE-2026-121566 | WordPress (plugins) | 9.8 | 2.1 % | 2026-12-16 |
-| urgente | CVE-2026-112349 | — | 9.3 | 2.0 % | 2026-12-15 |
-| urgente | CVE-2026-135912 | Apache | 9.8 | 1.9 % | 2026-12-14 |
-| urgente | CVE-2026-154160 | D-Link | 9.3 | 1.9 % | 2026-12-16 |
 
 ### Lenguajes (registros de paquetes, últimos 7 días)
 
 | Lenguaje | Estado | Paquetes maliciosos | Avisos críticos / altos |
 |---|---|---|---|
-| JavaScript / TypeScript (npm) | 🔴 paquetes maliciosos | 276 | 5 / 20 |
-| Python (PyPI) | 🔴 paquetes maliciosos | 26 | 1 / 5 |
+| JavaScript / TypeScript (npm) | 🔴 paquetes maliciosos | 284 | 5 / 20 |
+| Python (PyPI) | 🔴 paquetes maliciosos | 30 | 1 / 5 |
 | Java / Kotlin (Maven) | 🟡 avisos altos | 0 | 0 / 3 |
 | .NET (C#) (NuGet) | 🔴 el lenguaje se explota | 0 | 2 / 6 |
 | PHP (Packagist) | 🟠 avisos críticos | 0 | 1 / 2 |
@@ -374,20 +374,20 @@ Prioridad: *explotada* (CISA KEV o SSVC «active») > *urgente* (EPSS ≥ 10 %, 
 
 | Sistema | Estado | CVE nuevos | CVSS ≥ 9 | En KEV (30 días) |
 |---|---|---|---|---|
-| Aplicaciones web y CMS | 🔴 explotación activa | 1115 | 57 | 11 |
-| Linux | 🔴 explotación activa | 542 | 31 | 2 |
-| Software empresarial | 🔴 explotación activa | 485 | 61 | 9 |
+| Aplicaciones web y CMS | 🔴 explotación activa | 1141 | 57 | 11 |
+| Linux | 🔴 explotación activa | 570 | 38 | 2 |
 | Apple (macOS · iOS) | 🔴 explotación activa | 344 | 39 | 2 |
-| Red, VPN y firewalls | 🔴 explotación activa | 27 | 7 | 12 |
-| Virtualización y nube | 🔴 explotación activa | 67 | 6 | 3 |
+| Software empresarial | 🔴 explotación activa | 481 | 61 | 9 |
+| Red, VPN y firewalls | 🔴 explotación activa | 27 | 6 | 12 |
 | Navegadores | 🔴 explotación activa | 258 | 60 | 1 |
-| Windows y Microsoft | 🔴 explotación activa | 42 | 2 | 4 |
+| Virtualización y nube | 🔴 explotación activa | 68 | 9 | 3 |
+| Windows y Microsoft | 🔴 explotación activa | 44 | 2 | 4 |
 | Lenguajes y entornos de ejecución | 🔴 explotación activa | 0 | 0 | 1 |
-| Otros | 🔴 explotación activa | 1497 | 134 | 26 |
-| Routers domésticos, IoT y cámaras | 🟠 riesgo alto | 80 | 29 | 0 |
-| Librerías de código abierto | 🟠 riesgo alto | 105 | 13 | 0 |
-| IA y agentes (LLM · MCP) | 🟠 riesgo alto | 54 | 5 | 0 |
+| Otros | 🔴 explotación activa | 1547 | 146 | 26 |
+| Routers domésticos, IoT y cámaras | 🟠 riesgo alto | 80 | 27 | 0 |
+| Librerías de código abierto | 🟠 riesgo alto | 110 | 13 | 0 |
+| IA y agentes (LLM · MCP) | 🟠 riesgo alto | 56 | 5 | 0 |
 | Industrial (OT · ICS) | 🟠 riesgo alto | 7 | 3 | 0 |
-| Android | 🟠 riesgo alto | 5 | 1 | 0 |
+| Android | 🟠 riesgo alto | 9 | 1 | 0 |
 | Servidores y servicios | 🟢 vigilar | 68 | 0 | 0 |
 <!-- CTI:END -->
