@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-18 17:27",
+ "generado_utc": "2026-12-18 21:41",
  "ventana_dias": 7,
  "tipos": {
   "fabricante": "Fabricantes",
@@ -33,7 +33,7 @@
    "idioma": "en",
    "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
    "estado": "ok",
-   "avisos": 34
+   "avisos": 35
   },
   {
    "id": "cert_eu",
@@ -123,7 +123,7 @@
    "idioma": "en",
    "url": "https://chromereleases.googleblog.com/feeds/posts/default",
    "estado": "ok",
-   "avisos": 5
+   "avisos": 6
   },
   {
    "id": "siemens",
@@ -150,7 +150,7 @@
    "idioma": "en",
    "url": "https://ubuntu.com/security/notices/rss.xml",
    "estado": "ok",
-   "avisos": 55
+   "avisos": 54
   },
   {
    "id": "debian",
@@ -168,7 +168,7 @@
    "idioma": "en",
    "url": "https://www.zerodayinitiative.com/rss/published/",
    "estado": "ok",
-   "avisos": 17
+   "avisos": 18
   },
   {
    "id": "exploitdb",
@@ -213,7 +213,7 @@
    "idioma": "es",
    "url": "https://blog.segu-info.com.ar/feeds/posts/default",
    "estado": "ok",
-   "avisos": 8
+   "avisos": 7
   },
   {
    "id": "thehackernews",
@@ -222,7 +222,7 @@
    "idioma": "en",
    "url": "https://feeds.feedburner.com/TheHackersNews",
    "estado": "ok",
-   "avisos": 34
+   "avisos": 36
   },
   {
    "id": "bleeping",
@@ -231,7 +231,7 @@
    "idioma": "en",
    "url": "https://www.bleepingcomputer.com/feed/",
    "estado": "ok",
-   "avisos": 19
+   "avisos": 17
   },
   {
    "id": "securityweek",
@@ -244,19 +244,19 @@
   }
  ],
  "resumen": {
-  "avisos": 339,
+  "avisos": 340,
   "por_tipo": {
-   "noticia": 79,
-   "cert": 89,
    "fabricante": 154,
-   "exploit": 17
+   "noticia": 78,
+   "cert": 90,
+   "exploit": 18
   },
-  "explotados": 62,
-  "dia_cero": 9,
-  "sin_parche": 24,
-  "criticos": 60,
+  "explotados": 63,
+  "dia_cero": 8,
+  "sin_parche": 23,
+  "criticos": 62,
   "exploit_publico": 2,
-  "cves_citados": 502,
+  "cves_citados": 521,
   "fuentes_ok": 26,
   "fuentes_total": 26
  },
@@ -271,7 +271,7 @@
     "siemens",
     "thehackernews"
    ],
-   "avisos": 12,
+   "avisos": 11,
    "kev": true,
    "cvss": null,
    "epss": 0.99808,
@@ -287,7 +287,7 @@
     "siemens",
     "thehackernews"
    ],
-   "avisos": 9,
+   "avisos": 8,
    "kev": true,
    "cvss": null,
    "epss": 0.79043,
@@ -318,7 +318,7 @@
     "seguinfo",
     "siemens"
    ],
-   "avisos": 6,
+   "avisos": 5,
    "kev": true,
    "cvss": null,
    "epss": 0.9918,
@@ -428,6 +428,80 @@
  ],
  "avisos": [
   {
+   "fuente": "chrome",
+   "titulo": "Stable Channel Update for ChromeOS / ChromeOS Flex",
+   "enlace": "http://chromereleases.googleblog.com/2026/12/stable-channel-update-for-chromeos_0949362430.html",
+   "fecha": "2026-12-18T20:33Z",
+   "cves": [
+    "CVE-2026-155246",
+    "CVE-2026-153148",
+    "CVE-2026-153097",
+    "CVE-2026-153178",
+    "CVE-2026-153275",
+    "CVE-2026-153132",
+    "CVE-2026-153176",
+    "CVE-2026-155254",
+    "CVE-2026-153329",
+    "CVE-2026-155251",
+    "CVE-2026-130982",
+    "CVE-2026-155243"
+   ],
+   "cves_total": 34,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.007,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "thehackernews",
+   "titulo": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+   "enlace": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+   "fecha": "2026-12-18T17:45Z",
+   "cves": [],
+   "cves_total": 0,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "thehackernews",
+   "titulo": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+   "enlace": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+   "fecha": "2026-12-18T17:44Z",
+   "cves": [
+    "CVE-2026-146888"
+   ],
+   "cves_total": 1,
+   "texto_explotada": true,
+   "texto_critica": true,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [
+    "CVE-2026-146888"
+   ],
+   "explotada": true,
+   "critica": true,
+   "cvss_max": 9.0,
+   "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
    "fuente": "seguinfo",
    "titulo": "Vulnerabilidad crítica en JSON.parse de Node.js 26 permitiría la ejecución remota de código sin necesidad de autenticación",
    "enlace": "http://blog.segu-info.com.ar/2026/12/vulnerabilidad-critica-en-jsonparse-de.html",
@@ -485,6 +559,47 @@
    "critica": true,
    "cvss_max": null,
    "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "cisa",
+   "titulo": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+   "enlace": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+   "fecha": "2026-12-18T12:00Z",
+   "cves": [
+    "CVE-2026-146857",
+    "CVE-2026-146859",
+    "CVE-2026-146868",
+    "CVE-2026-146879",
+    "CVE-2026-146888",
+    "CVE-2026-152070",
+    "CVE-2026-152079",
+    "CVE-2026-155111",
+    "CVE-2026-155112",
+    "CVE-2026-155117"
+   ],
+   "cves_total": 10,
+   "texto_explotada": true,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [
+    "CVE-2026-146857",
+    "CVE-2026-146859",
+    "CVE-2026-146868",
+    "CVE-2026-146879",
+    "CVE-2026-146888",
+    "CVE-2026-152070",
+    "CVE-2026-152079",
+    "CVE-2026-155111",
+    "CVE-2026-155112",
+    "CVE-2026-155117"
+   ],
+   "explotada": true,
+   "critica": true,
+   "cvss_max": 9.9,
+   "epss_max": 0.0082,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -977,9 +1092,30 @@
     "CVE-2026-133146"
    ],
    "explotada": true,
-   "critica": false,
-   "cvss_max": 8.1,
+   "critica": true,
+   "cvss_max": 9.8,
    "epss_max": 0.0085,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "zdi",
+   "titulo": "ZDI-26-1285: Apache Pinot create Deserialization of Untrusted Data Remote Code Execution Vulnerability",
+   "enlace": "http://www.zerodayinitiative.com/advisories/ZDI-26-1285/",
+   "fecha": "2026-12-18T06:00Z",
+   "cves": [
+    "CVE-2026-138348"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": 8.8,
+   "epss_max": 0.0123,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -2221,6 +2357,27 @@
   },
   {
    "fuente": "cisa",
+   "titulo": "LPD-MAX LPD-503",
+   "enlace": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
+   "fecha": "2026-12-17T12:00Z",
+   "cves": [
+    "CVE-2026-123793"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0054,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "cisa",
    "titulo": "Oxford Instruments Imaris Viewer",
    "enlace": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
    "fecha": "2026-12-17T12:00Z",
@@ -2238,27 +2395,6 @@
    "critica": false,
    "cvss_max": null,
    "epss_max": 0.0019,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "cisa",
-   "titulo": "LPD-MAX LPD-503",
-   "enlace": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
-   "fecha": "2026-12-17T12:00Z",
-   "cves": [
-    "CVE-2026-123793"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0054,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -5806,52 +5942,6 @@
   },
   {
    "fuente": "cisa",
-   "titulo": "Siemens WIBU CodeMeter Runtime",
-   "enlace": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
-   "fecha": "2026-12-15T12:00Z",
-   "cves": [
-    "CVE-2026-81572",
-    "CVE-2026-81573",
-    "CVE-2026-81574",
-    "CVE-2026-81575",
-    "CVE-2026-81576"
-   ],
-   "cves_total": 5,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": true,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0036,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "cisa",
-   "titulo": "Mitsubishi Electric GX Works3",
-   "enlace": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-02",
-   "fecha": "2026-12-15T12:00Z",
-   "cves": [
-    "CVE-2026-128787"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0034,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "cisa",
    "titulo": "Siemens Polarion",
    "enlace": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
    "fecha": "2026-12-15T12:00Z",
@@ -5898,6 +5988,28 @@
   },
   {
    "fuente": "cisa",
+   "titulo": "Siemens SIMATIC S7-1500",
+   "enlace": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15",
+   "fecha": "2026-12-15T12:00Z",
+   "cves": [
+    "CVE-2026-136161",
+    "CVE-2026-136162"
+   ],
+   "cves_total": 2,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": true,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0096,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "cisa",
    "titulo": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
    "enlace": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
    "fecha": "2026-12-15T12:00Z",
@@ -5918,28 +6030,6 @@
    "critica": false,
    "cvss_max": null,
    "epss_max": 0.8556,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "cisa",
-   "titulo": "Siemens SIMATIC S7-1500",
-   "enlace": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15",
-   "fecha": "2026-12-15T12:00Z",
-   "cves": [
-    "CVE-2026-136161",
-    "CVE-2026-136162"
-   ],
-   "cves_total": 2,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": true,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0096,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -5988,11 +6078,11 @@
   },
   {
    "fuente": "cisa",
-   "titulo": "Siemens debsbom",
-   "enlace": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
+   "titulo": "Advance Care IP Nurse Call System",
+   "enlace": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01",
    "fecha": "2026-12-15T12:00Z",
    "cves": [
-    "CVE-2026-137897"
+    "CVE-2026-146700"
    ],
    "cves_total": 1,
    "texto_explotada": false,
@@ -6003,7 +6093,32 @@
    "explotada": false,
    "critica": false,
    "cvss_max": null,
-   "epss_max": 0.0019,
+   "epss_max": 0.0067,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "cisa",
+   "titulo": "Siemens WIBU CodeMeter Runtime",
+   "enlace": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
+   "fecha": "2026-12-15T12:00Z",
+   "cves": [
+    "CVE-2026-81572",
+    "CVE-2026-81573",
+    "CVE-2026-81574",
+    "CVE-2026-81575",
+    "CVE-2026-81576"
+   ],
+   "cves_total": 5,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": true,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0036,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -6025,49 +6140,6 @@
    "critica": false,
    "cvss_max": null,
    "epss_max": 0.0016,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "cisa",
-   "titulo": "Siemens Tecnomatix Plant Simulation",
-   "enlace": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
-   "fecha": "2026-12-15T12:00Z",
-   "cves": [
-    "CVE-2026-121004",
-    "CVE-2026-121005"
-   ],
-   "cves_total": 2,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0027,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "cisa",
-   "titulo": "Advance Care IP Nurse Call System",
-   "enlace": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01",
-   "fecha": "2026-12-15T12:00Z",
-   "cves": [
-    "CVE-2026-146700"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0067,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -6179,6 +6251,70 @@
    "critica": false,
    "cvss_max": null,
    "epss_max": 0.0043,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "cisa",
+   "titulo": "Siemens debsbom",
+   "enlace": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
+   "fecha": "2026-12-15T12:00Z",
+   "cves": [
+    "CVE-2026-137897"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0019,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "cisa",
+   "titulo": "Siemens Tecnomatix Plant Simulation",
+   "enlace": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
+   "fecha": "2026-12-15T12:00Z",
+   "cves": [
+    "CVE-2026-121004",
+    "CVE-2026-121005"
+   ],
+   "cves_total": 2,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0027,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "cisa",
+   "titulo": "Mitsubishi Electric GX Works3",
+   "enlace": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-02",
+   "fecha": "2026-12-15T12:00Z",
+   "cves": [
+    "CVE-2026-128787"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0034,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -6434,7 +6570,7 @@
    "kev": [],
    "explotada": false,
    "critica": false,
-   "cvss_max": null,
+   "cvss_max": 8.7,
    "epss_max": 0.007,
    "exploit_publico": false,
    "exploitdb": null
@@ -7701,90 +7837,6 @@
    "titulo": "DSA-6707-1 unbound - security update",
    "enlace": "https://lists.debian.org/debian-security-announce/2026/msg00630.html",
    "fecha": "2026-12-12T00:00Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "seguinfo",
-   "titulo": "#NemesIIS es terrible, parchea YA!",
-   "enlace": "http://blog.segu-info.com.ar/2026/12/nemesiis-es-terrible-parchea-ya.html",
-   "fecha": "2026-12-11T19:40Z",
-   "cves": [
-    "CVE-2026-142748",
-    "CVE-2026-105519",
-    "CVE-2026-145705"
-   ],
-   "cves_total": 3,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": true,
-   "sin_parche": false,
-   "kev": [
-    "CVE-2026-142748",
-    "CVE-2026-105519",
-    "CVE-2026-145705"
-   ],
-   "explotada": true,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.9981,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "ubuntu",
-   "titulo": "USN-9787-1: GCC vulnerability",
-   "enlace": "https://ubuntu.com/security/notices/USN-9787-1",
-   "fecha": "2026-12-11T17:54Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "bleeping",
-   "titulo": "Unpatched critical orjson Python library flaws allow code execution",
-   "enlace": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
-   "fecha": "2026-12-11T17:48Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": true,
-   "dia_cero": false,
-   "sin_parche": true,
-   "kev": [],
-   "explotada": false,
-   "critica": true,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "bleeping",
-   "titulo": "FL Studio tells users 'please update' to fix code execution flaw",
-   "enlace": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
-   "fecha": "2026-12-11T17:30Z",
    "cves": [],
    "cves_total": 0,
    "texto_explotada": false,
