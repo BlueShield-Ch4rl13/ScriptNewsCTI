@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-19 03:41",
+ "generado_utc": "2026-12-19 11:34",
  "ventana_dias": 7,
  "fuentes": {
   "nvd": "ok",
@@ -10,22 +10,22 @@
   "github_advisories": "ok"
  },
  "resumen": {
-  "cves": 4709,
-  "criticos": 446,
+  "cves": 4656,
+  "criticos": 447,
   "explotados": 15,
-  "urgentes": 102,
+  "urgentes": 103,
   "epss_10": 0,
-  "sin_puntuar": 346,
+  "sin_puntuar": 344,
   "por_prioridad": {
    "explotada": 15,
-   "urgente": 102,
-   "alta": 2456,
-   "media": 1566,
-   "baja": 570
+   "urgente": 103,
+   "alta": 2443,
+   "media": 1531,
+   "baja": 564
   },
-  "paquetes_maliciosos": 328,
+  "paquetes_maliciosos": 329,
   "exploit_publico": 0,
-  "poc_github": 58,
+  "poc_github": 57,
   "ransomware": 0,
   "dia_cero": 14
  },
@@ -355,7 +355,7 @@
    "exploitdb": null,
    "ransomware": false,
    "dia_cero": true,
-   "explotacion_ssvc": null,
+   "explotacion_ssvc": "active",
    "descripcion": "A vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. A successful exploit could allow the at…",
    "avisos": [
     {
@@ -385,7 +385,7 @@
    "exploitdb": null,
    "ransomware": false,
    "dia_cero": true,
-   "explotacion_ssvc": null,
+   "explotacion_ssvc": "active",
    "descripcion": "A vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with local access to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configurati…",
    "avisos": [
     {
@@ -415,7 +415,7 @@
    "exploitdb": null,
    "ransomware": false,
    "dia_cero": true,
-   "explotacion_ssvc": null,
+   "explotacion_ssvc": "active",
    "descripcion": "A vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. A successful exploit co…",
    "avisos": [
     {
@@ -3080,6 +3080,30 @@
    "avisos_total": 0
   },
   {
+   "cve": "CVE-2026-129697",
+   "publicado": "2026-12-18",
+   "prioridad": "urgente",
+   "cvss": 9.8,
+   "gravedad": "critical",
+   "epss": null,
+   "epss_percentil": null,
+   "kev": false,
+   "categoria": "otros",
+   "fabricante": "",
+   "cwe": [
+    "CWE-306"
+   ],
+   "estado_nvd": "Deferred",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "poc",
+   "descripcion": "Missing authentication for critical function vulnerability in Myddleware allows unauthenticated attackers with network access to create users with role ROLE_SUPER_ADMIN, thereby take over the Myddleware instance. This issue affects Myddleware: from 4.2.0 through 4.3.1.",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
    "cve": "CVE-2026-155219",
    "publicado": "2026-12-18",
    "prioridad": "alta",
@@ -4190,30 +4214,6 @@
    "avisos_total": 0
   },
   {
-   "cve": "CVE-2026-148824",
-   "publicado": "2026-12-12",
-   "prioridad": "alta",
-   "cvss": 8.1,
-   "gravedad": "high",
-   "epss": 0.01321,
-   "epss_percentil": 0.7238,
-   "kev": false,
-   "categoria": "web",
-   "fabricante": "WordPress (plugins)",
-   "cwe": [
-    "CWE-98"
-   ],
-   "estado_nvd": "Deferred",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "The AliNext – AliExpress Dropshipping Plugin for WooCommerce plugin for WordPress is vulnerable to Local File Inclusion in all versions up to, and including, 3.7.6 via the 'controller' parameter parameter. This makes it possible for unauthenticated attackers to include and execut…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
    "cve": "CVE-2025-12179",
    "publicado": "2026-12-15",
    "prioridad": "alta",
@@ -5297,30 +5297,6 @@
    "dia_cero": false,
    "explotacion_ssvc": "none",
    "descripcion": "Gooey through 1.0.8.2 contains an OS command injection vulnerability in the general() formatter in gooey/gui/formatters.py, which inserts unquoted values for arguments declared with nargs. Attackers can trick users into selecting or dropping files named with shell metacharacters …",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
-   "cve": "CVE-2026-149593",
-   "publicado": "2026-12-12",
-   "prioridad": "alta",
-   "cvss": 7.5,
-   "gravedad": "high",
-   "epss": 0.01054,
-   "epss_percentil": 0.66098,
-   "kev": false,
-   "categoria": "web",
-   "fabricante": "WordPress (plugins)",
-   "cwe": [
-    "CWE-98"
-   ],
-   "estado_nvd": "Deferred",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "The Location Weather – WordPress Weather Forecast, Air Quality & Weather Widget plugin for WordPress is vulnerable to Local File Inclusion in all versions up to, and including, 3.1.2 via the 'attributes[blockName]' parameter parameter. This makes it possible for authenticated att…",
    "avisos": [],
    "avisos_total": 0
   },
@@ -6497,30 +6473,6 @@
    "dia_cero": false,
    "explotacion_ssvc": "poc",
    "descripcion": "In Eclipse Grizzly AHC (Async HTTP Client, org.glassfish.grizzly:grizzly-http-client) versions before 5.0.1, when redirect following is enabled and a server redirects a request to a different origin (scheme, host, or port), the Grizzly provider sends the original request's Author…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
-   "cve": "CVE-2025-8387",
-   "publicado": "2026-12-12",
-   "prioridad": "alta",
-   "cvss": 9.8,
-   "gravedad": "critical",
-   "epss": 0.00954,
-   "epss_percentil": 0.63151,
-   "kev": false,
-   "categoria": "web",
-   "fabricante": "WordPress (plugins)",
-   "cwe": [
-    "CWE-434"
-   ],
-   "estado_nvd": "Deferred",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "The Zombify plugin for WordPress is vulnerable to arbitrary file uploads due to missing file type validation in the zf_createFileFromChunks function in all versions up to, and including, 1.7.5. This makes it possible for unauthenticated attackers to upload arbitrary files on the …",
    "avisos": [],
    "avisos_total": 0
   },
@@ -14954,6 +14906,54 @@
    "descripcion": "Uncontrolled Resource Consumption vulnerability in RTI Connext Professional (Routing Service) allows Sustained Client Engagement. This issue affects Connext Professional: from 7.7.0 before 7.7.0.2, from 7.3.1.1 before 7.3.1.8, from 6.1.2.29 before 6.1.*.",
    "avisos": [],
    "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-154857",
+   "publicado": "2026-12-17",
+   "prioridad": "alta",
+   "cvss": 8.2,
+   "gravedad": "high",
+   "epss": 0.00696,
+   "epss_percentil": 0.54789,
+   "kev": false,
+   "categoria": "otros",
+   "fabricante": "",
+   "cwe": [
+    "CWE-416"
+   ],
+   "estado_nvd": "Deferred",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "Axoflow AxoSyslog 4.7.1 through 4.30.x before 4.31.0 has a use-after-free read in the rename() rewrite rule. log_msg_rename_value() in lib/logmsg/logmsg.c takes a pointer to the old value inside the message payload and passes it to log_msg_set_value_with_type(). If storing the va…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-152644",
+   "publicado": "2026-12-15",
+   "prioridad": "alta",
+   "cvss": 7.1,
+   "gravedad": "high",
+   "epss": 0.00696,
+   "epss_percentil": 0.54788,
+   "kev": false,
+   "categoria": "otros",
+   "fabricante": "",
+   "cwe": [
+    "CWE-863"
+   ],
+   "estado_nvd": "Deferred",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "Contao 4.0.0 before 5.3.56, 5.4.0 before 5.7.19, and 6.0.0 before 6.0.9 contains an incorrect authorization vulnerability in the contao/core-bundle file source editor that allows back end users to access files outside their file mounts. Restricted users can exploit the DC_Folder …",
+   "avisos": [],
+   "avisos_total": 0
   }
  ],
  "cves_publicados": 600,
@@ -15104,13 +15104,24 @@
     "explotados": [],
     "explotados_total": 0
    },
-   "maliciosos": 53,
+   "maliciosos": 54,
    "maliciosos_mas": false,
    "avisos": 4,
    "avisos_mas": false,
    "criticos": 1,
    "altos": 2,
    "ejemplos_maliciosos": [
+    {
+     "ghsa": "GHSA-vj5r-6xwf-rqrm",
+     "cve": null,
+     "paquete": "rdxheal202",
+     "resumen": "Malicious code in rdxheal202 (PyPI)",
+     "gravedad": "critical",
+     "cvss": null,
+     "epss": null,
+     "corregido_en": null,
+     "publicado": "2026-12-19"
+    },
     {
      "ghsa": "GHSA-5g3g-m2qw-g892",
      "cve": null,
@@ -15149,17 +15160,6 @@
      "cve": null,
      "paquete": "pyhrev209",
      "resumen": "Malicious code in pyhrev209 (PyPI)",
-     "gravedad": "critical",
-     "cvss": null,
-     "epss": null,
-     "corregido_en": null,
-     "publicado": "2026-12-18"
-    },
-    {
-     "ghsa": "GHSA-p455-4vr2-7333",
-     "cve": null,
-     "paquete": "pyhrev206",
-     "resumen": "Malicious code in pyhrev206 (PyPI)",
      "gravedad": "critical",
      "cvss": null,
      "epss": null,
@@ -15684,9 +15684,9 @@
    "categoria": "web",
    "nombre": "Aplicaciones web y CMS",
    "estado": "explotacion_activa",
-   "cves": 1153,
-   "criticos": 59,
-   "altos": 331,
+   "cves": 1113,
+   "criticos": 58,
+   "altos": 318,
    "urgentes": 16,
    "epss_max": 0.0335,
    "fabricantes": [
@@ -15781,7 +15781,7 @@
    "categoria": "linux",
    "nombre": "Linux",
    "estado": "explotacion_activa",
-   "cves": 572,
+   "cves": 563,
    "criticos": 37,
    "altos": 149,
    "urgentes": 9,
@@ -16373,10 +16373,10 @@
    "categoria": "otros",
    "nombre": "Otros",
    "estado": "explotacion_activa",
-   "cves": 1491,
-   "criticos": 127,
+   "cves": 1484,
+   "criticos": 128,
    "altos": 582,
-   "urgentes": 43,
+   "urgentes": 44,
    "epss_max": 0.0465,
    "fabricantes": [
     "Eclipse",
@@ -16470,7 +16470,7 @@
    "categoria": "iot",
    "nombre": "Routers domésticos, IoT y cámaras",
    "estado": "riesgo_alto",
-   "cves": 75,
+   "cves": 76,
    "criticos": 26,
    "altos": 29,
    "urgentes": 22,
@@ -16579,8 +16579,8 @@
    "categoria": "oss",
    "nombre": "Librerías de código abierto",
    "estado": "riesgo_alto",
-   "cves": 44,
-   "criticos": 3,
+   "cves": 46,
+   "criticos": 4,
    "altos": 21,
    "urgentes": 1,
    "epss_max": 0.0109,
