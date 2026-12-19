@@ -223,7 +223,7 @@ python main.py
 ## 📊 Datos en vivo
 
 <!-- CTI:START -->
-**Última actualización:** 2026-12-19 20:59 UTC · **IOCs recolectados:** 1872 · **CVEs KEV recientes:** 49
+**Última actualización:** 2026-12-19 23:55 UTC · **IOCs recolectados:** 1881 · **CVEs KEV recientes:** 49
 
 ### Últimos IOCs (defangueados, máx. 25)
 
@@ -246,14 +246,14 @@ python main.py
 | 63 (media) | media | `178[.]69[.]158[.]23:23` | ip:port | Unknown malware | ThreatFox | 2026-12-19 16:27:58 UTC |
 | 63 (media) | media | `176[.]116[.]18[.]6:7777` | ip:port | Unknown malware | ThreatFox | 2026-12-19 16:27:21 UTC |
 | 62 (media) | media | `143[.]92[.]53[.]133:80` | ip:port | Unknown malware | ThreatFox | 2026-12-19 08:22:41 UTC |
+| 61 (media) | alta | `hxxp://196[.]251[.]102[.]210/3/x[.]sh` | url | Unknown Loader | ThreatFox | 2026-12-19 22:08:47 UTC |
 | 60 (media) | media | `34bbe64805e89583520290b59fcf4da02134b5c3789777abb4d80bd13e631cdc` | filehash-sha256 | Unknown malware | ThreatFox | 2026-12-19 20:35:17 UTC |
 | 60 (media) | media | `32b792707c2ccd7bc6ce62b2f44e001a3c6c090fc38296098b78a9b321a2ccab` | filehash-sha256 | Unknown malware | ThreatFox | 2026-12-19 16:18:33 UTC |
 | 60 (media) | media | `42375753ec5cf4ed6e392b1b5937ae5a7a171fef0cd28cce97f9be51c8cf5014` | filehash-sha256 | Unknown malware | ThreatFox | 2026-12-19 15:47:10 UTC |
 | 60 (media) | media | `206[.]206[.]78[.]31:8787` | ip:port | Unknown malware | ThreatFox | 2026-12-19 13:09:23 UTC |
 | 59 (media) | media | `27daa007a672c5635b838757f89b2ad73afd8dca45e3582dec05869589e7c36d` | filehash-sha256 | Unknown malware | ThreatFox | 2026-12-19 20:34:12 UTC |
 | 59 (media) | alta | `207[.]188[.]90[.]226:56705` | ip:port | Mirai | ThreatFox | 2026-12-19 07:20:22 UTC |
-| 58 (media) | media | `31[.]13[.]190[.]2:64177` | ip:port | Unknown malware | ThreatFox | 2026-12-19 18:51:26 UTC |
-| 58 (media) | media | `876064188db505376250b6c500cd4c93cd70d93b6a3755003d6a23653326a619` | filehash-sha256 | Unknown malware | ThreatFox | 2026-12-19 15:47:13 UTC |
+| 58 (media) | alta | `965f5dda5fceaf79b22f3201232a3f6465e62c4fd77bda32a73a8f415a3bc7f6` | filehash-sha256 | Unknown RAT | ThreatFox | 2026-12-19 22:08:48 UTC |
 
 ### CVEs explotados activamente (CISA KEV, últimos 14 días)
 
@@ -287,7 +287,7 @@ python main.py
 
 ### Avisos de seguridad de los últimos 7 días
 
-**343** avisos de 25/26 fuentes (fabricantes, CERT, exploits y noticias) · **64** de algo que ya se explota · **8** de día cero · **23** sin parche
+**343** avisos de 24/26 fuentes (fabricantes, CERT, exploits y noticias) · **64** de algo que ya se explota · **8** de día cero · **23** sin parche
 
 **Lo más citado:** CVE-2026-142748 (6 fuentes, KEV) · CVE-2026-145705 (6 fuentes, KEV) · CVE-2026-131524 (6 fuentes, KEV) · CVE-2026-105519 (4 fuentes, KEV) · CVE-2026-114938 (4 fuentes) · CVE-2026-127507 (3 fuentes) · CVE-2026-152654 (3 fuentes) · CVE-2026-154269 (3 fuentes, KEV)
 
@@ -305,8 +305,8 @@ python main.py
 | 2026-12-18 | SecurityWeek | [Second Anthropic-Found Drupal Flaw Comes Under Attack](https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/) | explotada |
 | 2026-12-18 | INCIBE-CERT | [Omisión de autenticación en Keycloak y Red Hat Single Sign-On](https://www.incibe.es/incibe-cert/alerta-temprana/avisos/omision-de-autenticacion-en-keycloak-y-red-hat-single-sign) | crítica |
 | 2026-12-18 | INCIBE-CERT · industrial | [Múltiples vulnerabilidades en productos de Siemens](https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-siemens-3) | explotada |
-| 2026-12-18 | INCIBE-CERT · industrial | [Múltiples vulnerabilidades en TPDIN-SC48-20 de Tycon Systems](https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-tpdin-sc48-20-de-tycon-systems) | crítica |
 | 2026-12-18 | BleepingComputer | [SonicWall warns of critical SMA1000 flaw targeted in attacks](https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/) | crítica |
+| 2026-12-18 | INCIBE-CERT · industrial | [Múltiples vulnerabilidades en TPDIN-SC48-20 de Tycon Systems](https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-tpdin-sc48-20-de-tycon-systems) | crítica |
 | 2026-12-18 | SecurityWeek | [Barracuda Warns of Third Exploited ESG Vulnerability Since November](https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/) | explotada, crítica |
 | 2026-12-18 | INCIBE-CERT | [Corrupción de memoria en Node.js](https://www.incibe.es/incibe-cert/alerta-temprana/avisos/corrupcion-de-memoria-en-nodejs) | crítica |
 | 2026-12-18 | INCIBE-CERT · industrial | [Múltiples vulnerabilidades en HG15 de Tenda Technology Co.](https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-hg15-de-tenda-technology-co) | crítica |

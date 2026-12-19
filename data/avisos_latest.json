@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-19 20:59",
+ "generado_utc": "2026-12-19 23:55",
  "ventana_dias": 7,
  "tipos": {
   "fabricante": "Fabricantes",
@@ -23,8 +23,9 @@
    "tipo": "cert",
    "idioma": "es",
    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/feed",
-   "estado": "ok",
-   "avisos": 10
+   "estado": "error",
+   "avisos": 10,
+   "detalle": "ConnectionError: HTTPSConnectionPool(host='www.incibe.es', port=443): Read timed out."
   },
   {
    "id": "cisa",
@@ -258,7 +259,7 @@
   "criticos": 65,
   "exploit_publico": 2,
   "cves_citados": 516,
-  "fuentes_ok": 25,
+  "fuentes_ok": 24,
   "fuentes_total": 26
  },
  "mas_citados": [
@@ -654,27 +655,6 @@
   },
   {
    "fuente": "paloalto",
-   "titulo": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
-   "enlace": "https://security.paloaltonetworks.com/CVE-2026-0339",
-   "fecha": "2026-12-19T00:20Z",
-   "cves": [
-    "CVE-2026-0339"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0025,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "paloalto",
    "titulo": "CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)",
    "enlace": "https://security.paloaltonetworks.com/CVE-2026-0332",
    "fecha": "2026-12-19T00:20Z",
@@ -712,6 +692,27 @@
    "critica": false,
    "cvss_max": null,
    "epss_max": 0.007,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "paloalto",
+   "titulo": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
+   "enlace": "https://security.paloaltonetworks.com/CVE-2026-0339",
+   "fecha": "2026-12-19T00:20Z",
+   "cves": [
+    "CVE-2026-0339"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0025,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -1765,6 +1766,25 @@
    "exploitdb": null
   },
   {
+   "fuente": "bleeping",
+   "titulo": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+   "enlace": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+   "fecha": "2026-12-18T09:16Z",
+   "cves": [],
+   "cves_total": 0,
+   "texto_explotada": false,
+   "texto_critica": true,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": true,
+   "cvss_max": null,
+   "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
    "fuente": "incibe_sci",
    "titulo": "Múltiples vulnerabilidades en TPDIN-SC48-20 de Tycon Systems",
    "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-tpdin-sc48-20-de-tycon-systems",
@@ -1787,25 +1807,6 @@
    "critica": true,
    "cvss_max": 9.9,
    "epss_max": 0.0099,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "bleeping",
-   "titulo": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
-   "enlace": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
-   "fecha": "2026-12-18T09:16Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": true,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": true,
-   "cvss_max": null,
-   "epss_max": null,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -1899,6 +1900,25 @@
    "exploitdb": null
   },
   {
+   "fuente": "securityweek",
+   "titulo": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
+   "enlace": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
+   "fecha": "2026-12-18T09:06Z",
+   "cves": [],
+   "cves_total": 0,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
    "fuente": "incibe_sci",
    "titulo": "Escritura fuera de límites en productos de Sprecher Automation",
    "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/escritura-fuera-de-limites-en-productos-de-sprecher-automation",
@@ -1938,25 +1958,6 @@
    "critica": true,
    "cvss_max": 9.3,
    "epss_max": 0.01,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "securityweek",
-   "titulo": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
-   "enlace": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
-   "fecha": "2026-12-18T09:06Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
    "exploit_publico": false,
    "exploitdb": null
   },
