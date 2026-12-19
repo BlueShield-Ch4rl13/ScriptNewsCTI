@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-18 21:41",
+ "generado_utc": "2026-12-19 03:43",
  "ventana_dias": 7,
  "tipos": {
   "fabricante": "Fabricantes",
@@ -14,8 +14,9 @@
    "tipo": "cert",
    "idioma": "es",
    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/feed",
-   "estado": "ok",
-   "avisos": 27
+   "estado": "error",
+   "avisos": 27,
+   "detalle": "ConnectionError: HTTPSConnectionPool(host='www.incibe.es', port=443): Read timed out."
   },
   {
    "id": "incibe_sci",
@@ -23,8 +24,9 @@
    "tipo": "cert",
    "idioma": "es",
    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/feed",
-   "estado": "ok",
-   "avisos": 10
+   "estado": "error",
+   "avisos": 10,
+   "detalle": "ConnectionError: HTTPSConnectionPool(host='www.incibe.es', port=443): Read timed out."
   },
   {
    "id": "cisa",
@@ -41,8 +43,9 @@
    "tipo": "cert",
    "idioma": "en",
    "url": "https://cert.europa.eu/publications/security-advisories-rss",
-   "estado": "ok",
-   "avisos": 2
+   "estado": "error",
+   "avisos": 2,
+   "detalle": "HTTPError: 502 Server Error: Bad Gateway for url: https://cert.europa.eu/publications/security-advisories-rss"
   },
   {
    "id": "cert_fr",
@@ -78,7 +81,7 @@
    "idioma": "en",
    "url": "https://api.msrc.microsoft.com/update-guide/rss",
    "estado": "ok",
-   "avisos": 59
+   "avisos": 60
   },
   {
    "id": "cisco",
@@ -105,7 +108,7 @@
    "idioma": "en",
    "url": "https://security.paloaltonetworks.com/rss.xml",
    "estado": "ok",
-   "avisos": 4
+   "avisos": 7
   },
   {
    "id": "ivanti",
@@ -159,7 +162,7 @@
    "idioma": "en",
    "url": "https://www.debian.org/security/dsa-long",
    "estado": "ok",
-   "avisos": 16
+   "avisos": 15
   },
   {
    "id": "zdi",
@@ -244,20 +247,20 @@
   }
  ],
  "resumen": {
-  "avisos": 340,
+  "avisos": 343,
   "por_tipo": {
-   "fabricante": 154,
+   "fabricante": 157,
    "noticia": 78,
    "cert": 90,
    "exploit": 18
   },
-  "explotados": 63,
+  "explotados": 62,
   "dia_cero": 8,
   "sin_parche": 23,
-  "criticos": 62,
+  "criticos": 65,
   "exploit_publico": 2,
-  "cves_citados": 521,
-  "fuentes_ok": 26,
+  "cves_citados": 516,
+  "fuentes_ok": 23,
   "fuentes_total": 26
  },
  "mas_citados": [
@@ -314,11 +317,10 @@
    "fuentes": [
     "incibe",
     "incibe_sci",
-    "msrc",
     "seguinfo",
     "siemens"
    ],
-   "avisos": 5,
+   "avisos": 4,
    "kev": true,
    "cvss": null,
    "epss": 0.9918,
@@ -428,6 +430,237 @@
  ],
  "avisos": [
   {
+   "fuente": "msrc",
+   "titulo": "Chromium CVE-2026-153233: Use after free in Canvas in Google Chrome",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153233",
+   "fecha": "2026-12-19T03:43Z",
+   "cves": [
+    "CVE-2026-153233"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0057,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "Chromium CVE-2026-153128: Use after free in SidePanel in Google Chrome",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153128",
+   "fecha": "2026-12-19T03:43Z",
+   "cves": [
+    "CVE-2026-153128"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0064,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "Chromium CVE-2026-153311: Information leak in Paint in Google Chrome",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153311",
+   "fecha": "2026-12-19T03:43Z",
+   "cves": [
+    "CVE-2026-153311"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0035,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "Chromium CVE-2026-147884: Out of bounds read in ANGLE in Google Chrome on on Windows",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147884",
+   "fecha": "2026-12-19T03:43Z",
+   "cves": [
+    "CVE-2026-147884"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0026,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "Chromium CVE-2026-147895: Use after free in Loader in Google Chrome",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147895",
+   "fecha": "2026-12-19T03:43Z",
+   "cves": [
+    "CVE-2026-147895"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0039,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "Chromium CVE-2026-147986: Information leak in Paint in Google Chrome",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147986",
+   "fecha": "2026-12-19T03:43Z",
+   "cves": [
+    "CVE-2026-147986"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0027,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "Chromium CVE-2026-148009: Incorrect authorization in Paint in Google Chrome",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148009",
+   "fecha": "2026-12-19T03:43Z",
+   "cves": [
+    "CVE-2026-148009"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0026,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "Chromium CVE-2026-148081: Incorrect authorization in Paint in Google Chrome",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148081",
+   "fecha": "2026-12-19T03:43Z",
+   "cves": [
+    "CVE-2026-148081"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0027,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "paloalto",
+   "titulo": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
+   "enlace": "https://security.paloaltonetworks.com/CVE-2026-0339",
+   "fecha": "2026-12-19T00:20Z",
+   "cves": [
+    "CVE-2026-0339"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0025,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "paloalto",
+   "titulo": "CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)",
+   "enlace": "https://security.paloaltonetworks.com/CVE-2026-0332",
+   "fecha": "2026-12-19T00:20Z",
+   "cves": [
+    "CVE-2026-0332"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0077,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "paloalto",
+   "titulo": "CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)",
+   "enlace": "https://security.paloaltonetworks.com/CVE-2026-0340",
+   "fecha": "2026-12-19T00:20Z",
+   "cves": [
+    "CVE-2026-0340"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.007,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
    "fuente": "chrome",
    "titulo": "Stable Channel Update for ChromeOS / ChromeOS Flex",
    "enlace": "http://chromereleases.googleblog.com/2026/12/stable-channel-update-for-chromeos_0949362430.html",
@@ -454,7 +687,7 @@
    "kev": [],
    "explotada": false,
    "critica": false,
-   "cvss_max": null,
+   "cvss_max": 8.3,
    "epss_max": 0.007,
    "exploit_publico": false,
    "exploitdb": null
@@ -498,6 +731,678 @@
    "critica": true,
    "cvss_max": 9.0,
    "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "Chromium CVE-2026-153200: Use after free in Ruby in Google Chrome",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153200",
+   "fecha": "2026-12-18T16:00Z",
+   "cves": [
+    "CVE-2026-153200"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0057,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "Chromium CVE-2026-153201: Incorrect authorization in Core in Google Chrome",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153201",
+   "fecha": "2026-12-18T16:00Z",
+   "cves": [
+    "CVE-2026-153201"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0021,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "Chromium CVE-2026-153202: Use after free in DOM in Google Chrome",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153202",
+   "fecha": "2026-12-18T16:00Z",
+   "cves": [
+    "CVE-2026-153202"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0057,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "Chromium CVE-2026-153096: Type confusion in V8 in Google Chrome",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153096",
+   "fecha": "2026-12-18T16:00Z",
+   "cves": [
+    "CVE-2026-153096"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0069,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "Chromium CVE-2026-153097: Use after free in UI in Google Chrome",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153097",
+   "fecha": "2026-12-18T16:00Z",
+   "cves": [
+    "CVE-2026-153097"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": 8.3,
+   "epss_max": 0.007,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "Chromium CVE-2026-153203: Use after free in Loader in Google Chrome",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153203",
+   "fecha": "2026-12-18T16:00Z",
+   "cves": [
+    "CVE-2026-153203"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0033,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "Chromium CVE-2026-153204: Use after free in Geometry in Google Chrome",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153204",
+   "fecha": "2026-12-18T16:00Z",
+   "cves": [
+    "CVE-2026-153204"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0033,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "Chromium CVE-2026-153205: Incorrect authorization in Workers in Google Chrome",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153205",
+   "fecha": "2026-12-18T16:00Z",
+   "cves": [
+    "CVE-2026-153205"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0024,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "Chromium CVE-2026-153206: Incorrect authorization in FileSystem in Google Chrome",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153206",
+   "fecha": "2026-12-18T16:00Z",
+   "cves": [
+    "CVE-2026-153206"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0057,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "Chromium CVE-2026-153208: Use after free in Fullscreen in Google Chrome",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153208",
+   "fecha": "2026-12-18T16:00Z",
+   "cves": [
+    "CVE-2026-153208"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0059,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "Chromium CVE-2026-153209: Missing authorization in MediaCapture in Google Chrome",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153209",
+   "fecha": "2026-12-18T16:00Z",
+   "cves": [
+    "CVE-2026-153209"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0019,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "Chromium CVE-2026-153210: Incorrect authorization in Canvas in Google Chrome",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153210",
+   "fecha": "2026-12-18T16:00Z",
+   "cves": [
+    "CVE-2026-153210"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0021,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "Chromium CVE-2026-153211: Use after free in ViewTransitions in Google Chrome",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153211",
+   "fecha": "2026-12-18T16:00Z",
+   "cves": [
+    "CVE-2026-153211"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0057,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "Chromium CVE-2026-153212: Uninitialized resource in ServiceWorker in Google Chrome",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153212",
+   "fecha": "2026-12-18T16:00Z",
+   "cves": [
+    "CVE-2026-153212"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0024,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "Chromium CVE-2026-153213: Improper initialization in Simple in Google Chrome",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153213",
+   "fecha": "2026-12-18T16:00Z",
+   "cves": [
+    "CVE-2026-153213"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0025,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "Chromium CVE-2026-153214: Incorrect authorization in Bindings in Google Chrome",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153214",
+   "fecha": "2026-12-18T16:00Z",
+   "cves": [
+    "CVE-2026-153214"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0024,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "Chromium CVE-2026-153215: Use after free in Grid in Google Chrome",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153215",
+   "fecha": "2026-12-18T16:00Z",
+   "cves": [
+    "CVE-2026-153215"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0057,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "Chromium CVE-2026-153216: Use after free in Web Authentication (Passkeys & Security Keys) in Google Chrome",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153216",
+   "fecha": "2026-12-18T16:00Z",
+   "cves": [
+    "CVE-2026-153216"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": true,
+   "cvss_max": 9.6,
+   "epss_max": 0.0071,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "Chromium CVE-2026-153217: Use after free in DOMStorage in Google Chrome",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153217",
+   "fecha": "2026-12-18T16:00Z",
+   "cves": [
+    "CVE-2026-153217"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0033,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "Chromium CVE-2026-153218: Non-equivalent data transformation in WebSQL in Google Chrome",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153218",
+   "fecha": "2026-12-18T16:00Z",
+   "cves": [
+    "CVE-2026-153218"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0036,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "Chromium CVE-2026-153219: Use after free in Frames in Google Chrome",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153219",
+   "fecha": "2026-12-18T16:00Z",
+   "cves": [
+    "CVE-2026-153219"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0033,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "Chromium CVE-2026-153220: Use after free in TabStrip in Google Chrome",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153220",
+   "fecha": "2026-12-18T16:00Z",
+   "cves": [
+    "CVE-2026-153220"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0064,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "Chromium CVE-2026-153221: Use after free in Translate in Google Chrome on on Android",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153221",
+   "fecha": "2026-12-18T16:00Z",
+   "cves": [
+    "CVE-2026-153221"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0064,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "Chromium CVE-2026-153222: Type confusion in Workers in Google Chrome",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153222",
+   "fecha": "2026-12-18T16:00Z",
+   "cves": [
+    "CVE-2026-153222"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0036,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "Chromium CVE-2026-153223: Missing authorization in PDF in Google Chrome",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153223",
+   "fecha": "2026-12-18T16:00Z",
+   "cves": [
+    "CVE-2026-153223"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0021,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "Chromium CVE-2026-153224: Race condition in Turbolev in Google Chrome",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153224",
+   "fecha": "2026-12-18T16:00Z",
+   "cves": [
+    "CVE-2026-153224"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0042,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "Chromium CVE-2026-153225: Use after free in Media in Google Chrome",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153225",
+   "fecha": "2026-12-18T16:00Z",
+   "cves": [
+    "CVE-2026-153225"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0064,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "Chromium CVE-2026-153228: Use after free in Safebrowsing in Google Chrome",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153228",
+   "fecha": "2026-12-18T16:00Z",
+   "cves": [
+    "CVE-2026-153228"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0064,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "Chromium CVE-2026-153229: Use after free in WebGL in Google Chrome",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153229",
+   "fecha": "2026-12-18T16:00Z",
+   "cves": [
+    "CVE-2026-153229"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0064,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "Chromium CVE-2026-153230: Use after free in Blink in Google Chrome",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153230",
+   "fecha": "2026-12-18T16:00Z",
+   "cves": [
+    "CVE-2026-153230"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0057,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "Chromium CVE-2026-153231: Type confusion in XML in Google Chrome",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153231",
+   "fecha": "2026-12-18T16:00Z",
+   "cves": [
+    "CVE-2026-153231"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0024,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "Chromium CVE-2026-153232: Buffer overflow in Tint in Google Chrome",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153232",
+   "fecha": "2026-12-18T16:00Z",
+   "cves": [
+    "CVE-2026-153232"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": true,
+   "cvss_max": 9.6,
+   "epss_max": 0.007,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -805,6 +1710,25 @@
    "exploitdb": null
   },
   {
+   "fuente": "bleeping",
+   "titulo": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+   "enlace": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+   "fecha": "2026-12-18T09:16Z",
+   "cves": [],
+   "cves_total": 0,
+   "texto_explotada": false,
+   "texto_critica": true,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": true,
+   "cvss_max": null,
+   "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
    "fuente": "incibe_sci",
    "titulo": "Múltiples vulnerabilidades en TPDIN-SC48-20 de Tycon Systems",
    "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-tpdin-sc48-20-de-tycon-systems",
@@ -827,25 +1751,6 @@
    "critica": true,
    "cvss_max": 9.9,
    "epss_max": 0.0078,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "bleeping",
-   "titulo": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
-   "enlace": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
-   "fecha": "2026-12-18T09:16Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": true,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": true,
-   "cvss_max": null,
-   "epss_max": null,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -888,6 +1793,25 @@
    "texto_critica": false,
    "dia_cero": false,
    "sin_parche": true,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "securityweek",
+   "titulo": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
+   "enlace": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
+   "fecha": "2026-12-18T09:06Z",
+   "cves": [],
+   "cves_total": 0,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
    "kev": [],
    "explotada": false,
    "critica": false,
@@ -978,25 +1902,6 @@
    "critica": false,
    "cvss_max": null,
    "epss_max": 0.0065,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "securityweek",
-   "titulo": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
-   "enlace": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
-   "fecha": "2026-12-18T09:06Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -1506,8 +2411,8 @@
    "sin_parche": false,
    "kev": [],
    "explotada": false,
-   "critica": false,
-   "cvss_max": null,
+   "critica": true,
+   "cvss_max": 9.6,
    "epss_max": 0.007,
    "exploit_publico": false,
    "exploitdb": null
@@ -3750,6 +4655,56 @@
    "exploitdb": null
   },
   {
+   "fuente": "cisco",
+   "titulo": "Cisco Advance Notification for Publication of December 16, 2026, Security Advisories",
+   "enlace": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-notice-j8koP0jH?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Advance%20Notification%20for%20Publication%20of%20December%2016,%202026,%20Security%20Advisories%26vs_k=1",
+   "fecha": "2026-12-16T16:00Z",
+   "cves": [
+    "CVE-2026-131524",
+    "CVE-2026-131525",
+    "CVE-2026-131526",
+    "CVE-2026-131527",
+    "CVE-2026-131529"
+   ],
+   "cves_total": 5,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [
+    "CVE-2026-131524"
+   ],
+   "explotada": true,
+   "critica": true,
+   "cvss_max": 10.0,
+   "epss_max": 0.0985,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "cisco",
+   "titulo": "Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software VPN Web Server Remote Code Execution Vulnerability",
+   "enlace": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Secure%20Firewall%20Adaptive%20Security%20Appliance%20and%20Secure%20Firewall%20Threat%20Defense%20Software%20VPN%20Web%20Server%20Remote%20Code%20Execution%20Vulnerability%26vs_k=1",
+   "fecha": "2026-12-16T16:00Z",
+   "cves": [
+    "CVE-2026-131524"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [
+    "CVE-2026-131524"
+   ],
+   "explotada": true,
+   "critica": true,
+   "cvss_max": 10.0,
+   "epss_max": 0.0985,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
    "fuente": "msrc",
    "titulo": "Chromium CVE-2026-134401: Improper input validation",
    "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134401",
@@ -3809,56 +4764,6 @@
    "critica": false,
    "cvss_max": null,
    "epss_max": 0.0092,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "cisco",
-   "titulo": "Cisco Advance Notification for Publication of December 16, 2026, Security Advisories",
-   "enlace": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-notice-j8koP0jH?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Advance%20Notification%20for%20Publication%20of%20December%2016,%202026,%20Security%20Advisories%26vs_k=1",
-   "fecha": "2026-12-16T16:00Z",
-   "cves": [
-    "CVE-2026-131524",
-    "CVE-2026-131525",
-    "CVE-2026-131526",
-    "CVE-2026-131527",
-    "CVE-2026-131529"
-   ],
-   "cves_total": 5,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [
-    "CVE-2026-131524"
-   ],
-   "explotada": true,
-   "critica": true,
-   "cvss_max": 10.0,
-   "epss_max": 0.0985,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "cisco",
-   "titulo": "Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software VPN Web Server Remote Code Execution Vulnerability",
-   "enlace": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Secure%20Firewall%20Adaptive%20Security%20Appliance%20and%20Secure%20Firewall%20Threat%20Defense%20Software%20VPN%20Web%20Server%20Remote%20Code%20Execution%20Vulnerability%26vs_k=1",
-   "fecha": "2026-12-16T16:00Z",
-   "cves": [
-    "CVE-2026-131524"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [
-    "CVE-2026-131524"
-   ],
-   "explotada": true,
-   "critica": true,
-   "cvss_max": 10.0,
-   "epss_max": 0.0985,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -4629,405 +5534,6 @@
    "exploitdb": null
   },
   {
-   "fuente": "msrc",
-   "titulo": "Chromium CVE-2026-148062: Missing authorization",
-   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148062",
-   "fecha": "2026-12-16T05:39Z",
-   "cves": [
-    "CVE-2026-148062"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0022,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "msrc",
-   "titulo": "Chromium CVE-2026-148052: Use after free",
-   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148052",
-   "fecha": "2026-12-16T05:39Z",
-   "cves": [
-    "CVE-2026-148052"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0042,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "msrc",
-   "titulo": "Chromium CVE-2026-148026: Incorrect authorization",
-   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148026",
-   "fecha": "2026-12-16T05:38Z",
-   "cves": [
-    "CVE-2026-148026"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0026,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "msrc",
-   "titulo": "Chromium CVE-2026-148024: Security issue",
-   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148024",
-   "fecha": "2026-12-16T05:38Z",
-   "cves": [
-    "CVE-2026-148024"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0048,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "msrc",
-   "titulo": "Chromium CVE-2026-147984: Out of bounds read",
-   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147984",
-   "fecha": "2026-12-16T05:37Z",
-   "cves": [
-    "CVE-2026-147984"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0044,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "msrc",
-   "titulo": "Chromium CVE-2026-147966: Use after free",
-   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147966",
-   "fecha": "2026-12-16T05:37Z",
-   "cves": [
-    "CVE-2026-147966"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0041,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "msrc",
-   "titulo": "Chromium CVE-2026-147931: Buffer overflow",
-   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147931",
-   "fecha": "2026-12-16T05:37Z",
-   "cves": [
-    "CVE-2026-147931"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0044,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "msrc",
-   "titulo": "Chromium CVE-2026-147930: Missing authorization",
-   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147930",
-   "fecha": "2026-12-16T05:37Z",
-   "cves": [
-    "CVE-2026-147930"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0023,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "msrc",
-   "titulo": "Chromium CVE-2026-147903: Use of released resource",
-   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147903",
-   "fecha": "2026-12-16T05:37Z",
-   "cves": [
-    "CVE-2026-147903"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0027,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "msrc",
-   "titulo": "Chromium CVE-2026-147890: Use after free",
-   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147890",
-   "fecha": "2026-12-16T05:37Z",
-   "cves": [
-    "CVE-2026-147890"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.008,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "msrc",
-   "titulo": "Chromium CVE-2026-141875: Use after free",
-   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141875",
-   "fecha": "2026-12-16T05:35Z",
-   "cves": [
-    "CVE-2026-141875"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0042,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "msrc",
-   "titulo": "Chromium CVE-2026-141830: Use after free",
-   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141830",
-   "fecha": "2026-12-16T05:35Z",
-   "cves": [
-    "CVE-2026-141830"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0082,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "msrc",
-   "titulo": "Chromium CVE-2026-141770: Concurrent execution using shared resource with improper synchronization",
-   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141770",
-   "fecha": "2026-12-16T05:35Z",
-   "cves": [
-    "CVE-2026-141770"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0049,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "msrc",
-   "titulo": "Chromium CVE-2026-141765: Use after free",
-   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141765",
-   "fecha": "2026-12-16T05:35Z",
-   "cves": [
-    "CVE-2026-141765"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0073,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "msrc",
-   "titulo": "Chromium CVE-2026-141752: Use after free",
-   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141752",
-   "fecha": "2026-12-16T05:35Z",
-   "cves": [
-    "CVE-2026-141752"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0038,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "msrc",
-   "titulo": "Chromium CVE-2026-141724: Use after free",
-   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141724",
-   "fecha": "2026-12-16T05:35Z",
-   "cves": [
-    "CVE-2026-141724"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0041,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "msrc",
-   "titulo": "Chromium CVE-2026-141717: Use after free",
-   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141717",
-   "fecha": "2026-12-16T05:34Z",
-   "cves": [
-    "CVE-2026-141717"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0044,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "msrc",
-   "titulo": "Chromium CVE-2026-141685: Use after free",
-   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141685",
-   "fecha": "2026-12-16T05:34Z",
-   "cves": [
-    "CVE-2026-141685"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0082,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "msrc",
-   "titulo": "Chromium CVE-2026-141683: Use after free",
-   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141683",
-   "fecha": "2026-12-16T05:34Z",
-   "cves": [
-    "CVE-2026-141683"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0042,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
    "fuente": "ubuntu",
    "titulo": "USN-9813-1: uriparser vulnerability",
    "enlace": "https://ubuntu.com/security/notices/USN-9813-1",
@@ -5425,384 +5931,6 @@
    "critica": false,
    "cvss_max": null,
    "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "msrc",
-   "titulo": "CVE-2026-142720 Windows Workstation Service Security Feature Bypass Vulnerability",
-   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142720",
-   "fecha": "2026-12-15T16:00Z",
-   "cves": [
-    "CVE-2026-142720"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0025,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "msrc",
-   "titulo": "Chromium CVE-2026-147965: Out of bounds write in Tint in Google Chrome on on Windows",
-   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147965",
-   "fecha": "2026-12-15T16:00Z",
-   "cves": [
-    "CVE-2026-147965"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0044,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "msrc",
-   "titulo": "Chromium CVE-2026-147917: Confused deputy in Network in Google Chrome",
-   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147917",
-   "fecha": "2026-12-15T16:00Z",
-   "cves": [
-    "CVE-2026-147917"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0047,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "msrc",
-   "titulo": "Chromium CVE-2026-147852: Improper input validation in FileSystem in Google Chrome",
-   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147852",
-   "fecha": "2026-12-15T16:00Z",
-   "cves": [
-    "CVE-2026-147852"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0047,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "msrc",
-   "titulo": "Chromium CVE-2026-147988: Security issue in Desktop in Google Chrome",
-   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147988",
-   "fecha": "2026-12-15T16:00Z",
-   "cves": [
-    "CVE-2026-147988"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.003,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "msrc",
-   "titulo": "Chromium CVE-2026-147918: UI misrepresentation in Browser in Google Chrome",
-   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147918",
-   "fecha": "2026-12-15T16:00Z",
-   "cves": [
-    "CVE-2026-147918"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0028,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "msrc",
-   "titulo": "Chromium CVE-2026-147990: Missing authorization in Enterprise in Google Chrome",
-   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147990",
-   "fecha": "2026-12-15T16:00Z",
-   "cves": [
-    "CVE-2026-147990"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0045,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "msrc",
-   "titulo": "Chromium CVE-2026-147853: Incorrect authorization in Paint in Google Chrome",
-   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147853",
-   "fecha": "2026-12-15T16:00Z",
-   "cves": [
-    "CVE-2026-147853"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0025,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "msrc",
-   "titulo": "Chromium CVE-2026-148060: Type confusion in V8 in Google Chrome",
-   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148060",
-   "fecha": "2026-12-15T16:00Z",
-   "cves": [
-    "CVE-2026-148060"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0073,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "msrc",
-   "titulo": "Chromium CVE-2026-147991: Improper input validation in Sync in Google Chrome",
-   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147991",
-   "fecha": "2026-12-15T16:00Z",
-   "cves": [
-    "CVE-2026-147991"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0053,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "msrc",
-   "titulo": "Chromium CVE-2026-147919: Improper input validation in Save to Drive in Google Chrome",
-   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147919",
-   "fecha": "2026-12-15T16:00Z",
-   "cves": [
-    "CVE-2026-147919"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0028,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "msrc",
-   "titulo": "Chromium CVE-2026-147854: Improper input validation in Navigation in Google Chrome",
-   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147854",
-   "fecha": "2026-12-15T16:00Z",
-   "cves": [
-    "CVE-2026-147854"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0033,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "msrc",
-   "titulo": "Chromium CVE-2026-148061: Improper authorization in Workers in Google Chrome",
-   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148061",
-   "fecha": "2026-12-15T16:00Z",
-   "cves": [
-    "CVE-2026-148061"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0031,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "msrc",
-   "titulo": "Chromium CVE-2026-147993: Missing authorization in Web Authentication (Passkeys & Security Keys) in Google Chrome",
-   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147993",
-   "fecha": "2026-12-15T16:00Z",
-   "cves": [
-    "CVE-2026-147993"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.003,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "msrc",
-   "titulo": "Chromium CVE-2026-147921: Use after free in Autofill in Google Chrome",
-   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147921",
-   "fecha": "2026-12-15T16:00Z",
-   "cves": [
-    "CVE-2026-147921"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0046,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "msrc",
-   "titulo": "Chromium CVE-2026-147855: Use after free in Ozone in Google Chrome",
-   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147855",
-   "fecha": "2026-12-15T16:00Z",
-   "cves": [
-    "CVE-2026-147855"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0041,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "msrc",
-   "titulo": "Chromium CVE-2026-147994: Incorrect authorization in Modularization in Google Chrome",
-   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147994",
-   "fecha": "2026-12-15T16:00Z",
-   "cves": [
-    "CVE-2026-147994"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0031,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "msrc",
-   "titulo": "Chromium CVE-2026-147995: Use after free in PDFium in Google Chrome",
-   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147995",
-   "fecha": "2026-12-15T16:00Z",
-   "cves": [
-    "CVE-2026-147995"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0048,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -6503,7 +6631,7 @@
    "kev": [],
    "explotada": false,
    "critica": false,
-   "cvss_max": null,
+   "cvss_max": 8.7,
    "epss_max": 0.007,
    "exploit_publico": false,
    "exploitdb": null
@@ -6935,50 +7063,6 @@
    "critica": false,
    "cvss_max": null,
    "epss_max": 0.9981,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "msrc",
-   "titulo": "CVE-2026-105519 Microsoft Internet Information Services Remote Code Execution Vulnerability",
-   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519",
-   "fecha": "2026-12-14T16:00Z",
-   "cves": [
-    "CVE-2026-105519"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [
-    "CVE-2026-105519"
-   ],
-   "explotada": true,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.9918,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "msrc",
-   "titulo": "CVE-2026-130134 Microsoft Office Visio Remote Code Execution Vulnerability",
-   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130134",
-   "fecha": "2026-12-14T16:00Z",
-   "cves": [
-    "CVE-2026-130134"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0104,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -7818,25 +7902,6 @@
    "titulo": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
    "enlace": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
    "fecha": "2026-12-12T09:44Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "debian",
-   "titulo": "DSA-6707-1 unbound - security update",
-   "enlace": "https://lists.debian.org/debian-security-announce/2026/msg00630.html",
-   "fecha": "2026-12-12T00:00Z",
    "cves": [],
    "cves_total": 0,
    "texto_explotada": false,
