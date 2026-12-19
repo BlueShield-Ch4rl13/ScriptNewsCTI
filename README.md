@@ -223,37 +223,37 @@ python main.py
 ## 📊 Datos en vivo
 
 <!-- CTI:START -->
-**Última actualización:** 2026-12-19 16:36 UTC · **IOCs recolectados:** 2111 · **CVEs KEV recientes:** 49
+**Última actualización:** 2026-12-19 20:59 UTC · **IOCs recolectados:** 1872 · **CVEs KEV recientes:** 49
 
 ### Últimos IOCs (defangueados, máx. 25)
 
 | Score | Gravedad | IOC | Tipo | Amenaza | Fuente | Visto |
 |---|---|---|---|---|---|---|
-| 77 (alta) | alta | `45[.]198[.]224[.]76:1875` | ip:port | Mirai | ThreatFox | 2026-12-18 16:45:43 UTC |
-| 76 (alta) | alta | `45[.]198[.]224[.]75:3778` | ip:port | Mirai | ThreatFox | 2026-12-19 15:45:03 UTC |
+| 76 (alta) | alta | `45[.]198[.]224[.]75:3778` | ip:port | Mirai | ThreatFox | 2026-12-19 16:26:32 UTC |
 | 75 (alta) | media | `91[.]92[.]33[.]46:9091` | ip:port | Unknown malware | ThreatFox | 2026-12-19 08:38:22 UTC |
 | 75 (alta) | alta | `2[.]26[.]145[.]136:57899` | ip:port | Mirai | ThreatFox | 2026-12-19 07:19:48 UTC |
-| 75 (alta) | media | `47[.]243[.]29[.]3:4444` | ip:port | Meterpreter | ThreatFox | 2026-12-18 19:50:04 UTC |
-| 75 (alta) | alta | `94[.]183[.]208[.]26:80` | ip:port | Unknown Loader | ThreatFox | 2026-12-18 19:49:56 UTC |
-| 74 (alta) | alta | `173[.]249[.]52[.]247:8899` | ip:port | Unknown Stealer | ThreatFox | 2026-12-19 13:09:59 UTC |
-| 71 (alta) | alta | `102[.]135[.]110[.]39:8443` | ip:port | Mirai | ThreatFox | 2026-12-19 15:12:04 UTC |
+| 74 (alta) | alta | `173[.]249[.]52[.]247:8899` | ip:port | Unknown Stealer | ThreatFox | 2026-12-19 16:26:49 UTC |
+| 71 (alta) | alta | `64[.]118[.]145[.]54:8080` | ip:port | Mirai | ThreatFox | 2026-12-19 19:46:17 UTC |
+| 71 (alta) | media | `196[.]251[.]102[.]78:69` | ip:port | Unknown malware | ThreatFox | 2026-12-19 19:30:58 UTC |
+| 71 (alta) | alta | `64[.]89[.]163[.]224:38491` | ip:port | Mirai | ThreatFox | 2026-12-19 18:51:26 UTC |
+| 71 (alta) | media | `101[.]32[.]216[.]220:80` | ip:port | Unknown malware | ThreatFox | 2026-12-19 18:07:36 UTC |
+| 71 (alta) | alta | `102[.]135[.]110[.]39:8443` | ip:port | Mirai | ThreatFox | 2026-12-19 16:26:37 UTC |
 | 71 (alta) | alta | `64[.]89[.]163[.]223:443` | ip:port | Unknown Loader | ThreatFox | 2026-12-19 02:20:49 UTC |
 | 71 (alta) | media | `185[.]218[.]86[.]14:8787` | ip:port | Unknown malware | ThreatFox | 2026-12-19 00:05:12 UTC |
-| 71 (alta) | media | `95[.]214[.]181[.]143:443` | ip:port | Unknown malware | ThreatFox | 2026-12-18 20:20:05 UTC |
-| 68 (media) | media | `93[.]152[.]206[.]254:4782` | ip:port | Unknown malware | ThreatFox | 2026-12-19 15:45:01 UTC |
-| 68 (media) | alta | `64[.]118[.]145[.]54:80` | ip:port | Mirai | ThreatFox | 2026-12-19 13:44:07 UTC |
+| 68 (media) | media | `93[.]152[.]206[.]254:4782` | ip:port | Unknown malware | ThreatFox | 2026-12-19 16:26:33 UTC |
 | 68 (media) | alta | `190[.]115[.]80[.]35:54369` | ip:port | Mirai | ThreatFox | 2026-12-19 07:19:46 UTC |
-| 64 (media) | media | `802d0178d4577b71094561bf590cb682c0fb4fcb8d5797e6ad4c2ade4f23edb9` | filehash-sha256 | EtherRAT | ThreatFox, OTX | 2026-12-19 04:35:26 UTC |
-| 64 (media) | media | `de2282e3aa44d3876c1c242c98428bfb8c6c99d2143712afb2104621a8de1728` | filehash-sha256 | EtherRAT | ThreatFox, OTX | 2026-12-19 04:35:26 UTC |
 | 64 (media) | media | `173[.]249[.]44[.]222:7777` | ip:port | Unknown malware | ThreatFox | 2026-12-19 02:26:19 UTC |
-| 63 (media) | media | `178[.]69[.]158[.]23:23` | ip:port | Unknown malware | ThreatFox | 2026-12-19 10:31:34 UTC |
-| 63 (media) | media | `176[.]116[.]18[.]6:7777` | ip:port | Unknown malware | ThreatFox | 2026-12-19 09:22:42 UTC |
+| 63 (media) | media | `178[.]69[.]158[.]23:23` | ip:port | Unknown malware | ThreatFox | 2026-12-19 16:27:58 UTC |
+| 63 (media) | media | `176[.]116[.]18[.]6:7777` | ip:port | Unknown malware | ThreatFox | 2026-12-19 16:27:21 UTC |
 | 62 (media) | media | `143[.]92[.]53[.]133:80` | ip:port | Unknown malware | ThreatFox | 2026-12-19 08:22:41 UTC |
-| 62 (media) | media | `plexmex1bcd[.]tech` | domain | EtherRAT | ThreatFox, OTX | 2026-12-19 04:34:36 UTC |
-| 61 (media) | media | `68[.]164[.]5[.]179` | ipv4 | EtherRAT | ThreatFox, OTX | 2026-12-19 04:35:09 UTC |
+| 60 (media) | media | `34bbe64805e89583520290b59fcf4da02134b5c3789777abb4d80bd13e631cdc` | filehash-sha256 | Unknown malware | ThreatFox | 2026-12-19 20:35:17 UTC |
 | 60 (media) | media | `32b792707c2ccd7bc6ce62b2f44e001a3c6c090fc38296098b78a9b321a2ccab` | filehash-sha256 | Unknown malware | ThreatFox | 2026-12-19 16:18:33 UTC |
 | 60 (media) | media | `42375753ec5cf4ed6e392b1b5937ae5a7a171fef0cd28cce97f9be51c8cf5014` | filehash-sha256 | Unknown malware | ThreatFox | 2026-12-19 15:47:10 UTC |
 | 60 (media) | media | `206[.]206[.]78[.]31:8787` | ip:port | Unknown malware | ThreatFox | 2026-12-19 13:09:23 UTC |
+| 59 (media) | media | `27daa007a672c5635b838757f89b2ad73afd8dca45e3582dec05869589e7c36d` | filehash-sha256 | Unknown malware | ThreatFox | 2026-12-19 20:34:12 UTC |
+| 59 (media) | alta | `207[.]188[.]90[.]226:56705` | ip:port | Mirai | ThreatFox | 2026-12-19 07:20:22 UTC |
+| 58 (media) | media | `31[.]13[.]190[.]2:64177` | ip:port | Unknown malware | ThreatFox | 2026-12-19 18:51:26 UTC |
+| 58 (media) | media | `876064188db505376250b6c500cd4c93cd70d93b6a3755003d6a23653326a619` | filehash-sha256 | Unknown malware | ThreatFox | 2026-12-19 15:47:13 UTC |
 
 ### CVEs explotados activamente (CISA KEV, últimos 14 días)
 
@@ -321,7 +321,7 @@ python main.py
 
 ### Vulnerabilidades de los últimos 7 días
 
-**4641** CVE publicados · **15** ya explotados · **147** urgentes · **447** con CVSS ≥ 9 · **353** paquetes maliciosos en los registros · **0** con exploit en Exploit-DB · **14** explotados desde el primer día
+**4558** CVE publicados · **15** ya explotados · **144** urgentes · **435** con CVSS ≥ 9 · **356** paquetes maliciosos en los registros · **0** con exploit en Exploit-DB · **14** explotados desde el primer día
 
 Prioridad: *explotada* (CISA KEV o SSVC «active») > *urgente* (EPSS ≥ 10 %, o CVSS ≥ 9 con EPSS ≥ 1 % o prueba de concepto) > *alta* (CVSS ≥ 7, percentil EPSS ≥ 90 o PoC). Un exploit de Exploit-DB cuenta como prueba de concepto.
 
@@ -357,8 +357,8 @@ Prioridad: *explotada* (CISA KEV o SSVC «active») > *urgente* (EPSS ≥ 10 %, 
 
 | Lenguaje | Estado | Paquetes maliciosos | Avisos críticos / altos |
 |---|---|---|---|
-| JavaScript / TypeScript (npm) | 🔴 paquetes maliciosos | 259 | 5 / 9 |
-| Python (PyPI) | 🔴 paquetes maliciosos | 78 | 1 / 2 |
+| JavaScript / TypeScript (npm) | 🔴 paquetes maliciosos | 261 | 5 / 9 |
+| Python (PyPI) | 🔴 paquetes maliciosos | 79 | 1 / 2 |
 | Java / Kotlin (Maven) | 🟡 avisos altos | 0 | 0 / 2 |
 | .NET (C#) (NuGet) | 🔴 el lenguaje se explota | 0 | 0 / 2 |
 | PHP (Packagist) | 🟡 avisos altos | 0 | 0 / 2 |
@@ -374,20 +374,20 @@ Prioridad: *explotada* (CISA KEV o SSVC «active») > *urgente* (EPSS ≥ 10 %, 
 
 | Sistema | Estado | CVE nuevos | CVSS ≥ 9 | En KEV (30 días) |
 |---|---|---|---|---|
-| Aplicaciones web y CMS | 🔴 explotación activa | 1102 | 58 | 13 |
+| Aplicaciones web y CMS | 🔴 explotación activa | 1079 | 57 | 13 |
 | Software empresarial | 🔴 explotación activa | 491 | 69 | 8 |
-| Linux | 🔴 explotación activa | 562 | 37 | 2 |
+| Linux | 🔴 explotación activa | 561 | 36 | 2 |
 | Apple (macOS · iOS) | 🔴 explotación activa | 344 | 39 | 2 |
 | Red, VPN y firewalls | 🔴 explotación activa | 27 | 4 | 12 |
 | Navegadores | 🔴 explotación activa | 258 | 60 | 1 |
-| Virtualización y nube | 🔴 explotación activa | 71 | 11 | 3 |
+| Virtualización y nube | 🔴 explotación activa | 70 | 11 | 3 |
 | Windows y Microsoft | 🔴 explotación activa | 44 | 2 | 4 |
 | Lenguajes y entornos de ejecución | 🔴 explotación activa | 0 | 0 | 1 |
-| Otros | 🔴 explotación activa | 1482 | 128 | 29 |
-| Routers domésticos, IoT y cámaras | 🟠 riesgo alto | 75 | 26 | 0 |
+| Otros | 🔴 explotación activa | 1429 | 120 | 29 |
+| Routers domésticos, IoT y cámaras | 🟠 riesgo alto | 72 | 24 | 0 |
 | IA y agentes (LLM · MCP) | 🟠 riesgo alto | 56 | 5 | 0 |
 | Librerías de código abierto | 🟠 riesgo alto | 46 | 4 | 0 |
 | Android | 🟠 riesgo alto | 9 | 1 | 0 |
 | Industrial (OT · ICS) | 🟠 riesgo alto | 7 | 3 | 0 |
-| Servidores y servicios | 🟢 vigilar | 67 | 0 | 0 |
+| Servidores y servicios | 🟢 vigilar | 65 | 0 | 0 |
 <!-- CTI:END -->
