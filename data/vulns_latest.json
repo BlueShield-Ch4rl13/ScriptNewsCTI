@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-20 16:51",
+ "generado_utc": "2026-12-20 21:11",
  "ventana_dias": 7,
  "fuentes": {
   "nvd": "ok",
@@ -10,22 +10,22 @@
   "github_advisories": "ok"
  },
  "resumen": {
-  "cves": 4414,
-  "criticos": 431,
+  "cves": 4521,
+  "criticos": 433,
   "explotados": 15,
   "urgentes": 141,
   "epss_10": 0,
-  "sin_puntuar": 344,
+  "sin_puntuar": 425,
   "por_prioridad": {
    "explotada": 15,
    "urgente": 141,
-   "alta": 2246,
-   "media": 1463,
-   "baja": 549
+   "alta": 2255,
+   "media": 1473,
+   "baja": 637
   },
   "paquetes_maliciosos": 362,
   "exploit_publico": 0,
-  "poc_github": 57,
+  "poc_github": 58,
   "ransomware": 0,
   "dia_cero": 14
  },
@@ -441,7 +441,7 @@
     "CWE-863"
    ],
    "estado_nvd": "Awaiting Analysis",
-   "exploit_publico": null,
+   "exploit_publico": "github",
    "exploitdb": null,
    "ransomware": false,
    "dia_cero": true,
@@ -1440,7 +1440,7 @@
    "exploitdb": null,
    "ransomware": false,
    "dia_cero": false,
-   "explotacion_ssvc": null,
+   "explotacion_ssvc": "none",
    "descripcion": "Authentication bypass by spoofing in Microsoft Purview allows an unauthorized attacker to elevate privileges over a network.",
    "avisos": [
     {
@@ -6241,6 +6241,30 @@
    "avisos_total": 0
   },
   {
+   "cve": "CVE-2026-118130",
+   "publicado": "2026-12-20",
+   "prioridad": "alta",
+   "cvss": 8.1,
+   "gravedad": "high",
+   "epss": 0.01181,
+   "epss_percentil": 0.69377,
+   "kev": false,
+   "categoria": "web",
+   "fabricante": "WordPress (plugins)",
+   "cwe": [
+    "CWE-434"
+   ],
+   "estado_nvd": "Deferred",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "The Gravity Forms plugin for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 3.2.2 via the upload_tmp_file function. This is due to insufficient file extension validation caused by multiple defects: empty allow-list segments are not filtered…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
    "cve": "CVE-2026-130642",
    "publicado": "2026-12-14",
    "prioridad": "alta",
@@ -7501,7 +7525,7 @@
    "exploitdb": null,
    "ransomware": false,
    "dia_cero": false,
-   "explotacion_ssvc": null,
+   "explotacion_ssvc": "none",
    "descripcion": "IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to execute arbitrary code due to improper neutralization of special elements used in code ('code injection'), resulting from an AST sandbox bypass.",
    "avisos": [],
    "avisos_total": 0
@@ -8657,7 +8681,7 @@
    "exploitdb": null,
    "ransomware": false,
    "dia_cero": false,
-   "explotacion_ssvc": null,
+   "explotacion_ssvc": "none",
    "descripcion": "Reliance on untrusted inputs in a security decision in Microsoft Entra ID allows an authorized attacker to elevate privileges over a network.",
    "avisos": [
     {
@@ -9254,7 +9278,7 @@
    "exploitdb": null,
    "ransomware": false,
    "dia_cero": false,
-   "explotacion_ssvc": null,
+   "explotacion_ssvc": "none",
    "descripcion": "Exposure of sensitive information to an unauthorized actor in M365 Copilot allows an unauthorized attacker to disclose information over a network.",
    "avisos": [
     {
@@ -10152,7 +10176,7 @@
    "exploitdb": null,
    "ransomware": false,
    "dia_cero": false,
-   "explotacion_ssvc": null,
+   "explotacion_ssvc": "none",
    "descripcion": "IBM Content Cortex 26.0.0.0 and 26.0.1.0 could allow a remote authenticated attacker to execute arbitrary code due to improper control of generation of code.",
    "avisos": [],
    "avisos_total": 0
@@ -10923,7 +10947,7 @@
    "exploitdb": null,
    "ransomware": false,
    "dia_cero": false,
-   "explotacion_ssvc": null,
+   "explotacion_ssvc": "none",
    "descripcion": "IBM Content Cortex 26.0.0.0 and 26.0.1.0 could allow a remote authenticated attacker to execute arbitrary code due to use of externally-controlled input to select classes or code.",
    "avisos": [],
    "avisos_total": 0
@@ -11655,7 +11679,7 @@
    "exploitdb": null,
    "ransomware": false,
    "dia_cero": false,
-   "explotacion_ssvc": null,
+   "explotacion_ssvc": "none",
    "descripcion": "IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote attacker to obtain sensitive information due to improper access control.",
    "avisos": [],
    "avisos_total": 0
@@ -12563,31 +12587,6 @@
    "avisos_total": 0
   },
   {
-   "cve": "CVE-2026-150725",
-   "publicado": "2026-12-13",
-   "prioridad": "alta",
-   "cvss": 7.7,
-   "gravedad": "high",
-   "epss": 0.00894,
-   "epss_percentil": 0.61305,
-   "kev": false,
-   "categoria": "iot",
-   "fabricante": "D-Link",
-   "cwe": [
-    "CWE-404",
-    "CWE-476"
-   ],
-   "estado_nvd": "Deferred",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "poc",
-   "descripcion": "A vulnerability was identified in D-Link E15 1.20.01. This issue affects some unknown processing of the file /bin/httpd of the component DHMAPI Login Action. Such manipulation leads to null pointer dereference. The attack can be executed remotely. The exploit is publicly availabl…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
    "cve": "CVE-2026-151618",
    "publicado": "2026-12-15",
    "prioridad": "alta",
@@ -13025,7 +13024,7 @@
    "exploitdb": null,
    "ransomware": false,
    "dia_cero": false,
-   "explotacion_ssvc": null,
+   "explotacion_ssvc": "none",
    "descripcion": "IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote attacker to bypass security restrictions due to improper authentication.",
    "avisos": [],
    "avisos_total": 0
@@ -13977,6 +13976,30 @@
    "dia_cero": false,
    "explotacion_ssvc": "poc",
    "descripcion": "Exposure of Sensitive Information to an Unauthorized Actor vulnerability in Wikimedia Foundation MediaWiki - SecurePoll Extension. This vulnerability is associated with program files includes/Talliers/ElectionTallier.php. This issue affects MediaWiki - SecurePoll Extension: 1.43,…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-108370",
+   "publicado": "2026-12-20",
+   "prioridad": "alta",
+   "cvss": 9.8,
+   "gravedad": "critical",
+   "epss": 0.00849,
+   "epss_percentil": 0.59954,
+   "kev": false,
+   "categoria": "empresarial",
+   "fabricante": "IBM",
+   "cwe": [
+    "CWE-502"
+   ],
+   "estado_nvd": "Awaiting Analysis",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": null,
+   "descripcion": "IBM TRIRIGA Application Platform 5.0.0 through 5.0.10 could allow a remote unauthenticated attacker to execute arbitrary code on the system due to the deserialization of untrusted data.",
    "avisos": [],
    "avisos_total": 0
   },
@@ -14950,7 +14973,7 @@
    "exploitdb": null,
    "ransomware": false,
    "dia_cero": false,
-   "explotacion_ssvc": null,
+   "explotacion_ssvc": "none",
    "descripcion": "Improper neutralization of special elements used in an sql command ('sql injection') in Microsoft Dataverse allows an unauthorized attacker to elevate privileges over a network.",
    "avisos": [
     {
@@ -14980,7 +15003,7 @@
    "exploitdb": null,
    "ransomware": false,
    "dia_cero": false,
-   "explotacion_ssvc": null,
+   "explotacion_ssvc": "none",
    "descripcion": "IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote attacker to obtain sensitive information due to a server-side request forgery (SSRF) vulnerability.",
    "avisos": [],
    "avisos_total": 0
@@ -15006,31 +15029,6 @@
    "dia_cero": false,
    "explotacion_ssvc": "none",
    "descripcion": "A failure to neutralize special characters in externally supplied text allows a remote endpoint that a user connects to from the database integration for the code editor to control the content of an editor notification, including embedding an actionable link. No credentials are r…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
-   "cve": "CVE-2026-155178",
-   "publicado": "2026-12-18",
-   "prioridad": "alta",
-   "cvss": 8.6,
-   "gravedad": "high",
-   "epss": 0.0082,
-   "epss_percentil": 0.59077,
-   "kev": false,
-   "categoria": "red",
-   "fabricante": "Draytek",
-   "cwe": [
-    "CWE-119",
-    "CWE-122"
-   ],
-   "estado_nvd": "Deferred",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "poc",
-   "descripcion": "A vulnerability was found in DrayTek Vigor2960 1.5.1.6. This vulnerability affects the function app_guest_export of the file /cgi-bin/mainfunction.cgi. Performing a manipulation of the argument filename results in heap-based buffer overflow. The attack may be initiated remotely. …",
    "avisos": [],
    "avisos_total": 0
   }
@@ -15741,9 +15739,9 @@
    "categoria": "web",
    "nombre": "Aplicaciones web y CMS",
    "estado": "explotacion_activa",
-   "cves": 1014,
+   "cves": 1077,
    "criticos": 56,
-   "altos": 285,
+   "altos": 291,
    "urgentes": 24,
    "epss_max": 0.0335,
    "fabricantes": [
@@ -15838,9 +15836,9 @@
    "categoria": "empresarial",
    "nombre": "Software empresarial",
    "estado": "explotacion_activa",
-   "cves": 491,
-   "criticos": 69,
-   "altos": 217,
+   "cves": 503,
+   "criticos": 71,
+   "altos": 223,
    "urgentes": 19,
    "epss_max": 0.0731,
    "fabricantes": [
@@ -15935,9 +15933,9 @@
    "categoria": "linux",
    "nombre": "Linux",
    "estado": "explotacion_activa",
-   "cves": 561,
+   "cves": 566,
    "criticos": 36,
-   "altos": 149,
+   "altos": 154,
    "urgentes": 14,
    "epss_max": 0.0446,
    "fabricantes": [
@@ -16008,7 +16006,7 @@
    "categoria": "apple",
    "nombre": "Apple (macOS · iOS)",
    "estado": "explotacion_activa",
-   "cves": 343,
+   "cves": 345,
    "criticos": 39,
    "altos": 113,
    "urgentes": 11,
@@ -16319,7 +16317,7 @@
    "categoria": "microsoft",
    "nombre": "Windows y Microsoft",
    "estado": "explotacion_activa",
-   "cves": 44,
+   "cves": 45,
    "criticos": 2,
    "altos": 28,
    "urgentes": 1,
@@ -16430,7 +16428,7 @@
    "categoria": "otros",
    "nombre": "Otros",
    "estado": "explotacion_activa",
-   "cves": 1383,
+   "cves": 1404,
    "criticos": 118,
    "altos": 552,
    "urgentes": 51,
@@ -16527,9 +16525,9 @@
    "categoria": "iot",
    "nombre": "Routers domésticos, IoT y cámaras",
    "estado": "riesgo_alto",
-   "cves": 68,
+   "cves": 66,
    "criticos": 23,
-   "altos": 25,
+   "altos": 23,
    "urgentes": 23,
    "epss_max": 0.0402,
    "fabricantes": [
@@ -16583,7 +16581,7 @@
    "categoria": "ia",
    "nombre": "IA y agentes (LLM · MCP)",
    "estado": "riesgo_alto",
-   "cves": 56,
+   "cves": 55,
    "criticos": 5,
    "altos": 21,
    "urgentes": 3,
@@ -16688,9 +16686,9 @@
    "categoria": "android",
    "nombre": "Android",
    "estado": "riesgo_alto",
-   "cves": 9,
+   "cves": 13,
    "criticos": 1,
-   "altos": 1,
+   "altos": 2,
    "urgentes": 1,
    "epss_max": 0.0175,
    "fabricantes": [
@@ -16714,6 +16712,13 @@
      "prioridad": "alta"
     },
     {
+     "cve": "CVE-2026-144636",
+     "fabricante": "Android",
+     "cvss": 7.0,
+     "epss": 0.00159,
+     "prioridad": "alta"
+    },
+    {
      "cve": "CVE-2026-150240",
      "fabricante": "Android",
      "cvss": 5.3,
@@ -16721,17 +16726,10 @@
      "prioridad": "media"
     },
     {
-     "cve": "CVE-2026-109866",
+     "cve": "CVE-2026-144635",
      "fabricante": "Android",
      "cvss": 6.9,
-     "epss": 0.00397,
-     "prioridad": "media"
-    },
-    {
-     "cve": "CVE-2026-154246",
-     "fabricante": "Android",
-     "cvss": 6.9,
-     "epss": 0.00352,
+     "epss": 0.00521,
      "prioridad": "media"
     }
    ]
@@ -16794,7 +16792,7 @@
    "categoria": "servidores",
    "nombre": "Servidores y servicios",
    "estado": "vigilar",
-   "cves": 37,
+   "cves": 39,
    "criticos": 0,
    "altos": 11,
    "urgentes": 0,
@@ -16802,7 +16800,8 @@
    "fabricantes": [
     "Ffmpeg",
     "Nginx",
-    "Haproxy"
+    "Haproxy",
+    "Openssl"
    ],
    "kev_recientes": [],
    "kev_recientes_total": 0,
