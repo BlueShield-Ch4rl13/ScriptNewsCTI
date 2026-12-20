@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-20 03:23",
+ "generado_utc": "2026-12-20 11:40",
  "ventana_dias": 7,
  "fuentes": {
   "nvd": "ok",
@@ -10,7 +10,7 @@
   "github_advisories": "ok"
  },
  "resumen": {
-  "cves": 4496,
+  "cves": 4449,
   "criticos": 433,
   "explotados": 15,
   "urgentes": 142,
@@ -19,13 +19,13 @@
   "por_prioridad": {
    "explotada": 15,
    "urgente": 142,
-   "alta": 2310,
-   "media": 1477,
-   "baja": 552
+   "alta": 2277,
+   "media": 1466,
+   "baja": 549
   },
-  "paquetes_maliciosos": 349,
+  "paquetes_maliciosos": 360,
   "exploit_publico": 0,
-  "poc_github": 53,
+  "poc_github": 55,
   "ransomware": 0,
   "dia_cero": 14
  },
@@ -246,7 +246,7 @@
     "CWE-184"
    ],
    "estado_nvd": "Analyzed",
-   "exploit_publico": null,
+   "exploit_publico": "github",
    "exploitdb": null,
    "ransomware": false,
    "dia_cero": true,
@@ -4298,31 +4298,6 @@
    "dia_cero": false,
    "explotacion_ssvc": "poc",
    "descripcion": "A vulnerability was determined in D-Link E15 1.20. This vulnerability affects the function nf_handle_time of the file /bin/httpd of the component DHMAPI. This manipulation of the argument NTPServer causes os command injection. Remote exploitation of the attack is possible. The ex…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
-   "cve": "CVE-2026-150622",
-   "publicado": "2026-12-13",
-   "prioridad": "alta",
-   "cvss": 2.0,
-   "gravedad": "low",
-   "epss": 0.02762,
-   "epss_percentil": 0.87037,
-   "kev": false,
-   "categoria": "web",
-   "fabricante": "",
-   "cwe": [
-    "CWE-77",
-    "CWE-78"
-   ],
-   "estado_nvd": "Deferred",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "poc",
-   "descripcion": "A security flaw has been discovered in soerennb eXtplorer up to 3.1.1. This impacts the function buildConfig of the file app/Services/EmailService.php of the component Email Service. The manipulation of the argument sendmail_path results in os command injection. It is possible to…",
    "avisos": [],
    "avisos_total": 0
   },
@@ -15028,6 +15003,31 @@
    "descripcion": "In Progress Flowmon versions prior to 12.5.12, a vulnerability exists whereby an authenticated administrator may supply specially crafted input during system configuration that results in unintended commands being executed on the server.",
    "avisos": [],
    "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-154151",
+   "publicado": "2026-12-16",
+   "prioridad": "alta",
+   "cvss": 5.5,
+   "gravedad": "medium",
+   "epss": 0.00825,
+   "epss_percentil": 0.59212,
+   "kev": false,
+   "categoria": "web",
+   "fabricante": "",
+   "cwe": [
+    "CWE-287",
+    "CWE-306"
+   ],
+   "estado_nvd": "Deferred",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "poc",
+   "descripcion": "A security vulnerability has been detected in SourceCodester Expense Tracker 1.0. This affects an unknown function of the file seed.php. The manipulation leads to missing authentication. The attack can be initiated remotely. The exploit has been disclosed publicly and may be used…",
+   "avisos": [],
+   "avisos_total": 0
   }
  ],
  "cves_publicados": 600,
@@ -15044,7 +15044,7 @@
     "explotados": [],
     "explotados_total": 0
    },
-   "maliciosos": 260,
+   "maliciosos": 270,
    "maliciosos_mas": false,
    "avisos": 17,
    "avisos_mas": false,
@@ -15052,10 +15052,10 @@
    "altos": 7,
    "ejemplos_maliciosos": [
     {
-     "ghsa": "GHSA-mpc4-9vg3-j48w",
+     "ghsa": "GHSA-wq6g-hg93-jv76",
      "cve": null,
-     "paquete": "@corca-org/ceal-win32-x64",
-     "resumen": "Malware in @corca-org/ceal-win32-x64",
+     "paquete": "magpie-privacy-cn",
+     "resumen": "Malware in magpie-privacy-cn",
      "gravedad": "critical",
      "cvss": null,
      "epss": null,
@@ -15063,48 +15063,48 @@
      "publicado": "2026-12-20"
     },
     {
-     "ghsa": "GHSA-7hvq-hqhp-3ccr",
+     "ghsa": "GHSA-w95w-7pgp-8g98",
      "cve": null,
-     "paquete": "@clanxdev2027/baileys",
-     "resumen": "Malicious code in @clanxdev2027/baileys (npm)",
+     "paquete": "@zeusync/baileys",
+     "resumen": "Malicious code in @zeusync/baileys (npm)",
      "gravedad": "critical",
      "cvss": null,
      "epss": null,
      "corregido_en": null,
-     "publicado": "2026-12-19"
+     "publicado": "2026-12-20"
     },
     {
-     "ghsa": "GHSA-2458-7gqw-9p7x",
+     "ghsa": "GHSA-4fpv-pphj-4c89",
      "cve": null,
-     "paquete": "terafactory",
-     "resumen": "Malware in terafactory",
+     "paquete": "@alexa-ai/cli",
+     "resumen": "Malicious code in @alexa-ai/cli (npm)",
      "gravedad": "critical",
      "cvss": null,
      "epss": null,
      "corregido_en": null,
-     "publicado": "2026-12-19"
+     "publicado": "2026-12-20"
     },
     {
-     "ghsa": "GHSA-5vq3-8wpv-45x2",
+     "ghsa": "GHSA-jmh5-424q-f893",
      "cve": null,
-     "paquete": "raster-svg",
-     "resumen": "Malicious code in raster-svg (npm)",
+     "paquete": "@itsliam/ciellevip01",
+     "resumen": "Malicious code in @itsliam/ciellevip01 (npm)",
      "gravedad": "critical",
      "cvss": null,
      "epss": null,
      "corregido_en": null,
-     "publicado": "2026-12-19"
+     "publicado": "2026-12-20"
     },
     {
-     "ghsa": "GHSA-9g4h-3pqf-g6gj",
+     "ghsa": "GHSA-h89w-rpw4-8v33",
      "cve": null,
-     "paquete": "raster-run",
-     "resumen": "Malicious code in raster-run (npm)",
+     "paquete": "@awangxcode/qiro-baileys",
+     "resumen": "Malicious code in @awangxcode/qiro-baileys (npm)",
      "gravedad": "critical",
      "cvss": null,
      "epss": null,
      "corregido_en": null,
-     "publicado": "2026-12-19"
+     "publicado": "2026-12-20"
     }
    ],
    "ejemplos_graves": [
@@ -15178,13 +15178,24 @@
     "explotados": [],
     "explotados_total": 0
    },
-   "maliciosos": 80,
+   "maliciosos": 81,
    "maliciosos_mas": false,
    "avisos": 4,
    "avisos_mas": false,
    "criticos": 1,
    "altos": 2,
    "ejemplos_maliciosos": [
+    {
+     "ghsa": "GHSA-7x64-8mmv-g2wq",
+     "cve": null,
+     "paquete": "pyhrev213",
+     "resumen": "Malicious code in pyhrev213 (PyPI)",
+     "gravedad": "critical",
+     "cvss": null,
+     "epss": null,
+     "corregido_en": null,
+     "publicado": "2026-12-20"
+    },
     {
      "ghsa": "GHSA-4rf9-hwmm-8m28",
      "cve": null,
@@ -15223,17 +15234,6 @@
      "cve": null,
      "paquete": "pf-install-canary",
      "resumen": "Malicious code in pf-install-canary (PyPI)",
-     "gravedad": "critical",
-     "cvss": null,
-     "epss": null,
-     "corregido_en": null,
-     "publicado": "2026-12-19"
-    },
-    {
-     "ghsa": "GHSA-q56g-5w9r-gx6x",
-     "cve": null,
-     "paquete": "pf-install-canary-parent",
-     "resumen": "Malicious code in pf-install-canary-parent (PyPI)",
      "gravedad": "critical",
      "cvss": null,
      "epss": null,
@@ -15725,9 +15725,9 @@
    "categoria": "web",
    "nombre": "Aplicaciones web y CMS",
    "estado": "explotacion_activa",
-   "cves": 1061,
+   "cves": 1029,
    "criticos": 57,
-   "altos": 305,
+   "altos": 289,
    "urgentes": 25,
    "epss_max": 0.0335,
    "fabricantes": [
@@ -16414,9 +16414,9 @@
    "categoria": "otros",
    "nombre": "Otros",
    "estado": "explotacion_activa",
-   "cves": 1414,
+   "cves": 1399,
    "criticos": 118,
-   "altos": 559,
+   "altos": 558,
    "urgentes": 50,
    "epss_max": 0.0525,
    "fabricantes": [

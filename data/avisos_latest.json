@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-20 03:23",
+ "generado_utc": "2026-12-20 11:43",
  "ventana_dias": 7,
  "tipos": {
   "fabricante": "Fabricantes",
@@ -14,8 +14,9 @@
    "tipo": "cert",
    "idioma": "es",
    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/feed",
-   "estado": "ok",
-   "avisos": 27
+   "estado": "error",
+   "avisos": 27,
+   "detalle": "ConnectionError: HTTPSConnectionPool(host='www.incibe.es', port=443): Read timed out."
   },
   {
    "id": "incibe_sci",
@@ -23,8 +24,9 @@
    "tipo": "cert",
    "idioma": "es",
    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/feed",
-   "estado": "ok",
-   "avisos": 10
+   "estado": "error",
+   "avisos": 10,
+   "detalle": "ConnectionError: HTTPSConnectionPool(host='www.incibe.es', port=443): Read timed out."
   },
   {
    "id": "cisa",
@@ -41,8 +43,9 @@
    "tipo": "cert",
    "idioma": "en",
    "url": "https://cert.europa.eu/publications/security-advisories-rss",
-   "estado": "ok",
-   "avisos": 2
+   "estado": "error",
+   "avisos": 2,
+   "detalle": "HTTPError: 502 Server Error: Bad Gateway for url: https://cert.europa.eu/publications/security-advisories-rss"
   },
   {
    "id": "cert_fr",
@@ -240,13 +243,13 @@
    "idioma": "en",
    "url": "https://www.securityweek.com/feed/",
    "estado": "ok",
-   "avisos": 19
+   "avisos": 20
   }
  ],
  "resumen": {
-  "avisos": 339,
+  "avisos": 340,
   "por_tipo": {
-   "noticia": 78,
+   "noticia": 79,
    "fabricante": 153,
    "cert": 90,
    "exploit": 18
@@ -257,7 +260,7 @@
   "criticos": 65,
   "exploit_publico": 2,
   "cves_citados": 516,
-  "fuentes_ok": 26,
+  "fuentes_ok": 23,
   "fuentes_total": 26
  },
  "mas_citados": [
@@ -426,6 +429,25 @@
   }
  ],
  "avisos": [
+  {
+   "fuente": "securityweek",
+   "titulo": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
+   "enlace": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
+   "fecha": "2026-12-20T11:00Z",
+   "cves": [],
+   "cves_total": 0,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
   {
    "fuente": "securityweek",
    "titulo": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
@@ -653,27 +675,6 @@
   },
   {
    "fuente": "paloalto",
-   "titulo": "CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)",
-   "enlace": "https://security.paloaltonetworks.com/CVE-2026-0340",
-   "fecha": "2026-12-19T00:20Z",
-   "cves": [
-    "CVE-2026-0340"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.007,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "paloalto",
    "titulo": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
    "enlace": "https://security.paloaltonetworks.com/CVE-2026-0339",
    "fecha": "2026-12-19T00:20Z",
@@ -690,6 +691,27 @@
    "critica": false,
    "cvss_max": null,
    "epss_max": 0.0025,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "paloalto",
+   "titulo": "CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)",
+   "enlace": "https://security.paloaltonetworks.com/CVE-2026-0340",
+   "fecha": "2026-12-19T00:20Z",
+   "cves": [
+    "CVE-2026-0340"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.007,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -1764,6 +1786,25 @@
    "exploitdb": null
   },
   {
+   "fuente": "bleeping",
+   "titulo": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+   "enlace": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+   "fecha": "2026-12-18T09:16Z",
+   "cves": [],
+   "cves_total": 0,
+   "texto_explotada": false,
+   "texto_critica": true,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": true,
+   "cvss_max": null,
+   "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
    "fuente": "incibe_sci",
    "titulo": "Múltiples vulnerabilidades en TPDIN-SC48-20 de Tycon Systems",
    "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-tpdin-sc48-20-de-tycon-systems",
@@ -1786,25 +1827,6 @@
    "critica": true,
    "cvss_max": 9.9,
    "epss_max": 0.0099,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "bleeping",
-   "titulo": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
-   "enlace": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
-   "fecha": "2026-12-18T09:16Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": true,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": true,
-   "cvss_max": null,
-   "epss_max": null,
    "exploit_publico": false,
    "exploitdb": null
   },
