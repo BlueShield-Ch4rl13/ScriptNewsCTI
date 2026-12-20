@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-20 11:43",
+ "generado_utc": "2026-12-20 16:51",
  "ventana_dias": 7,
  "tipos": {
   "fabricante": "Fabricantes",
@@ -14,9 +14,8 @@
    "tipo": "cert",
    "idioma": "es",
    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/feed",
-   "estado": "error",
-   "avisos": 27,
-   "detalle": "ConnectionError: HTTPSConnectionPool(host='www.incibe.es', port=443): Read timed out."
+   "estado": "ok",
+   "avisos": 27
   },
   {
    "id": "incibe_sci",
@@ -24,9 +23,8 @@
    "tipo": "cert",
    "idioma": "es",
    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/feed",
-   "estado": "error",
-   "avisos": 10,
-   "detalle": "ConnectionError: HTTPSConnectionPool(host='www.incibe.es', port=443): Read timed out."
+   "estado": "ok",
+   "avisos": 10
   },
   {
    "id": "cisa",
@@ -162,7 +160,7 @@
    "idioma": "en",
    "url": "https://www.debian.org/security/dsa-long",
    "estado": "ok",
-   "avisos": 11
+   "avisos": 12
   },
   {
    "id": "zdi",
@@ -247,20 +245,20 @@
   }
  ],
  "resumen": {
-  "avisos": 340,
+  "avisos": 341,
   "por_tipo": {
    "noticia": 79,
-   "fabricante": 153,
+   "fabricante": 154,
    "cert": 90,
    "exploit": 18
   },
   "explotados": 64,
   "dia_cero": 8,
   "sin_parche": 23,
-  "criticos": 65,
+  "criticos": 66,
   "exploit_publico": 2,
   "cves_citados": 516,
-  "fuentes_ok": 23,
+  "fuentes_ok": 25,
   "fuentes_total": 26
  },
  "mas_citados": [
@@ -363,7 +361,7 @@
    "avisos": 3,
    "kev": false,
    "cvss": null,
-   "epss": 0.00899,
+   "epss": 0.01925,
    "ultimo": "2026-12-18T09:06Z"
   },
   {
@@ -376,7 +374,7 @@
    "avisos": 3,
    "kev": true,
    "cvss": 5.3,
-   "epss": 0.01575,
+   "epss": 0.01687,
    "ultimo": "2026-12-18T11:04Z"
   },
   {
@@ -434,6 +432,25 @@
    "titulo": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
    "enlace": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
    "fecha": "2026-12-20T11:00Z",
+   "cves": [],
+   "cves_total": 0,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "debian",
+   "titulo": "DSA-6723-1 chromium - security update",
+   "enlace": "https://lists.debian.org/debian-security-announce/2026/msg00646.html",
+   "fecha": "2026-12-20T00:00Z",
    "cves": [],
    "cves_total": 0,
    "texto_explotada": false,
@@ -1679,7 +1696,7 @@
    "explotada": true,
    "critica": false,
    "cvss_max": 5.3,
-   "epss_max": 0.0158,
+   "epss_max": 0.0169,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -1786,25 +1803,6 @@
    "exploitdb": null
   },
   {
-   "fuente": "bleeping",
-   "titulo": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
-   "enlace": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
-   "fecha": "2026-12-18T09:16Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": true,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": true,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
    "fuente": "incibe_sci",
    "titulo": "Múltiples vulnerabilidades en TPDIN-SC48-20 de Tycon Systems",
    "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-tpdin-sc48-20-de-tycon-systems",
@@ -1827,6 +1825,25 @@
    "critica": true,
    "cvss_max": 9.9,
    "epss_max": 0.0099,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "bleeping",
+   "titulo": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+   "enlace": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+   "fecha": "2026-12-18T09:16Z",
+   "cves": [],
+   "cves_total": 0,
+   "texto_explotada": false,
+   "texto_critica": true,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": true,
+   "cvss_max": null,
+   "epss_max": null,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -1894,7 +1911,7 @@
    "explotada": false,
    "critica": false,
    "cvss_max": null,
-   "epss_max": 0.009,
+   "epss_max": 0.0192,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -2075,7 +2092,7 @@
    "explotada": true,
    "critica": true,
    "cvss_max": 9.8,
-   "epss_max": 0.0239,
+   "epss_max": 0.0271,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -2157,7 +2174,7 @@
    "explotada": false,
    "critica": true,
    "cvss_max": null,
-   "epss_max": 0.009,
+   "epss_max": 0.0192,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -2313,7 +2330,7 @@
    "explotada": false,
    "critica": false,
    "cvss_max": null,
-   "epss_max": 0.009,
+   "epss_max": 0.0192,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -2669,8 +2686,8 @@
    "sin_parche": false,
    "kev": [],
    "explotada": false,
-   "critica": false,
-   "cvss_max": null,
+   "critica": true,
+   "cvss_max": 9.3,
    "epss_max": 0.0082,
    "exploit_publico": false,
    "exploitdb": null
@@ -3459,7 +3476,7 @@
    "explotada": true,
    "critica": false,
    "cvss_max": 5.3,
-   "epss_max": 0.0158,
+   "epss_max": 0.0169,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -5205,7 +5222,7 @@
    "explotada": true,
    "critica": false,
    "cvss_max": null,
-   "epss_max": 0.9978,
+   "epss_max": 0.9984,
    "exploit_publico": true,
    "exploitdb": 52491
   },
