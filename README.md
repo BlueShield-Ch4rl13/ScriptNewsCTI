@@ -223,7 +223,7 @@ python main.py
 ## 📊 Datos en vivo
 
 <!-- CTI:START -->
-**Última actualización:** 2026-12-19 23:55 UTC · **IOCs recolectados:** 1881 · **CVEs KEV recientes:** 49
+**Última actualización:** 2026-12-20 03:23 UTC · **IOCs recolectados:** 1929 · **CVEs KEV recientes:** 49
 
 ### Últimos IOCs (defangueados, máx. 25)
 
@@ -238,11 +238,8 @@ python main.py
 | 71 (alta) | alta | `64[.]89[.]163[.]224:38491` | ip:port | Mirai | ThreatFox | 2026-12-19 18:51:26 UTC |
 | 71 (alta) | media | `101[.]32[.]216[.]220:80` | ip:port | Unknown malware | ThreatFox | 2026-12-19 18:07:36 UTC |
 | 71 (alta) | alta | `102[.]135[.]110[.]39:8443` | ip:port | Mirai | ThreatFox | 2026-12-19 16:26:37 UTC |
-| 71 (alta) | alta | `64[.]89[.]163[.]223:443` | ip:port | Unknown Loader | ThreatFox | 2026-12-19 02:20:49 UTC |
-| 71 (alta) | media | `185[.]218[.]86[.]14:8787` | ip:port | Unknown malware | ThreatFox | 2026-12-19 00:05:12 UTC |
 | 68 (media) | media | `93[.]152[.]206[.]254:4782` | ip:port | Unknown malware | ThreatFox | 2026-12-19 16:26:33 UTC |
 | 68 (media) | alta | `190[.]115[.]80[.]35:54369` | ip:port | Mirai | ThreatFox | 2026-12-19 07:19:46 UTC |
-| 64 (media) | media | `173[.]249[.]44[.]222:7777` | ip:port | Unknown malware | ThreatFox | 2026-12-19 02:26:19 UTC |
 | 63 (media) | media | `178[.]69[.]158[.]23:23` | ip:port | Unknown malware | ThreatFox | 2026-12-19 16:27:58 UTC |
 | 63 (media) | media | `176[.]116[.]18[.]6:7777` | ip:port | Unknown malware | ThreatFox | 2026-12-19 16:27:21 UTC |
 | 62 (media) | media | `143[.]92[.]53[.]133:80` | ip:port | Unknown malware | ThreatFox | 2026-12-19 08:22:41 UTC |
@@ -254,6 +251,9 @@ python main.py
 | 59 (media) | media | `27daa007a672c5635b838757f89b2ad73afd8dca45e3582dec05869589e7c36d` | filehash-sha256 | Unknown malware | ThreatFox | 2026-12-19 20:34:12 UTC |
 | 59 (media) | alta | `207[.]188[.]90[.]226:56705` | ip:port | Mirai | ThreatFox | 2026-12-19 07:20:22 UTC |
 | 58 (media) | alta | `965f5dda5fceaf79b22f3201232a3f6465e62c4fd77bda32a73a8f415a3bc7f6` | filehash-sha256 | Unknown RAT | ThreatFox | 2026-12-19 22:08:48 UTC |
+| 58 (media) | media | `31[.]13[.]190[.]2:64177` | ip:port | Unknown malware | ThreatFox | 2026-12-19 18:51:26 UTC |
+| 58 (media) | media | `876064188db505376250b6c500cd4c93cd70d93b6a3755003d6a23653326a619` | filehash-sha256 | Unknown malware | ThreatFox | 2026-12-19 15:47:13 UTC |
+| 57 (media) | media | `106[.]75[.]20[.]72:24249` | ip:port | Unknown malware | ThreatFox | 2026-12-19 23:26:36 UTC |
 
 ### CVEs explotados activamente (CISA KEV, últimos 14 días)
 
@@ -287,7 +287,7 @@ python main.py
 
 ### Avisos de seguridad de los últimos 7 días
 
-**343** avisos de 24/26 fuentes (fabricantes, CERT, exploits y noticias) · **64** de algo que ya se explota · **8** de día cero · **23** sin parche
+**339** avisos de 26/26 fuentes (fabricantes, CERT, exploits y noticias) · **64** de algo que ya se explota · **8** de día cero · **23** sin parche
 
 **Lo más citado:** CVE-2026-142748 (6 fuentes, KEV) · CVE-2026-145705 (6 fuentes, KEV) · CVE-2026-131524 (6 fuentes, KEV) · CVE-2026-105519 (4 fuentes, KEV) · CVE-2026-114938 (4 fuentes) · CVE-2026-127507 (3 fuentes) · CVE-2026-152654 (3 fuentes) · CVE-2026-154269 (3 fuentes, KEV)
 
@@ -305,8 +305,8 @@ python main.py
 | 2026-12-18 | SecurityWeek | [Second Anthropic-Found Drupal Flaw Comes Under Attack](https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/) | explotada |
 | 2026-12-18 | INCIBE-CERT | [Omisión de autenticación en Keycloak y Red Hat Single Sign-On](https://www.incibe.es/incibe-cert/alerta-temprana/avisos/omision-de-autenticacion-en-keycloak-y-red-hat-single-sign) | crítica |
 | 2026-12-18 | INCIBE-CERT · industrial | [Múltiples vulnerabilidades en productos de Siemens](https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-siemens-3) | explotada |
-| 2026-12-18 | BleepingComputer | [SonicWall warns of critical SMA1000 flaw targeted in attacks](https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/) | crítica |
 | 2026-12-18 | INCIBE-CERT · industrial | [Múltiples vulnerabilidades en TPDIN-SC48-20 de Tycon Systems](https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-tpdin-sc48-20-de-tycon-systems) | crítica |
+| 2026-12-18 | BleepingComputer | [SonicWall warns of critical SMA1000 flaw targeted in attacks](https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/) | crítica |
 | 2026-12-18 | SecurityWeek | [Barracuda Warns of Third Exploited ESG Vulnerability Since November](https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/) | explotada, crítica |
 | 2026-12-18 | INCIBE-CERT | [Corrupción de memoria en Node.js](https://www.incibe.es/incibe-cert/alerta-temprana/avisos/corrupcion-de-memoria-en-nodejs) | crítica |
 | 2026-12-18 | INCIBE-CERT · industrial | [Múltiples vulnerabilidades en HG15 de Tenda Technology Co.](https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-hg15-de-tenda-technology-co) | crítica |
@@ -321,7 +321,7 @@ python main.py
 
 ### Vulnerabilidades de los últimos 7 días
 
-**4558** CVE publicados · **15** ya explotados · **144** urgentes · **435** con CVSS ≥ 9 · **356** paquetes maliciosos en los registros · **0** con exploit en Exploit-DB · **14** explotados desde el primer día
+**4496** CVE publicados · **15** ya explotados · **142** urgentes · **433** con CVSS ≥ 9 · **349** paquetes maliciosos en los registros · **0** con exploit en Exploit-DB · **14** explotados desde el primer día
 
 Prioridad: *explotada* (CISA KEV o SSVC «active») > *urgente* (EPSS ≥ 10 %, o CVSS ≥ 9 con EPSS ≥ 1 % o prueba de concepto) > *alta* (CVSS ≥ 7, percentil EPSS ≥ 90 o PoC). Un exploit de Exploit-DB cuenta como prueba de concepto.
 
@@ -357,14 +357,14 @@ Prioridad: *explotada* (CISA KEV o SSVC «active») > *urgente* (EPSS ≥ 10 %, 
 
 | Lenguaje | Estado | Paquetes maliciosos | Avisos críticos / altos |
 |---|---|---|---|
-| JavaScript / TypeScript (npm) | 🔴 paquetes maliciosos | 261 | 5 / 9 |
-| Python (PyPI) | 🔴 paquetes maliciosos | 79 | 1 / 2 |
+| JavaScript / TypeScript (npm) | 🔴 paquetes maliciosos | 260 | 4 / 7 |
+| Python (PyPI) | 🔴 paquetes maliciosos | 80 | 1 / 2 |
 | Java / Kotlin (Maven) | 🟡 avisos altos | 0 | 0 / 2 |
-| .NET (C#) (NuGet) | 🔴 el lenguaje se explota | 0 | 0 / 2 |
-| PHP (Packagist) | 🟡 avisos altos | 0 | 0 / 2 |
+| .NET (C#) (NuGet) | 🔴 el lenguaje se explota | 0 | 0 / 0 |
+| PHP (Packagist) | 🟡 avisos altos | 0 | 0 / 1 |
 | Go (Go modules) | 🔴 paquetes maliciosos | 4 | 0 / 1 |
-| Rust (crates.io) | 🟡 avisos altos | 0 | 0 / 1 |
-| Ruby (RubyGems) | 🔴 paquetes maliciosos | 12 | 0 / 0 |
+| Rust (crates.io) | 🔴 paquetes maliciosos | 3 | 0 / 1 |
+| Ruby (RubyGems) | 🔴 paquetes maliciosos | 2 | 0 / 0 |
 | Erlang / Elixir (Hex) | 🟡 avisos altos | 0 | 0 / 3 |
 | Dart / Flutter (pub.dev) | 🟢 sin alertas | 0 | 0 / 0 |
 | Swift (SwiftPM) | 🟢 sin alertas | 0 | 0 / 0 |
@@ -374,7 +374,7 @@ Prioridad: *explotada* (CISA KEV o SSVC «active») > *urgente* (EPSS ≥ 10 %, 
 
 | Sistema | Estado | CVE nuevos | CVSS ≥ 9 | En KEV (30 días) |
 |---|---|---|---|---|
-| Aplicaciones web y CMS | 🔴 explotación activa | 1079 | 57 | 13 |
+| Aplicaciones web y CMS | 🔴 explotación activa | 1061 | 57 | 13 |
 | Software empresarial | 🔴 explotación activa | 491 | 69 | 8 |
 | Linux | 🔴 explotación activa | 561 | 36 | 2 |
 | Apple (macOS · iOS) | 🔴 explotación activa | 344 | 39 | 2 |
@@ -383,11 +383,11 @@ Prioridad: *explotada* (CISA KEV o SSVC «active») > *urgente* (EPSS ≥ 10 %, 
 | Virtualización y nube | 🔴 explotación activa | 70 | 11 | 3 |
 | Windows y Microsoft | 🔴 explotación activa | 44 | 2 | 4 |
 | Lenguajes y entornos de ejecución | 🔴 explotación activa | 0 | 0 | 1 |
-| Otros | 🔴 explotación activa | 1429 | 120 | 29 |
-| Routers domésticos, IoT y cámaras | 🟠 riesgo alto | 72 | 24 | 0 |
+| Otros | 🔴 explotación activa | 1414 | 118 | 29 |
+| Routers domésticos, IoT y cámaras | 🟠 riesgo alto | 71 | 24 | 0 |
 | IA y agentes (LLM · MCP) | 🟠 riesgo alto | 56 | 5 | 0 |
 | Librerías de código abierto | 🟠 riesgo alto | 46 | 4 | 0 |
 | Android | 🟠 riesgo alto | 9 | 1 | 0 |
 | Industrial (OT · ICS) | 🟠 riesgo alto | 7 | 3 | 0 |
-| Servidores y servicios | 🟢 vigilar | 65 | 0 | 0 |
+| Servidores y servicios | 🟢 vigilar | 37 | 0 | 0 |
 <!-- CTI:END -->

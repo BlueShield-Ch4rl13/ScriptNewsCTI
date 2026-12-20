@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-19 23:53",
+ "generado_utc": "2026-12-20 03:23",
  "ventana_dias": 7,
  "fuentes": {
   "nvd": "ok",
@@ -10,22 +10,22 @@
   "github_advisories": "ok"
  },
  "resumen": {
-  "cves": 4558,
-  "criticos": 435,
+  "cves": 4496,
+  "criticos": 433,
   "explotados": 15,
-  "urgentes": 144,
+  "urgentes": 142,
   "epss_10": 0,
   "sin_puntuar": 344,
   "por_prioridad": {
    "explotada": 15,
-   "urgente": 144,
-   "alta": 2341,
-   "media": 1503,
-   "baja": 555
+   "urgente": 142,
+   "alta": 2310,
+   "media": 1477,
+   "baja": 552
   },
-  "paquetes_maliciosos": 356,
+  "paquetes_maliciosos": 349,
   "exploit_publico": 0,
-  "poc_github": 51,
+  "poc_github": 53,
   "ransomware": 0,
   "dia_cero": 14
  },
@@ -3815,31 +3815,6 @@
    "avisos_total": 0
   },
   {
-   "cve": "CVE-2026-150458",
-   "publicado": "2026-12-13",
-   "prioridad": "urgente",
-   "cvss": 9.3,
-   "gravedad": "critical",
-   "epss": 0.00945,
-   "epss_percentil": 0.6285,
-   "kev": false,
-   "categoria": "otros",
-   "fabricante": "",
-   "cwe": [
-    "CWE-119",
-    "CWE-121"
-   ],
-   "estado_nvd": "Deferred",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "poc",
-   "descripcion": "A security flaw has been discovered in BlackVue K970X Plus 1.003. Impacted is the function main of the file /res/System/www/blackvue_gps.cgi. The manipulation of the argument del results in stack-based buffer overflow. It is possible to launch the attack remotely. The exploit has…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
    "cve": "CVE-2026-152979",
    "publicado": "2026-12-15",
    "prioridad": "urgente",
@@ -4030,30 +4005,6 @@
    "dia_cero": false,
    "explotacion_ssvc": "poc",
    "descripcion": "A flaw has been found in TRENDnet TEW-635BRM up to 20261115. Affected by this vulnerability is an unknown functionality of the component mini_httpd. Executing a manipulation can lead to out-of-bounds write. It is possible to launch the attack remotely. The exploit has been publis…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
-   "cve": "CVE-2026-150454",
-   "publicado": "2026-12-13",
-   "prioridad": "urgente",
-   "cvss": 9.3,
-   "gravedad": "critical",
-   "epss": 0.00658,
-   "epss_percentil": 0.53132,
-   "kev": false,
-   "categoria": "otros",
-   "fabricante": "",
-   "cwe": [
-    "CWE-20"
-   ],
-   "estado_nvd": "Deferred",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "poc",
-   "descripcion": "A vulnerability has been found in NASA Core Flight System up to 7.0.2-rc2-oss. Affected by this issue is the function TO_LAB_ProcessGroundCommand of the file apps/to_lab/fsw/src/to_lab_dispatch.c. Such manipulation leads to improper input validation. The attack can be executed re…",
    "avisos": [],
    "avisos_total": 0
   },
@@ -8632,7 +8583,7 @@
     "CWE-287"
    ],
    "estado_nvd": "Awaiting Analysis",
-   "exploit_publico": null,
+   "exploit_publico": "github",
    "exploitdb": null,
    "ransomware": false,
    "dia_cero": false,
@@ -11591,31 +11542,6 @@
     }
    ],
    "avisos_total": 1
-  },
-  {
-   "cve": "CVE-2026-150457",
-   "publicado": "2026-12-13",
-   "prioridad": "alta",
-   "cvss": 8.5,
-   "gravedad": "high",
-   "epss": 0.0092,
-   "epss_percentil": 0.62048,
-   "kev": false,
-   "categoria": "otros",
-   "fabricante": "",
-   "cwe": [
-    "CWE-77",
-    "CWE-78"
-   ],
-   "estado_nvd": "Deferred",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "poc",
-   "descripcion": "A vulnerability was identified in BlackVue DR590X-2CH 1.010. This issue affects some unknown processing of the file /mnt/nand/System/main_app. The manipulation of the argument sta_ssid leads to os command injection. An attack has to be approached locally. The exploit is publicly …",
-   "avisos": [],
-   "avisos_total": 0
   },
   {
    "cve": "CVE-2026-154419",
@@ -15030,6 +14956,78 @@
    "descripcion": "Improper Control of Filename for Include/Require Statement in PHP Program ('PHP Remote File Inclusion') vulnerability in Eyal Fitoussi GEO my WordPress geo-my-wp allows PHP Local File Inclusion.This issue affects GEO my WordPress: from n/a before 4.5.5.8.",
    "avisos": [],
    "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-138572",
+   "publicado": "2026-12-15",
+   "prioridad": "alta",
+   "cvss": 8.7,
+   "gravedad": "high",
+   "epss": 0.00826,
+   "epss_percentil": 0.59225,
+   "kev": false,
+   "categoria": "otros",
+   "fabricante": "",
+   "cwe": [
+    "CWE-306"
+   ],
+   "estado_nvd": "Deferred",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "Cybozu Remote Service 4.1.0 through 4.1.5 contains a vulnerability where authentication is missing for critical functionality, which allows an attacker who can send crafted packets to the server running the affected product to cause a denial-of-service (DoS) condition.",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-32855",
+   "publicado": "2026-12-18",
+   "prioridad": "alta",
+   "cvss": 8.6,
+   "gravedad": "high",
+   "epss": 0.00826,
+   "epss_percentil": 0.59248,
+   "kev": false,
+   "categoria": "web",
+   "fabricante": "",
+   "cwe": [
+    "CWE-918"
+   ],
+   "estado_nvd": "Deferred",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": null,
+   "descripcion": "IFM (Improved File Manager) before 4.2.0 contains a server-side request forgery vulnerability in the remoteUpload function in src/main.php, where checkUrlSsrf() validates the host returned by parse_url() on the raw URL but the cURL request is made to urldecode() of that URL. An a…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-124677",
+   "publicado": "2026-12-18",
+   "prioridad": "alta",
+   "cvss": 7.2,
+   "gravedad": "high",
+   "epss": 0.00826,
+   "epss_percentil": 0.59231,
+   "kev": false,
+   "categoria": "otros",
+   "fabricante": "",
+   "cwe": [
+    "CWE-78"
+   ],
+   "estado_nvd": "Awaiting Analysis",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "In Progress Flowmon versions prior to 12.5.12, a vulnerability exists whereby an authenticated administrator may supply specially crafted input during system configuration that results in unintended commands being executed on the server.",
+   "avisos": [],
+   "avisos_total": 0
   }
  ],
  "cves_publicados": 600,
@@ -15046,13 +15044,24 @@
     "explotados": [],
     "explotados_total": 0
    },
-   "maliciosos": 261,
+   "maliciosos": 260,
    "maliciosos_mas": false,
-   "avisos": 22,
+   "avisos": 17,
    "avisos_mas": false,
-   "criticos": 5,
-   "altos": 9,
+   "criticos": 4,
+   "altos": 7,
    "ejemplos_maliciosos": [
+    {
+     "ghsa": "GHSA-mpc4-9vg3-j48w",
+     "cve": null,
+     "paquete": "@corca-org/ceal-win32-x64",
+     "resumen": "Malware in @corca-org/ceal-win32-x64",
+     "gravedad": "critical",
+     "cvss": null,
+     "epss": null,
+     "corregido_en": null,
+     "publicado": "2026-12-20"
+    },
     {
      "ghsa": "GHSA-7hvq-hqhp-3ccr",
      "cve": null,
@@ -15096,17 +15105,6 @@
      "epss": null,
      "corregido_en": null,
      "publicado": "2026-12-19"
-    },
-    {
-     "ghsa": "GHSA-wfxq-5mrh-w462",
-     "cve": null,
-     "paquete": "raster-decode",
-     "resumen": "Malicious code in raster-decode (npm)",
-     "gravedad": "critical",
-     "cvss": null,
-     "epss": null,
-     "corregido_en": null,
-     "publicado": "2026-12-19"
     }
    ],
    "ejemplos_graves": [
@@ -15128,7 +15126,7 @@
      "resumen": "Node.js: V8's JSON parser has a use-after-free",
      "gravedad": "critical",
      "cvss": 9.8,
-     "epss": 0.01224,
+     "epss": 0.0479,
      "corregido_en": "26.15.1",
      "publicado": "2026-12-17"
     },
@@ -15150,7 +15148,7 @@
      "resumen": "parse-nested-form-data vulnerable to denial of service via large array indices",
      "gravedad": "high",
      "cvss": 7.5,
-     "epss": 0.01048,
+     "epss": 0.01482,
      "corregido_en": "1.1.0",
      "publicado": "2026-12-14"
     },
@@ -15180,13 +15178,35 @@
     "explotados": [],
     "explotados_total": 0
    },
-   "maliciosos": 79,
+   "maliciosos": 80,
    "maliciosos_mas": false,
    "avisos": 4,
    "avisos_mas": false,
    "criticos": 1,
    "altos": 2,
    "ejemplos_maliciosos": [
+    {
+     "ghsa": "GHSA-4rf9-hwmm-8m28",
+     "cve": null,
+     "paquete": "py-frame-helper",
+     "resumen": "Malicious code in py-frame-helper (PyPI)",
+     "gravedad": "critical",
+     "cvss": null,
+     "epss": null,
+     "corregido_en": null,
+     "publicado": "2026-12-20"
+    },
+    {
+     "ghsa": "GHSA-8j9x-3jqr-pw25",
+     "cve": null,
+     "paquete": "textmint",
+     "resumen": "Malicious code in textmint (PyPI)",
+     "gravedad": "critical",
+     "cvss": null,
+     "epss": null,
+     "corregido_en": null,
+     "publicado": "2026-12-20"
+    },
     {
      "ghsa": "GHSA-54qc-jp5c-6w76",
      "cve": null,
@@ -15214,28 +15234,6 @@
      "cve": null,
      "paquete": "pf-install-canary-parent",
      "resumen": "Malicious code in pf-install-canary-parent (PyPI)",
-     "gravedad": "critical",
-     "cvss": null,
-     "epss": null,
-     "corregido_en": null,
-     "publicado": "2026-12-19"
-    },
-    {
-     "ghsa": "GHSA-vx6j-8mr9-37j9",
-     "cve": null,
-     "paquete": "winsteal216",
-     "resumen": "Malicious code in winsteal216 (PyPI)",
-     "gravedad": "critical",
-     "cvss": null,
-     "epss": null,
-     "corregido_en": null,
-     "publicado": "2026-12-19"
-    },
-    {
-     "ghsa": "GHSA-7x8q-vcq7-67cq",
-     "cve": null,
-     "paquete": "fixlayer213",
-     "resumen": "Malicious code in fixlayer213 (PyPI)",
      "gravedad": "critical",
      "cvss": null,
      "epss": null,
@@ -15307,7 +15305,7 @@
      "resumen": "zserio-runtime: Denial of service via unchecked variable-size array preallocation",
      "gravedad": "high",
      "cvss": 7.5,
-     "epss": 0.00816,
+     "epss": 0.00925,
      "corregido_en": "2.18.2",
      "publicado": "2026-12-18"
     },
@@ -15346,35 +15344,12 @@
    },
    "maliciosos": 0,
    "maliciosos_mas": false,
-   "avisos": 3,
+   "avisos": 0,
    "avisos_mas": false,
    "criticos": 0,
-   "altos": 2,
+   "altos": 0,
    "ejemplos_maliciosos": [],
-   "ejemplos_graves": [
-    {
-     "ghsa": "GHSA-cq3q-3qc2-2cpx",
-     "cve": "CVE-2026-139922",
-     "paquete": "microsoft.native.quic.msquic.schannel, microsoft.native.quic.msquic.openssl",
-     "resumen": "msquic: Remote pre-auth QUIC path-compaction UAF leading to SYSTEM DoS",
-     "gravedad": "high",
-     "cvss": 8.1,
-     "epss": 0.01393,
-     "corregido_en": "2.6.5",
-     "publicado": "2026-12-12"
-    },
-    {
-     "ghsa": "GHSA-g8h8-gjm6-rcx9",
-     "cve": null,
-     "paquete": "Microsoft.NETCore.App.Runtime.win-arm64, Microsoft.NETCore.App.Runtime.win-x64, y 1 más",
-     "resumen": "Microsoft Security Advisory CVE-2026-139922 - Microsoft QUIC Remote Code Execution Vulnerability",
-     "gravedad": "high",
-     "cvss": 8.1,
-     "epss": null,
-     "corregido_en": "10.0.16",
-     "publicado": "2026-12-12"
-    }
-   ],
+   "ejemplos_graves": [],
    "estado": "runtime_explotado"
   },
   {
@@ -15404,23 +15379,12 @@
    },
    "maliciosos": 0,
    "maliciosos_mas": false,
-   "avisos": 4,
+   "avisos": 3,
    "avisos_mas": false,
    "criticos": 0,
-   "altos": 2,
+   "altos": 1,
    "ejemplos_maliciosos": [],
    "ejemplos_graves": [
-    {
-     "ghsa": "GHSA-8hq6-r8cw-gqwh",
-     "cve": "CVE-2026-130175",
-     "paquete": "snipe/snipe-it",
-     "resumen": "Snipe-IT: FMCS tenant isolation bypass for company-less users — regression of GHSA-jqgw-vpjc-86fc via Company::isCurrentUserHasAccess()",
-     "gravedad": "high",
-     "cvss": 8.5,
-     "epss": 0.00878,
-     "corregido_en": "8.8.0",
-     "publicado": "2026-12-12"
-    },
     {
      "ghsa": "GHSA-w8m6-r35w-9xrq",
      "cve": "CVE-2026-59872",
@@ -15526,13 +15490,47 @@
     "explotados": [],
     "explotados_total": 0
    },
-   "maliciosos": 0,
+   "maliciosos": 3,
    "maliciosos_mas": false,
    "avisos": 1,
    "avisos_mas": false,
    "criticos": 0,
    "altos": 1,
-   "ejemplos_maliciosos": [],
+   "ejemplos_maliciosos": [
+    {
+     "ghsa": "GHSA-ch47-2wp5-593x",
+     "cve": null,
+     "paquete": "issuer-node",
+     "resumen": "Malicious code in issuer_node (crates.io)",
+     "gravedad": "critical",
+     "cvss": null,
+     "epss": null,
+     "corregido_en": null,
+     "publicado": "2026-12-20"
+    },
+    {
+     "ghsa": "GHSA-rqp3-4vgq-f49q",
+     "cve": null,
+     "paquete": "numkeys-node",
+     "resumen": "Malicious code in numkeys_node (crates.io)",
+     "gravedad": "critical",
+     "cvss": null,
+     "epss": null,
+     "corregido_en": null,
+     "publicado": "2026-12-20"
+    },
+    {
+     "ghsa": "GHSA-29gv-r3pq-xr2c",
+     "cve": null,
+     "paquete": "numkeys-cli",
+     "resumen": "Malicious code in numkeys_cli (crates.io)",
+     "gravedad": "critical",
+     "cvss": null,
+     "epss": null,
+     "corregido_en": null,
+     "publicado": "2026-12-20"
+    }
+   ],
    "ejemplos_graves": [
     {
      "ghsa": "GHSA-v8x5-rchq-jr47",
@@ -15541,12 +15539,12 @@
      "resumen": "fulgur denial of service via quadratic style processing",
      "gravedad": "high",
      "cvss": 7.5,
-     "epss": 0.00659,
+     "epss": 0.00735,
      "corregido_en": "0.33.0",
      "publicado": "2026-12-17"
     }
    ],
-   "estado": "alto"
+   "estado": "maliciosos"
   },
   {
    "ecosistema": "rubygems",
@@ -15560,7 +15558,7 @@
     "explotados": [],
     "explotados_total": 0
    },
-   "maliciosos": 12,
+   "maliciosos": 2,
    "maliciosos_mas": false,
    "avisos": 0,
    "avisos_mas": false,
@@ -15588,39 +15586,6 @@
      "epss": null,
      "corregido_en": null,
      "publicado": "2026-12-18"
-    },
-    {
-     "ghsa": "GHSA-wjvp-4xc4-2h5w",
-     "cve": null,
-     "paquete": "redmine_slack",
-     "resumen": "Malicious code in redmine_slack (RubyGems)",
-     "gravedad": "critical",
-     "cvss": null,
-     "epss": null,
-     "corregido_en": null,
-     "publicado": "2026-12-12"
-    },
-    {
-     "ghsa": "GHSA-jq88-3q69-4v6q",
-     "cve": null,
-     "paquete": "tillo",
-     "resumen": "Malicious code in tillo (RubyGems)",
-     "gravedad": "critical",
-     "cvss": null,
-     "epss": null,
-     "corregido_en": null,
-     "publicado": "2026-12-12"
-    },
-    {
-     "ghsa": "GHSA-8rvr-83wp-c889",
-     "cve": null,
-     "paquete": "redmine_datetime_field",
-     "resumen": "Malicious code in redmine_datetime_field (RubyGems)",
-     "gravedad": "critical",
-     "cvss": null,
-     "epss": null,
-     "corregido_en": null,
-     "publicado": "2026-12-12"
     }
    ],
    "ejemplos_graves": [],
@@ -15718,7 +15683,7 @@
    },
    "maliciosos": 0,
    "maliciosos_mas": false,
-   "avisos": 1,
+   "avisos": 0,
    "avisos_mas": false,
    "criticos": 0,
    "altos": 0,
@@ -15760,7 +15725,7 @@
    "categoria": "web",
    "nombre": "Aplicaciones web y CMS",
    "estado": "explotacion_activa",
-   "cves": 1079,
+   "cves": 1061,
    "criticos": 57,
    "altos": 305,
    "urgentes": 25,
@@ -16449,10 +16414,10 @@
    "categoria": "otros",
    "nombre": "Otros",
    "estado": "explotacion_activa",
-   "cves": 1429,
-   "criticos": 120,
-   "altos": 563,
-   "urgentes": 52,
+   "cves": 1414,
+   "criticos": 118,
+   "altos": 559,
+   "urgentes": 50,
    "epss_max": 0.0525,
    "fabricantes": [
     "Eclipse",
@@ -16546,7 +16511,7 @@
    "categoria": "iot",
    "nombre": "Routers domésticos, IoT y cámaras",
    "estado": "riesgo_alto",
-   "cves": 72,
+   "cves": 71,
    "criticos": 24,
    "altos": 27,
    "urgentes": 24,
@@ -16813,9 +16778,9 @@
    "categoria": "servidores",
    "nombre": "Servidores y servicios",
    "estado": "vigilar",
-   "cves": 65,
+   "cves": 37,
    "criticos": 0,
-   "altos": 21,
+   "altos": 11,
    "urgentes": 0,
    "epss_max": 0.0102,
    "fabricantes": [
