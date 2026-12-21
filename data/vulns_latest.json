@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-21 00:28",
+ "generado_utc": "2026-12-21 10:10",
  "ventana_dias": 7,
  "fuentes": {
   "nvd": "ok",
@@ -10,22 +10,22 @@
   "github_advisories": "ok"
  },
  "resumen": {
-  "cves": 4875,
-  "criticos": 463,
+  "cves": 4944,
+  "criticos": 480,
   "explotados": 15,
-  "urgentes": 154,
+  "urgentes": 152,
   "epss_10": 0,
-  "sin_puntuar": 446,
+  "sin_puntuar": 387,
   "por_prioridad": {
    "explotada": 15,
-   "urgente": 154,
-   "alta": 2353,
-   "media": 1667,
-   "baja": 686
+   "urgente": 152,
+   "alta": 2398,
+   "media": 1735,
+   "baja": 644
   },
-  "paquetes_maliciosos": 374,
+  "paquetes_maliciosos": 393,
   "exploit_publico": 0,
-  "poc_github": 60,
+  "poc_github": 63,
   "ransomware": 0,
   "dia_cero": 14
  },
@@ -281,7 +281,7 @@
     "CWE-434"
    ],
    "estado_nvd": "Awaiting Analysis",
-   "exploit_publico": null,
+   "exploit_publico": "github",
    "exploitdb": null,
    "ransomware": false,
    "dia_cero": true,
@@ -633,30 +633,6 @@
     }
    ],
    "avisos_total": 2
-  },
-  {
-   "cve": "CVE-2026-151154",
-   "publicado": "2026-12-14",
-   "prioridad": "urgente",
-   "cvss": 9.3,
-   "gravedad": "critical",
-   "epss": 0.04654,
-   "epss_percentil": 0.92185,
-   "kev": false,
-   "categoria": "otros",
-   "fabricante": "",
-   "cwe": [
-    "CWE-78"
-   ],
-   "estado_nvd": "Deferred",
-   "exploit_publico": "github",
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "FusionPBX through 5.6.5 contains an OS command injection vulnerability in the inbound fax hangup hook hangup_rx.lua that allows unauthenticated remote attackers to execute commands via a crafted caller ID name. Attackers can call an inbound fax destination with a whitespace-free …",
-   "avisos": [],
-   "avisos_total": 0
   },
   {
    "cve": "CVE-2026-153034",
@@ -2808,31 +2784,6 @@
    "avisos_total": 1
   },
   {
-   "cve": "CVE-2026-150795",
-   "publicado": "2026-12-14",
-   "prioridad": "urgente",
-   "cvss": 9.3,
-   "gravedad": "critical",
-   "epss": 0.01209,
-   "epss_percentil": 0.70006,
-   "kev": false,
-   "categoria": "iot",
-   "fabricante": "TOTOLINK",
-   "cwe": [
-    "CWE-119",
-    "CWE-121"
-   ],
-   "estado_nvd": "Deferred",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "poc",
-   "descripcion": "A vulnerability was found in TOTOLINK A950RG 4.1.2cu.5204_B20210112/4.1.2cu.5268_B20221104. This affects an unknown function of the file /bin/cste_sub. The manipulation results in stack-based buffer overflow. The attack can be executed remotely. The exploit has been made public a…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
    "cve": "CVE-2026-119314",
    "publicado": "2026-12-17",
    "prioridad": "urgente",
@@ -3929,7 +3880,7 @@
     "CWE-290"
    ],
    "estado_nvd": "Awaiting Analysis",
-   "exploit_publico": null,
+   "exploit_publico": "github",
    "exploitdb": null,
    "ransomware": false,
    "dia_cero": false,
@@ -8752,31 +8703,6 @@
    "avisos_total": 0
   },
   {
-   "cve": "CVE-2026-150796",
-   "publicado": "2026-12-14",
-   "prioridad": "alta",
-   "cvss": 7.7,
-   "gravedad": "high",
-   "epss": 0.0104,
-   "epss_percentil": 0.65718,
-   "kev": false,
-   "categoria": "otros",
-   "fabricante": "",
-   "cwe": [
-    "CWE-401",
-    "CWE-404"
-   ],
-   "estado_nvd": "Deferred",
-   "exploit_publico": "github",
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "poc",
-   "descripcion": "A vulnerability was determined in nfdump up to 1.7.10. This impacts the function Process_ipfix_template_add/Process_ipfix_option_templates of the file src/netflow/ipfix.c of the component IPFIX Parser. This manipulation causes memory leak. The attack is possible to be carried out…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
    "cve": "CVE-2026-138230",
    "publicado": "2026-12-15",
    "prioridad": "alta",
@@ -9187,30 +9113,6 @@
    "dia_cero": false,
    "explotacion_ssvc": "poc",
    "descripcion": "A vulnerability was found in Linksys WRT320N 1.0.05.002. This affects an unknown part of the file /tmUnblock.cgi of the component httpd. The manipulation results in missing authorization. It is possible to launch the attack remotely. The exploit has been made public and could be …",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
-   "cve": "CVE-2026-145195",
-   "publicado": "2026-12-14",
-   "prioridad": "alta",
-   "cvss": 7.5,
-   "gravedad": "high",
-   "epss": 0.01005,
-   "epss_percentil": 0.64754,
-   "kev": false,
-   "categoria": "linux",
-   "fabricante": "Red Hat",
-   "cwe": [
-    "CWE-476"
-   ],
-   "estado_nvd": "Awaiting Analysis",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "A flaw was found in GStreamer's RTSP authentication credential parsing. When an RTSP Digest challenge or Authorization header contains no parameters, a NULL parameter array can be returned and later dereferenced. A remote attacker could cause a denial of service by crashing an RT…",
    "avisos": [],
    "avisos_total": 0
   },
@@ -10035,36 +9937,6 @@
    "descripcion": "The web interface (ipstweb) in Zenitel VSFT before 9.6.3.2 does not require authentication for the user-management forms, which allows remote attackers to read local user accounts, create administrative accounts, and remove access limits from protected URLs via direct requests to…",
    "avisos": [],
    "avisos_total": 0
-  },
-  {
-   "cve": "CVE-2026-151185",
-   "publicado": "2026-12-14",
-   "prioridad": "alta",
-   "cvss": 8.4,
-   "gravedad": "high",
-   "epss": 0.00965,
-   "epss_percentil": 0.63488,
-   "kev": false,
-   "categoria": "otros",
-   "fabricante": "",
-   "cwe": [
-    "CWE-78"
-   ],
-   "estado_nvd": "Awaiting Analysis",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "Vim 9.2.0839 before 9.2.1346 contains an OS command injection vulnerability in runtime/ftplugin/ps1.vim that allows attackers to run PowerShell code because the :GetHelp keywordprg only escapes ASCII single quotes. Attackers can embed typographic quotes such as U+2019 in a crafte…",
-   "avisos": [
-    {
-     "fuente": "ubuntu",
-     "nombre": "Ubuntu",
-     "enlace": "https://ubuntu.com/security/notices/USN-9846-1"
-    }
-   ],
-   "avisos_total": 1
   },
   {
    "cve": "CVE-2026-132555",
@@ -12274,13 +12146,15 @@
    "kev": false,
    "categoria": "android",
    "fabricante": "Android",
-   "cwe": [],
+   "cwe": [
+    "CWE-284"
+   ],
    "estado_nvd": "Received",
    "exploit_publico": null,
    "exploitdb": null,
    "ransomware": false,
    "dia_cero": false,
-   "explotacion_ssvc": null,
+   "explotacion_ssvc": "none",
    "descripcion": "Improper access control in Reminder prior to version 12.5.06.1 in Android 14, 12.6.03.1 in Android 15, 12.7.08.1 in Android 16, and 12.8.01.2 in Android 17 allows remote attackers to access sensitive information.",
    "avisos": [],
    "avisos_total": 0
@@ -12595,30 +12469,6 @@
    "dia_cero": false,
    "explotacion_ssvc": "none",
    "descripcion": "Local privilege escalation due to OS command injection vulnerability. The following products are affected: Acronis Backup extension for Plesk (Linux) before build 1.8.13.666.",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
-   "cve": "CVE-2026-151153",
-   "publicado": "2026-12-14",
-   "prioridad": "alta",
-   "cvss": 8.7,
-   "gravedad": "high",
-   "epss": 0.009,
-   "epss_percentil": 0.61482,
-   "kev": false,
-   "categoria": "otros",
-   "fabricante": "",
-   "cwe": [
-    "CWE-835"
-   ],
-   "estado_nvd": "Awaiting Analysis",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "ImageMagick before 6.9.13-63 and 7.x before 7.1.2-38 contains an infinite loop vulnerability in ReadFITSImage() in coders/fits.c that allows attackers to exhaust CPU via crafted FITS images. Attackers can supply a corrupt compressed FITS stream where read errors never set the EOF…",
    "avisos": [],
    "avisos_total": 0
   },
@@ -15041,6 +14891,151 @@
     }
    ],
    "avisos_total": 1
+  },
+  {
+   "cve": "CVE-2026-146786",
+   "publicado": "2026-12-16",
+   "prioridad": "alta",
+   "cvss": 8.4,
+   "gravedad": "high",
+   "epss": 0.0083,
+   "epss_percentil": 0.59365,
+   "kev": false,
+   "categoria": "web",
+   "fabricante": "Joomla",
+   "cwe": [
+    "CWE-79"
+   ],
+   "estado_nvd": "Deferred",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "Joomla Extension - joomlatools.com - Stored XSS in titles, author names and file extensions in DOCman extension < 6.2.3 - Category titles, document titles, author names and remote link extensions were output without escaping in administrator and frontend views.",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-151162",
+   "publicado": "2026-12-14",
+   "prioridad": "alta",
+   "cvss": 5.5,
+   "gravedad": "medium",
+   "epss": 0.0083,
+   "epss_percentil": 0.59364,
+   "kev": false,
+   "categoria": "web",
+   "fabricante": "",
+   "cwe": [
+    "CWE-22"
+   ],
+   "estado_nvd": "Deferred",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "poc",
+   "descripcion": "A vulnerability was identified in lelong182 FileManager up to a7497307d444f795d4f4186b9704c1b73204cb23. Affected by this vulnerability is the function create_folder/rename_folder of the file application/modules/filemanager/controllers/filemanager.php. Such manipulation leads to p…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-125945",
+   "publicado": "2026-12-14",
+   "prioridad": "alta",
+   "cvss": 7.5,
+   "gravedad": "high",
+   "epss": 0.00828,
+   "epss_percentil": 0.59317,
+   "kev": false,
+   "categoria": "otros",
+   "fabricante": "",
+   "cwe": [
+    "CWE-93"
+   ],
+   "estado_nvd": "Awaiting Analysis",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "In Valkey before 7.2.17, 8.0.x before 8.0.14, 8.1.x before 8.1.13, 9.0.x before 9.0.9, 9.1.x before 9.1.5 and 9.2.x before 9.2.2, when Sentinel runs with both sentinel resolve-hostnames yes and sentinel announce-hostnames yes (both default to no), it keeps an unresolvable address…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-150226",
+   "publicado": "2026-12-14",
+   "prioridad": "alta",
+   "cvss": 7.5,
+   "gravedad": "high",
+   "epss": 0.00828,
+   "epss_percentil": 0.59319,
+   "kev": false,
+   "categoria": "otros",
+   "fabricante": "",
+   "cwe": [
+    "CWE-407"
+   ],
+   "estado_nvd": "Awaiting Analysis",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "image-size prior to 2.1.0 contains a denial of service vulnerability in the PNM parser, where the header handlers decode the entire input as a string, split it into lines, and consume them with repeated Array.prototype.shift() calls. Because each shift() is linear in the remainin…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-153402",
+   "publicado": "2026-12-16",
+   "prioridad": "alta",
+   "cvss": 7.7,
+   "gravedad": "high",
+   "epss": 0.00827,
+   "epss_percentil": 0.59296,
+   "kev": false,
+   "categoria": "iot",
+   "fabricante": "TOTOLINK",
+   "cwe": [
+    "CWE-119",
+    "CWE-121"
+   ],
+   "estado_nvd": "Deferred",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "poc",
+   "descripcion": "A flaw has been found in TOTOLINK EX200 5.2.3c.7200_B20190524. The impacted element is the function Form_Login of the file /bin/lighttpd of the component Management Service. This manipulation of the argument flag causes stack-based buffer overflow. It is possible to initiate the …",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-135013",
+   "publicado": "2026-12-17",
+   "prioridad": "alta",
+   "cvss": 8.8,
+   "gravedad": "high",
+   "epss": 0.00826,
+   "epss_percentil": 0.59249,
+   "kev": false,
+   "categoria": "web",
+   "fabricante": "WordPress (plugins)",
+   "cwe": [
+    "CWE-98"
+   ],
+   "estado_nvd": "Deferred",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "Improper Control of Filename for Include/Require Statement in PHP Program ('PHP Remote File Inclusion') vulnerability in Eyal Fitoussi GEO my WordPress geo-my-wp allows PHP Local File Inclusion.This issue affects GEO my WordPress: from n/a before 4.5.5.8.",
+   "avisos": [],
+   "avisos_total": 0
   }
  ],
  "cves_publicados": 600,
@@ -15057,7 +15052,7 @@
     "explotados": [],
     "explotados_total": 0
    },
-   "maliciosos": 279,
+   "maliciosos": 297,
    "maliciosos_mas": false,
    "avisos": 17,
    "avisos_mas": false,
@@ -15065,59 +15060,59 @@
    "altos": 7,
    "ejemplos_maliciosos": [
     {
-     "ghsa": "GHSA-r886-wp6v-625r",
+     "ghsa": "GHSA-mq87-mqhw-432c",
      "cve": null,
-     "paquete": "tmobile-web-components",
-     "resumen": "Malicious code in tmobile-web-components (npm)",
+     "paquete": "@silonxx/velo-dep-test",
+     "resumen": "Malicious code in @silonxx/velo-dep-test (npm)",
      "gravedad": "critical",
      "cvss": null,
      "epss": null,
      "corregido_en": null,
-     "publicado": "2026-12-20"
+     "publicado": "2026-12-21"
     },
     {
-     "ghsa": "GHSA-hq48-jg8x-c5rg",
+     "ghsa": "GHSA-fxr8-mv7q-6p94",
      "cve": null,
-     "paquete": "tmous-design-system",
-     "resumen": "Malicious code in tmous-design-system (npm)",
+     "paquete": "@dprint/darwin-x64",
+     "resumen": "Malware in @dprint/darwin-x64",
      "gravedad": "critical",
      "cvss": null,
      "epss": null,
      "corregido_en": null,
-     "publicado": "2026-12-20"
+     "publicado": "2026-12-21"
     },
     {
-     "ghsa": "GHSA-3j2g-474j-hmrf",
+     "ghsa": "GHSA-w565-vcmp-jc66",
      "cve": null,
-     "paquete": "tmobile-mfe",
-     "resumen": "Malicious code in tmobile-mfe (npm)",
+     "paquete": "f9d6-probe-depurl2",
+     "resumen": "Malicious code in f9d6-probe-depurl2 (npm)",
      "gravedad": "critical",
      "cvss": null,
      "epss": null,
      "corregido_en": null,
-     "publicado": "2026-12-20"
+     "publicado": "2026-12-21"
     },
     {
-     "ghsa": "GHSA-2m9q-g76m-4457",
+     "ghsa": "GHSA-x2f8-2fvp-pff8",
      "cve": null,
-     "paquete": "tlife-react-components",
-     "resumen": "Malicious code in tlife-react-components (npm)",
+     "paquete": "f9d6-probe-depurl",
+     "resumen": "Malicious code in f9d6-probe-depurl (npm)",
      "gravedad": "critical",
      "cvss": null,
      "epss": null,
      "corregido_en": null,
-     "publicado": "2026-12-20"
+     "publicado": "2026-12-21"
     },
     {
-     "ghsa": "GHSA-5q3g-c39w-753g",
+     "ghsa": "GHSA-67p2-hxq7-7g4j",
      "cve": null,
-     "paquete": "tdds-tmobile-base",
-     "resumen": "Malicious code in tdds-tmobile-base (npm)",
+     "paquete": "tmo-ui",
+     "resumen": "Malicious code in tmo-ui (npm)",
      "gravedad": "critical",
      "cvss": null,
      "epss": null,
      "corregido_en": null,
-     "publicado": "2026-12-20"
+     "publicado": "2026-12-21"
     }
    ],
    "ejemplos_graves": [
@@ -15191,13 +15186,24 @@
     "explotados": [],
     "explotados_total": 0
    },
-   "maliciosos": 85,
+   "maliciosos": 86,
    "maliciosos_mas": false,
    "avisos": 4,
    "avisos_mas": false,
    "criticos": 1,
    "altos": 2,
    "ejemplos_maliciosos": [
+    {
+     "ghsa": "GHSA-78g5-56hv-jxrw",
+     "cve": null,
+     "paquete": "python-lib-tmobile-poptoken-builder",
+     "resumen": "Malicious code in python-lib-tmobile-poptoken-builder (PyPI)",
+     "gravedad": "critical",
+     "cvss": null,
+     "epss": null,
+     "corregido_en": null,
+     "publicado": "2026-12-21"
+    },
     {
      "ghsa": "GHSA-h57g-8rqf-mh3x",
      "cve": null,
@@ -15236,17 +15242,6 @@
      "cve": null,
      "paquete": "pyhrev217",
      "resumen": "Malicious code in pyhrev217 (PyPI)",
-     "gravedad": "critical",
-     "cvss": null,
-     "epss": null,
-     "corregido_en": null,
-     "publicado": "2026-12-20"
-    },
-    {
-     "ghsa": "GHSA-mw67-cwjc-2qq5",
-     "cve": null,
-     "paquete": "pyhrev215",
-     "resumen": "Malicious code in pyhrev215 (PyPI)",
      "gravedad": "critical",
      "cvss": null,
      "epss": null,
@@ -15749,9 +15744,9 @@
    "categoria": "web",
    "nombre": "Aplicaciones web y CMS",
    "estado": "explotacion_activa",
-   "cves": 1168,
-   "criticos": 58,
-   "altos": 332,
+   "cves": 1177,
+   "criticos": 62,
+   "altos": 366,
    "urgentes": 24,
    "epss_max": 0.0335,
    "fabricantes": [
@@ -15943,9 +15938,9 @@
    "categoria": "linux",
    "nombre": "Linux",
    "estado": "explotacion_activa",
-   "cves": 578,
+   "cves": 577,
    "criticos": 36,
-   "altos": 161,
+   "altos": 160,
    "urgentes": 14,
    "epss_max": 0.0446,
    "fabricantes": [
@@ -16246,16 +16241,16 @@
    "categoria": "virtualizacion",
    "nombre": "Virtualización y nube",
    "estado": "explotacion_activa",
-   "cves": 75,
-   "criticos": 12,
+   "cves": 74,
+   "criticos": 15,
    "altos": 40,
    "urgentes": 1,
    "epss_max": 0.024,
    "fabricantes": [
     "AWS",
     "VMware",
-    "Docker",
     "Xen",
+    "Docker",
     "Amazon"
    ],
    "kev_recientes": [
@@ -16321,7 +16316,7 @@
    "estado": "explotacion_activa",
    "cves": 50,
    "criticos": 5,
-   "altos": 29,
+   "altos": 30,
    "urgentes": 1,
    "epss_max": 0.0182,
    "fabricantes": [
@@ -16430,10 +16425,10 @@
    "categoria": "otros",
    "nombre": "Otros",
    "estado": "explotacion_activa",
-   "cves": 1594,
-   "criticos": 125,
-   "altos": 583,
-   "urgentes": 52,
+   "cves": 1609,
+   "criticos": 122,
+   "altos": 592,
+   "urgentes": 51,
    "epss_max": 0.0536,
    "fabricantes": [
     "Eclipse",
@@ -16527,17 +16522,17 @@
    "categoria": "iot",
    "nombre": "Routers domésticos, IoT y cámaras",
    "estado": "riesgo_alto",
-   "cves": 78,
-   "criticos": 31,
-   "altos": 25,
-   "urgentes": 30,
+   "cves": 96,
+   "criticos": 44,
+   "altos": 27,
+   "urgentes": 29,
    "epss_max": 0.0402,
    "fabricantes": [
     "D-Link",
     "Linksys",
-    "Tenda",
     "TOTOLINK",
-    "Trendnet"
+    "Trendnet",
+    "Tenda"
    ],
    "kev_recientes": [],
    "kev_recientes_total": 0,
@@ -16585,7 +16580,7 @@
    "estado": "riesgo_alto",
    "cves": 58,
    "criticos": 5,
-   "altos": 22,
+   "altos": 21,
    "urgentes": 3,
    "epss_max": 0.0134,
    "fabricantes": [
@@ -16688,7 +16683,7 @@
    "categoria": "android",
    "nombre": "Android",
    "estado": "riesgo_alto",
-   "cves": 17,
+   "cves": 18,
    "criticos": 1,
    "altos": 3,
    "urgentes": 1,
@@ -16794,16 +16789,17 @@
    "categoria": "servidores",
    "nombre": "Servidores y servicios",
    "estado": "vigilar",
-   "cves": 41,
+   "cves": 69,
    "criticos": 0,
-   "altos": 11,
+   "altos": 22,
    "urgentes": 0,
    "epss_max": 0.0102,
    "fabricantes": [
     "Ffmpeg",
     "Nginx",
     "Openssl",
-    "Haproxy"
+    "Haproxy",
+    "Openssh"
    ],
    "kev_recientes": [],
    "kev_recientes_total": 0,
