@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-20 21:11",
+ "generado_utc": "2026-12-21 00:28",
  "ventana_dias": 7,
  "tipos": {
   "fabricante": "Fabricantes",
@@ -61,7 +61,7 @@
    "idioma": "fr",
    "url": "https://www.cert.ssi.gouv.fr/avis/feed/",
    "estado": "ok",
-   "avisos": 10
+   "avisos": 9
   },
   {
    "id": "certcc",
@@ -133,7 +133,7 @@
    "idioma": "en",
    "url": "https://cert-portal.siemens.com/productcert/rss/advisories.atom",
    "estado": "ok",
-   "avisos": 8
+   "avisos": 7
   },
   {
    "id": "gitlab",
@@ -160,7 +160,7 @@
    "idioma": "en",
    "url": "https://www.debian.org/security/dsa-long",
    "estado": "ok",
-   "avisos": 12
+   "avisos": 10
   },
   {
    "id": "zdi",
@@ -245,17 +245,17 @@
   }
  ],
  "resumen": {
-  "avisos": 341,
+  "avisos": 337,
   "por_tipo": {
    "noticia": 79,
-   "fabricante": 154,
-   "cert": 90,
+   "fabricante": 151,
+   "cert": 89,
    "exploit": 18
   },
-  "explotados": 64,
+  "explotados": 63,
   "dia_cero": 8,
   "sin_parche": 23,
-  "criticos": 66,
+  "criticos": 67,
   "exploit_publico": 2,
   "cves_citados": 516,
   "fuentes_ok": 25,
@@ -272,26 +272,10 @@
     "siemens",
     "thehackernews"
    ],
-   "avisos": 11,
+   "avisos": 10,
    "kev": true,
    "cvss": null,
    "epss": 0.9984,
-   "ultimo": "2026-12-18T09:28Z"
-  },
-  {
-   "cve": "CVE-2026-145705",
-   "fuentes": [
-    "incibe",
-    "incibe_sci",
-    "securityweek",
-    "seguinfo",
-    "siemens",
-    "thehackernews"
-   ],
-   "avisos": 8,
-   "kev": true,
-   "cvss": null,
-   "epss": 0.80786,
    "ultimo": "2026-12-18T09:28Z"
   },
   {
@@ -309,6 +293,22 @@
    "cvss": 10.0,
    "epss": 0.09849,
    "ultimo": "2026-12-17T13:33Z"
+  },
+  {
+   "cve": "CVE-2026-145705",
+   "fuentes": [
+    "incibe",
+    "incibe_sci",
+    "securityweek",
+    "seguinfo",
+    "siemens",
+    "thehackernews"
+   ],
+   "avisos": 7,
+   "kev": true,
+   "cvss": null,
+   "epss": 0.80786,
+   "ultimo": "2026-12-18T09:28Z"
   },
   {
    "cve": "CVE-2026-105519",
@@ -360,7 +360,7 @@
    ],
    "avisos": 3,
    "kev": false,
-   "cvss": null,
+   "cvss": 9.8,
    "epss": 0.01925,
    "ultimo": "2026-12-18T09:06Z"
   },
@@ -1909,8 +1909,8 @@
    "sin_parche": false,
    "kev": [],
    "explotada": false,
-   "critica": false,
-   "cvss_max": null,
+   "critica": true,
+   "cvss_max": 9.8,
    "epss_max": 0.0192,
    "exploit_publico": false,
    "exploitdb": null
@@ -2173,7 +2173,7 @@
    "kev": [],
    "explotada": false,
    "critica": true,
-   "cvss_max": null,
+   "cvss_max": 9.8,
    "epss_max": 0.0192,
    "exploit_publico": false,
    "exploitdb": null
@@ -2328,8 +2328,8 @@
    "sin_parche": false,
    "kev": [],
    "explotada": false,
-   "critica": false,
-   "cvss_max": null,
+   "critica": true,
+   "cvss_max": 9.8,
    "epss_max": 0.0192,
    "exploit_publico": false,
    "exploitdb": null
@@ -2686,8 +2686,8 @@
    "sin_parche": false,
    "kev": [],
    "explotada": false,
-   "critica": true,
-   "cvss_max": 9.3,
+   "critica": false,
+   "cvss_max": null,
    "epss_max": 0.0082,
    "exploit_publico": false,
    "exploitdb": null
@@ -5264,7 +5264,7 @@
    "kev": [],
    "explotada": false,
    "critica": true,
-   "cvss_max": 9.8,
+   "cvss_max": null,
    "epss_max": 0.0119,
    "exploit_publico": false,
    "exploitdb": null
@@ -6925,7 +6925,7 @@
    "kev": [],
    "explotada": false,
    "critica": true,
-   "cvss_max": 9.8,
+   "cvss_max": null,
    "epss_max": 0.0119,
    "exploit_publico": false,
    "exploitdb": null
@@ -7791,88 +7791,6 @@
    "critica": false,
    "cvss_max": null,
    "epss_max": 0.006,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "cert_fr_avis",
-   "titulo": "Multiples vulnérabilités dans Xen (14 décembre 2026)",
-   "enlace": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1737/",
-   "fecha": "2026-12-14T00:00Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "siemens",
-   "titulo": "SSA-774070 V1.2 (Last Update: 2026-12-14): NemesIIS and iis2bleed Vulnerabilities in Siemens Products",
-   "enlace": "https://cert-portal.siemens.com/productcert/html/ssa-774070.html",
-   "fecha": "2026-12-14T00:00Z",
-   "cves": [
-    "CVE-2026-142748",
-    "CVE-2026-145705"
-   ],
-   "cves_total": 2,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [
-    "CVE-2026-142748",
-    "CVE-2026-145705"
-   ],
-   "explotada": true,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.9984,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "debian",
-   "titulo": "DSA-6713-1 gst-plugins-bad1.0 - security update",
-   "enlace": "https://lists.debian.org/debian-security-announce/2026/msg00636.html",
-   "fecha": "2026-12-14T00:00Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "debian",
-   "titulo": "DSA-6712-1 network-manager-sstp - security update",
-   "enlace": "https://lists.debian.org/debian-security-announce/2026/msg00635.html",
-   "fecha": "2026-12-14T00:00Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
    "exploit_publico": false,
    "exploitdb": null
   }
