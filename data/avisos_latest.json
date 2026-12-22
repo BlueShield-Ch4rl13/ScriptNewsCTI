@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-22 02:44",
+ "generado_utc": "2026-12-22 09:58",
  "ventana_dias": 7,
  "tipos": {
   "fabricante": "Fabricantes",
@@ -14,8 +14,9 @@
    "tipo": "cert",
    "idioma": "es",
    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/feed",
-   "estado": "ok",
-   "avisos": 23
+   "estado": "error",
+   "avisos": 21,
+   "detalle": "ConnectionError: HTTPSConnectionPool(host='www.incibe.es', port=443): Read timed out."
   },
   {
    "id": "incibe_sci",
@@ -24,7 +25,7 @@
    "idioma": "es",
    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/feed",
    "estado": "ok",
-   "avisos": 11
+   "avisos": 9
   },
   {
    "id": "cisa",
@@ -168,7 +169,7 @@
    "idioma": "en",
    "url": "https://www.zerodayinitiative.com/rss/published/",
    "estado": "ok",
-   "avisos": 18
+   "avisos": 17
   },
   {
    "id": "exploitdb",
@@ -222,7 +223,7 @@
    "idioma": "en",
    "url": "https://feeds.feedburner.com/TheHackersNews",
    "estado": "ok",
-   "avisos": 30
+   "avisos": 31
   },
   {
    "id": "bleeping",
@@ -231,7 +232,7 @@
    "idioma": "en",
    "url": "https://www.bleepingcomputer.com/feed/",
    "estado": "ok",
-   "avisos": 14
+   "avisos": 13
   },
   {
    "id": "securityweek",
@@ -240,24 +241,24 @@
    "idioma": "en",
    "url": "https://www.securityweek.com/feed/",
    "estado": "ok",
-   "avisos": 19
+   "avisos": 20
   }
  ],
  "resumen": {
-  "avisos": 309,
+  "avisos": 305,
   "por_tipo": {
+   "noticia": 70,
    "fabricante": 138,
-   "noticia": 69,
-   "cert": 84,
-   "exploit": 18
+   "cert": 80,
+   "exploit": 17
   },
-  "explotados": 54,
-  "dia_cero": 6,
-  "sin_parche": 19,
-  "criticos": 68,
+  "explotados": 51,
+  "dia_cero": 8,
+  "sin_parche": 17,
+  "criticos": 66,
   "exploit_publico": 1,
-  "cves_citados": 486,
-  "fuentes_ok": 26,
+  "cves_citados": 480,
+  "fuentes_ok": 25,
   "fuentes_total": 26
  },
  "mas_citados": [
@@ -278,35 +279,6 @@
    "ultimo": "2026-12-17T13:33Z"
   },
   {
-   "cve": "CVE-2026-142748",
-   "fuentes": [
-    "bleeping",
-    "incibe",
-    "incibe_sci",
-    "siemens",
-    "thehackernews"
-   ],
-   "avisos": 7,
-   "kev": true,
-   "cvss": null,
-   "epss": 0.9984,
-   "ultimo": "2026-12-21T08:57Z"
-  },
-  {
-   "cve": "CVE-2026-145705",
-   "fuentes": [
-    "incibe",
-    "incibe_sci",
-    "securityweek",
-    "siemens"
-   ],
-   "avisos": 5,
-   "kev": true,
-   "cvss": null,
-   "epss": 0.80786,
-   "ultimo": "2026-12-18T09:28Z"
-  },
-  {
    "cve": "CVE-2026-114938",
    "fuentes": [
     "cisa",
@@ -319,6 +291,20 @@
    "cvss": null,
    "epss": 0.72739,
    "ultimo": "2026-12-21T00:00Z"
+  },
+  {
+   "cve": "CVE-2026-145705",
+   "fuentes": [
+    "incibe",
+    "incibe_sci",
+    "securityweek",
+    "siemens"
+   ],
+   "avisos": 4,
+   "kev": true,
+   "cvss": null,
+   "epss": 0.80786,
+   "ultimo": "2026-12-18T09:28Z"
   },
   {
    "cve": "CVE-2026-98432",
@@ -348,6 +334,19 @@
    "ultimo": "2026-12-21T08:42Z"
   },
   {
+   "cve": "CVE-2026-142748",
+   "fuentes": [
+    "incibe",
+    "incibe_sci",
+    "siemens"
+   ],
+   "avisos": 4,
+   "kev": true,
+   "cvss": null,
+   "epss": 0.9984,
+   "ultimo": "2026-12-21T08:57Z"
+  },
+  {
    "cve": "CVE-2026-105519",
    "fuentes": [
     "incibe",
@@ -359,19 +358,6 @@
    "cvss": null,
    "epss": 0.9918,
    "ultimo": "2026-12-18T09:28Z"
-  },
-  {
-   "cve": "CVE-2026-127507",
-   "fuentes": [
-    "incibe",
-    "seguinfo",
-    "zdi"
-   ],
-   "avisos": 3,
-   "kev": false,
-   "cvss": 9.8,
-   "epss": 0.07308,
-   "ultimo": "2026-12-16T11:45Z"
   },
   {
    "cve": "CVE-2026-152654",
@@ -422,9 +408,82 @@
    "cvss": 9.3,
    "epss": 0.01482,
    "ultimo": "2026-12-17T10:21Z"
+  },
+  {
+   "cve": "CVE-2026-121879",
+   "fuentes": [
+    "cisa",
+    "zdi"
+   ],
+   "avisos": 2,
+   "kev": false,
+   "cvss": null,
+   "epss": 0.01027,
+   "ultimo": "2026-12-17T06:00Z"
   }
  ],
  "avisos": [
+  {
+   "fuente": "thehackernews",
+   "titulo": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+   "enlace": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+   "fecha": "2026-12-22T08:51Z",
+   "cves": [],
+   "cves_total": 0,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "securityweek",
+   "titulo": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
+   "enlace": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
+   "fecha": "2026-12-22T07:06Z",
+   "cves": [
+    "CVE-2026-145459"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": true,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "thehackernews",
+   "titulo": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+   "enlace": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+   "fecha": "2026-12-22T02:39Z",
+   "cves": [
+    "CVE-2026-145459"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": true,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
   {
    "fuente": "cisco",
    "titulo": "Vulnerabilities in nginx Affecting Cisco Products: November 2026",
@@ -2343,48 +2402,6 @@
    "exploitdb": null
   },
   {
-   "fuente": "incibe",
-   "titulo": "Omisión de autenticación en SMA 1000 de SonicWall",
-   "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/omision-de-autenticacion-en-sma-1000-de-sonicwall",
-   "fecha": "2026-12-18T09:06Z",
-   "cves": [
-    "CVE-2026-152654"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": true,
-   "cvss_max": 9.8,
-   "epss_max": 0.0199,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "incibe",
-   "titulo": "Corrupción de memoria en Node.js",
-   "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/corrupcion-de-memoria-en-nodejs",
-   "fecha": "2026-12-18T09:06Z",
-   "cves": [
-    "CVE-2026-143945"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": true,
-   "cvss_max": 9.8,
-   "epss_max": 0.0479,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
    "fuente": "incibe_sci",
    "titulo": "Escritura fuera de límites en productos de Sprecher Automation",
    "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/escritura-fuera-de-limites-en-productos-de-sprecher-automation",
@@ -2424,6 +2441,48 @@
    "critica": true,
    "cvss_max": 9.3,
    "epss_max": 0.01,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "incibe",
+   "titulo": "Omisión de autenticación en SMA 1000 de SonicWall",
+   "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/omision-de-autenticacion-en-sma-1000-de-sonicwall",
+   "fecha": "2026-12-18T09:06Z",
+   "cves": [
+    "CVE-2026-152654"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": true,
+   "cvss_max": 9.8,
+   "epss_max": 0.0199,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "incibe",
+   "titulo": "Corrupción de memoria en Node.js",
+   "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/corrupcion-de-memoria-en-nodejs",
+   "fecha": "2026-12-18T09:06Z",
+   "cves": [
+    "CVE-2026-143945"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": true,
+   "cvss_max": 9.8,
+   "epss_max": 0.0479,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -7037,166 +7096,6 @@
    "critica": false,
    "cvss_max": null,
    "epss_max": 0.011,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "thehackernews",
-   "titulo": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
-   "enlace": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
-   "fecha": "2026-12-15T09:27Z",
-   "cves": [
-    "CVE-2026-142748"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": true,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [
-    "CVE-2026-142748"
-   ],
-   "explotada": true,
-   "critica": true,
-   "cvss_max": null,
-   "epss_max": 0.9984,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "bleeping",
-   "titulo": "Hackers automate NemesIIS exploitation with self-spreading malware",
-   "enlace": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
-   "fecha": "2026-12-15T08:55Z",
-   "cves": [
-    "CVE-2026-142748"
-   ],
-   "cves_total": 1,
-   "texto_explotada": true,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [
-    "CVE-2026-142748"
-   ],
-   "explotada": true,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.9984,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "incibe",
-   "titulo": "Múltiples vulnerabilidades en Clibo Manager de Quantico Web",
-   "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-clibo-manager-de-quantico-web",
-   "fecha": "2026-12-15T08:46Z",
-   "cves": [
-    "CVE-2026-133722",
-    "CVE-2026-133724",
-    "CVE-2026-133723",
-    "CVE-2026-133725",
-    "CVE-2026-133726",
-    "CVE-2026-133727"
-   ],
-   "cves_total": 6,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": true,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.007,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "incibe_sci",
-   "titulo": "Omisión de autenticación en GX Works3 de Mitsubishi Electric",
-   "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/evasion-de-autenticacion-en-gx-works3-de-mitsubishi-electric",
-   "fecha": "2026-12-15T08:21Z",
-   "cves": [
-    "CVE-2026-128787"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0034,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "incibe_sci",
-   "titulo": "Múltiples vulnerabilidades en productos de Siemens",
-   "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-siemens-2",
-   "fecha": "2026-12-15T08:21Z",
-   "cves": [
-    "CVE-2026-142748",
-    "CVE-2026-145705"
-   ],
-   "cves_total": 2,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [
-    "CVE-2026-142748",
-    "CVE-2026-145705"
-   ],
-   "explotada": true,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.9984,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "incibe",
-   "titulo": "Divulgación de información confidencial en la API de Kubysoft",
-   "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/divulgacion-de-informacion-confidencial-en-la-api-de-kubysoft",
-   "fecha": "2026-12-15T08:16Z",
-   "cves": [
-    "CVE-2026-132146"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": true,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.007,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "zdi",
-   "titulo": "ZDI-26-1268: Oracle Database XML DB Authorization Parsing Integer Underflow Remote Code Execution Vulnerability",
-   "enlace": "http://www.zerodayinitiative.com/advisories/ZDI-26-1268/",
-   "fecha": "2026-12-15T06:00Z",
-   "cves": [
-    "CVE-2026-127507"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": true,
-   "cvss_max": 9.8,
-   "epss_max": 0.0731,
    "exploit_publico": false,
    "exploitdb": null
   }

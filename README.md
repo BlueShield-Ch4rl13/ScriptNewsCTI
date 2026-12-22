@@ -223,17 +223,16 @@ python main.py
 ## 📊 Datos en vivo
 
 <!-- CTI:START -->
-**Última actualización:** 2026-12-22 02:44 UTC · **IOCs recolectados:** 2192 · **CVEs KEV recientes:** 48
+**Última actualización:** 2026-12-22 09:58 UTC · **IOCs recolectados:** 1977 · **CVEs KEV recientes:** 48
 
 ### Últimos IOCs (defangueados, máx. 25)
 
 | Score | Gravedad | IOC | Tipo | Amenaza | Fuente | Visto |
 |---|---|---|---|---|---|---|
 | 76 (alta) | alta | `45[.]9[.]156[.]209:59666` | ip:port | Mirai | ThreatFox | 2026-12-21 09:47:40 UTC |
-| 75 (alta) | alta | `45[.]135[.]193[.]125:1302` | ip:port | Mirai | ThreatFox | 2026-12-21 07:48:33 UTC |
-| 72 (alta) | media | `149[.]245[.]193[.]90:9` | ip:port | XMRIG | ThreatFox | 2026-12-21 08:23:02 UTC |
-| 64 (media) | alta | `176[.]97[.]212[.]100:24381` | ip:port | Mirai | ThreatFox | 2026-12-21 08:22:49 UTC |
-| 64 (media) | alta | `193[.]187[.]101[.]227:52544` | ip:port | Mirai | ThreatFox | 2026-12-21 08:22:27 UTC |
+| 68 (media) | media | `185[.]177[.]72[.]43:80` | ip:port | Unknown malware | ThreatFox | 2026-12-22 06:28:54 UTC |
+| 65 (media) | media | `hxxp://157[.]211[.]126[.]243:52101/i` | url | Mozi | ThreatFox, URLhaus | 2026-12-22 09:44:00 UTC |
+| 61 (media) | media | `hxxp://87[.]2[.]153[.]25:34890/i` | url | Mozi | ThreatFox, URLhaus | 2026-12-22 09:43:58 UTC |
 | 60 (media) | media | `33390d038a90aed7bcf7f5729e72c6b5a9db3c4d11cdd141216df9e3b9180eb7` | filehash-sha256 | AMOS | ThreatFox | 2026-12-22 02:28:52 UTC |
 | 60 (media) | media | `369c9896d6a3004615de8f12da686ef90bc5f9d70391baafa2385a03a14a1314` | filehash-sha256 | AMOS | ThreatFox | 2026-12-22 02:27:36 UTC |
 | 60 (media) | media | `f76b48ea57bff40ccca8f09dd64dd2d2fb47b5fe59b408ad894b65b198050900` | filehash-sha256 | AMOS | ThreatFox | 2026-12-22 02:26:22 UTC |
@@ -243,17 +242,18 @@ python main.py
 | 60 (media) | media | `ce3f22005cbd3e4aeaccd928a07971fa3da4cfcf0f7ef86b9bdca60d1ce52aea` | filehash-sha256 | AMOS | ThreatFox | 2026-12-22 02:10:22 UTC |
 | 60 (media) | media | `aa0b18508a413999e0be21c8c76b8daba66952c562567498affa310cea7988c1` | filehash-sha256 | AMOS | ThreatFox | 2026-12-22 02:04:57 UTC |
 | 60 (media) | media | `83de517530fe80521a32349a5052dd8dd8095e219bbc88816ce7665a68d17672` | filehash-sha256 | AMOS | ThreatFox | 2026-12-22 02:01:26 UTC |
-| 60 (media) | media | `192[.]253[.]226[.]114:8445` | ip:port | Unknown malware | ThreatFox | 2026-12-21 09:44:44 UTC |
+| 59 (media) | media | `c84615bfca83ebf85c4e48ee2ded23841046f5eaeaab7867d9b601961d6efdf0` | filehash-sha256 | Unknown malware | ThreatFox | 2026-12-22 05:03:55 UTC |
 | 59 (media) | media | `1360f21c13defb6abfb70dc2302a4790443738bb93954924b8b5f6db630f1696` | filehash-sha256 | AMOS | ThreatFox | 2026-12-22 02:25:07 UTC |
-| 59 (media) | media | `c84615bfca83ebf85c4e48ee2ded23841046f5eaeaab7867d9b601961d6efdf0` | filehash-sha256 | Unknown malware | ThreatFox | 2026-12-22 02:17:56 UTC |
 | 59 (media) | media | `106[.]75[.]60[.]229:24242` | ip:port | Unknown malware | ThreatFox | 2026-12-21 20:26:10 UTC |
-| 59 (media) | alta | `110[.]34[.]29[.]8:50624` | ip:port | Mirai | ThreatFox | 2026-12-21 07:48:45 UTC |
+| 58 (media) | alta | `hxxp://43[.]161[.]243[.]73:28080/c2[.]sh` | url | Unknown Loader | ThreatFox | 2026-12-22 09:44:03 UTC |
+| 58 (media) | alta | `3fe0db771a5f010e9f0900ff8e349609d71d87ac2654559ee71c0c576164bfc2` | filehash-sha256 | Unknown Loader | ThreatFox | 2026-12-22 05:03:17 UTC |
+| 58 (media) | alta | `hxxp://2[.]26[.]145[.]136:8091/[.]Sx86_64` | url | Unknown Loader | ThreatFox | 2026-12-22 05:03:17 UTC |
 | 58 (media) | alta | `103[.]215[.]218[.]5:10473` | ip:port | NjRAT | ThreatFox | 2026-12-22 02:15:04 UTC |
-| 58 (media) | alta | `3fe0db771a5f010e9f0900ff8e349609d71d87ac2654559ee71c0c576164bfc2` | filehash-sha256 | Unknown Loader | ThreatFox | 2026-12-21 20:26:44 UTC |
-| 58 (media) | alta | `hxxp://2[.]26[.]145[.]136:8091/[.]Sx86_64` | url | Unknown Loader | ThreatFox | 2026-12-21 20:26:43 UTC |
-| 58 (media) | alta | `1125A2C04CA729FA0C53787F22FE28B561D7EA72E479806F1C99E775B8DD833D` | filehash-sha256 | Mirai | ThreatFox | 2026-12-21 07:49:26 UTC |
-| 58 (media) | critica | `43[.]133[.]248[.]198:5443` | ip:port | Cobalt Strike | ThreatFox | 2026-12-21 07:49:20 UTC |
+| 57 (media) | alta | `hxxp://149[.]245[.]193[.]189:8000/w5probe[.]sh` | url | Unknown Loader | ThreatFox | 2026-12-22 05:03:17 UTC |
+| 57 (media) | media | `hxxps://roshaders[.]cc/api/execute` | url | Unknown malware | ThreatFox | 2026-12-22 05:03:16 UTC |
 | 57 (media) | media | `43[.]106[.]51[.]119:443` | ip:port | Unknown malware | ThreatFox | 2026-12-22 00:22:39 UTC |
+| 56 (media) | media | `172[.]234[.]157[.]199:8443` | ip:port | Evilginx | ThreatFox | 2026-12-22 09:44:24 UTC |
+| 56 (media) | alta | `hxxp://82[.]39[.]155[.]169/mipsel` | url | Mirai | ThreatFox | 2026-12-22 09:44:03 UTC |
 
 ### CVEs explotados activamente (CISA KEV, últimos 14 días)
 
@@ -287,12 +287,14 @@ python main.py
 
 ### Avisos de seguridad de los últimos 7 días
 
-**309** avisos de 26/26 fuentes (fabricantes, CERT, exploits y noticias) · **54** de algo que ya se explota · **6** de día cero · **19** sin parche
+**305** avisos de 25/26 fuentes (fabricantes, CERT, exploits y noticias) · **51** de algo que ya se explota · **8** de día cero · **17** sin parche
 
-**Lo más citado:** CVE-2026-131524 (6 fuentes, KEV) · CVE-2026-142748 (5 fuentes, KEV) · CVE-2026-145705 (4 fuentes, KEV) · CVE-2026-114938 (4 fuentes) · CVE-2026-98432 (4 fuentes) · CVE-2026-111497 (3 fuentes, KEV) · CVE-2026-105519 (3 fuentes, KEV) · CVE-2026-127507 (3 fuentes)
+**Lo más citado:** CVE-2026-131524 (6 fuentes, KEV) · CVE-2026-114938 (4 fuentes) · CVE-2026-145705 (4 fuentes, KEV) · CVE-2026-98432 (4 fuentes) · CVE-2026-111497 (3 fuentes, KEV) · CVE-2026-142748 (3 fuentes, KEV) · CVE-2026-105519 (3 fuentes, KEV) · CVE-2026-152654 (3 fuentes)
 
 | Fecha | Fuente | Aviso | Señales |
 |---|---|---|---|
+| 2026-12-22 | SecurityWeek | [Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack](https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/) | día cero |
+| 2026-12-22 | The Hacker News | [Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks](https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html) | día cero |
 | 2026-12-21 | CERT-EU | [2026-029: Critical Vulnerability in Keycloak](https://cert.europa.eu/publications/security-advisories/2026-029/) | crítica |
 | 2026-12-21 | Ubuntu | [USN-9847-2: Linux kernel (Raspberry Pi) vulnerabilities](https://ubuntu.com/security/notices/USN-9847-2) | explotada |
 | 2026-12-21 | Ubuntu | [USN-9888-1: PHP vulnerabilities](https://ubuntu.com/security/notices/USN-9888-1) | crítica |
@@ -316,12 +318,10 @@ python main.py
 | 2026-12-18 | INCIBE-CERT · industrial | [Múltiples vulnerabilidades en TPDIN-SC48-20 de Tycon Systems](https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-tpdin-sc48-20-de-tycon-systems) | crítica |
 | 2026-12-18 | BleepingComputer | [SonicWall warns of critical SMA1000 flaw targeted in attacks](https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/) | crítica |
 | 2026-12-18 | SecurityWeek | [Barracuda Warns of Third Exploited ESG Vulnerability Since November](https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/) | explotada, crítica |
-| 2026-12-18 | INCIBE-CERT | [Omisión de autenticación en SMA 1000 de SonicWall](https://www.incibe.es/incibe-cert/alerta-temprana/avisos/omision-de-autenticacion-en-sma-1000-de-sonicwall) | crítica |
-| 2026-12-18 | INCIBE-CERT | [Corrupción de memoria en Node.js](https://www.incibe.es/incibe-cert/alerta-temprana/avisos/corrupcion-de-memoria-en-nodejs) | crítica |
 
 ### Vulnerabilidades de los últimos 7 días
 
-**4727** CVE publicados · **15** ya explotados · **145** urgentes · **458** con CVSS ≥ 9 · **343** paquetes maliciosos en los registros · **0** con exploit en Exploit-DB · **14** explotados desde el primer día
+**4729** CVE publicados · **15** ya explotados · **144** urgentes · **468** con CVSS ≥ 9 · **353** paquetes maliciosos en los registros · **0** con exploit en Exploit-DB · **14** explotados desde el primer día
 
 Prioridad: *explotada* (CISA KEV o SSVC «active») > *urgente* (EPSS ≥ 10 %, o CVSS ≥ 9 con EPSS ≥ 1 % o prueba de concepto) > *alta* (CVSS ≥ 7, percentil EPSS ≥ 90 o PoC). Un exploit de Exploit-DB cuenta como prueba de concepto.
 
@@ -357,13 +357,13 @@ Prioridad: *explotada* (CISA KEV o SSVC «active») > *urgente* (EPSS ≥ 10 %, 
 
 | Lenguaje | Estado | Paquetes maliciosos | Avisos críticos / altos |
 |---|---|---|---|
-| JavaScript / TypeScript (npm) | 🔴 paquetes maliciosos | 242 | 2 / 5 |
-| Python (PyPI) | 🔴 paquetes maliciosos | 91 | 1 / 3 |
+| JavaScript / TypeScript (npm) | 🔴 paquetes maliciosos | 247 | 2 / 5 |
+| Python (PyPI) | 🔴 paquetes maliciosos | 93 | 1 / 3 |
 | Java / Kotlin (Maven) | 🟡 avisos altos | 0 | 0 / 4 |
 | .NET (C#) (NuGet) | 🔴 el lenguaje se explota | 0 | 0 / 0 |
 | PHP (Packagist) | 🟡 avisos altos | 0 | 0 / 1 |
 | Go (Go modules) | 🔴 paquetes maliciosos | 4 | 0 / 2 |
-| Rust (crates.io) | 🔴 paquetes maliciosos | 4 | 0 / 1 |
+| Rust (crates.io) | 🔴 paquetes maliciosos | 7 | 0 / 1 |
 | Ruby (RubyGems) | 🔴 paquetes maliciosos | 2 | 0 / 0 |
 | Erlang / Elixir (Hex) | 🟡 avisos altos | 0 | 0 / 3 |
 | Dart / Flutter (pub.dev) | 🟢 sin alertas | 0 | 0 / 0 |
@@ -374,20 +374,20 @@ Prioridad: *explotada* (CISA KEV o SSVC «active») > *urgente* (EPSS ≥ 10 %, 
 
 | Sistema | Estado | CVE nuevos | CVSS ≥ 9 | En KEV (30 días) |
 |---|---|---|---|---|
-| Aplicaciones web y CMS | 🔴 explotación activa | 1288 | 67 | 13 |
+| Aplicaciones web y CMS | 🔴 explotación activa | 1286 | 67 | 13 |
 | Software empresarial | 🔴 explotación activa | 498 | 71 | 6 |
-| Linux | 🔴 explotación activa | 563 | 32 | 2 |
-| Red, VPN y firewalls | 🔴 explotación activa | 27 | 7 | 11 |
+| Linux | 🔴 explotación activa | 568 | 32 | 2 |
+| Red, VPN y firewalls | 🔴 explotación activa | 26 | 7 | 11 |
 | Navegadores | 🔴 explotación activa | 259 | 60 | 1 |
 | Virtualización y nube | 🔴 explotación activa | 70 | 15 | 2 |
 | Windows y Microsoft | 🔴 explotación activa | 52 | 5 | 4 |
-| Apple (macOS · iOS) | 🔴 explotación activa | 15 | 1 | 2 |
+| Apple (macOS · iOS) | 🔴 explotación activa | 14 | 0 | 2 |
 | Lenguajes y entornos de ejecución | 🔴 explotación activa | 0 | 0 | 1 |
-| Otros | 🔴 explotación activa | 1611 | 133 | 29 |
-| Routers domésticos, IoT y cámaras | 🟠 riesgo alto | 103 | 47 | 0 |
+| Otros | 🔴 explotación activa | 1611 | 143 | 29 |
+| Routers domésticos, IoT y cámaras | 🟠 riesgo alto | 105 | 49 | 0 |
 | Librerías de código abierto | 🟠 riesgo alto | 86 | 9 | 0 |
 | IA y agentes (LLM · MCP) | 🟠 riesgo alto | 63 | 7 | 0 |
 | Android | 🟠 riesgo alto | 18 | 1 | 0 |
-| Industrial (OT · ICS) | 🟠 riesgo alto | 6 | 3 | 0 |
+| Industrial (OT · ICS) | 🟠 riesgo alto | 5 | 2 | 0 |
 | Servidores y servicios | 🟢 vigilar | 68 | 0 | 0 |
 <!-- CTI:END -->
