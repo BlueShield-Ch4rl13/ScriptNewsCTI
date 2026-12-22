@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-21 20:53",
+ "generado_utc": "2026-12-22 02:44",
  "ventana_dias": 7,
  "tipos": {
   "fabricante": "Fabricantes",
@@ -60,7 +60,7 @@
    "idioma": "fr",
    "url": "https://www.cert.ssi.gouv.fr/avis/feed/",
    "estado": "ok",
-   "avisos": 9
+   "avisos": 8
   },
   {
    "id": "certcc",
@@ -132,7 +132,7 @@
    "idioma": "en",
    "url": "https://cert-portal.siemens.com/productcert/rss/advisories.atom",
    "estado": "ok",
-   "avisos": 7
+   "avisos": 6
   },
   {
    "id": "gitlab",
@@ -141,7 +141,7 @@
    "idioma": "en",
    "url": "https://about.gitlab.com/security-releases.xml",
    "estado": "ok",
-   "avisos": 1
+   "avisos": 0
   },
   {
    "id": "ubuntu",
@@ -150,7 +150,7 @@
    "idioma": "en",
    "url": "https://ubuntu.com/security/notices/rss.xml",
    "estado": "ok",
-   "avisos": 46
+   "avisos": 43
   },
   {
    "id": "debian",
@@ -159,7 +159,7 @@
    "idioma": "en",
    "url": "https://www.debian.org/security/dsa-long",
    "estado": "ok",
-   "avisos": 14
+   "avisos": 13
   },
   {
    "id": "zdi",
@@ -231,7 +231,7 @@
    "idioma": "en",
    "url": "https://www.bleepingcomputer.com/feed/",
    "estado": "ok",
-   "avisos": 15
+   "avisos": 14
   },
   {
    "id": "securityweek",
@@ -244,19 +244,19 @@
   }
  ],
  "resumen": {
-  "avisos": 317,
+  "avisos": 309,
   "por_tipo": {
-   "noticia": 70,
-   "cert": 85,
-   "fabricante": 144,
+   "fabricante": 138,
+   "noticia": 69,
+   "cert": 84,
    "exploit": 18
   },
-  "explotados": 55,
+  "explotados": 54,
   "dia_cero": 6,
   "sin_parche": 19,
-  "criticos": 66,
+  "criticos": 68,
   "exploit_publico": 1,
-  "cves_citados": 491,
+  "cves_citados": 486,
   "fuentes_ok": 26,
   "fuentes_total": 26
  },
@@ -425,6 +425,31 @@
   }
  ],
  "avisos": [
+  {
+   "fuente": "cisco",
+   "titulo": "Vulnerabilities in nginx Affecting Cisco Products: November 2026",
+   "enlace": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
+   "fecha": "2026-12-21T21:31Z",
+   "cves": [
+    "CVE-2026-113425",
+    "CVE-2026-121810",
+    "CVE-2026-123007",
+    "CVE-2026-123633",
+    "CVE-2026-123634"
+   ],
+   "cves_total": 5,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.9065,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
   {
    "fuente": "thehackernews",
    "titulo": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
@@ -715,6 +740,31 @@
    "critica": false,
    "cvss_max": null,
    "epss_max": 0.7274,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "debian",
+   "titulo": "DSA-6728-1 webkit2gtk - security update",
+   "enlace": "https://lists.debian.org/debian-security-announce/2026/msg00651.html",
+   "fecha": "2026-12-21T00:00Z",
+   "cves": [
+    "CVE-2026-112702",
+    "CVE-2026-113949",
+    "CVE-2026-132500",
+    "CVE-2026-146739",
+    "CVE-2026-154236"
+   ],
+   "cves_total": 5,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.005,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -1064,27 +1114,6 @@
   },
   {
    "fuente": "paloalto",
-   "titulo": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
-   "enlace": "https://security.paloaltonetworks.com/CVE-2026-0339",
-   "fecha": "2026-12-19T00:20Z",
-   "cves": [
-    "CVE-2026-0339"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0025,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "paloalto",
    "titulo": "CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)",
    "enlace": "https://security.paloaltonetworks.com/CVE-2026-0332",
    "fecha": "2026-12-19T00:20Z",
@@ -1122,6 +1151,27 @@
    "critica": false,
    "cvss_max": null,
    "epss_max": 0.007,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "paloalto",
+   "titulo": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
+   "enlace": "https://security.paloaltonetworks.com/CVE-2026-0339",
+   "fecha": "2026-12-19T00:20Z",
+   "cves": [
+    "CVE-2026-0339"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0025,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -2809,31 +2859,6 @@
    "exploitdb": null
   },
   {
-   "fuente": "cisco",
-   "titulo": "Vulnerabilities in nginx Affecting Cisco Products: November 2026",
-   "enlace": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
-   "fecha": "2026-12-17T20:53Z",
-   "cves": [
-    "CVE-2026-113425",
-    "CVE-2026-121810",
-    "CVE-2026-123007",
-    "CVE-2026-123633",
-    "CVE-2026-123634"
-   ],
-   "cves_total": 5,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.9065,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
    "fuente": "thehackernews",
    "titulo": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
    "enlace": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
@@ -3084,8 +3109,8 @@
    "sin_parche": false,
    "kev": [],
    "explotada": false,
-   "critica": false,
-   "cvss_max": null,
+   "critica": true,
+   "cvss_max": 9.3,
    "epss_max": 0.0082,
    "exploit_publico": false,
    "exploitdb": null
@@ -3606,8 +3631,8 @@
    "sin_parche": false,
    "kev": [],
    "explotada": false,
-   "critica": false,
-   "cvss_max": null,
+   "critica": true,
+   "cvss_max": 9.3,
    "epss_max": 0.0083,
    "exploit_publico": false,
    "exploitdb": null
@@ -4213,7 +4238,7 @@
    "kev": [],
    "explotada": false,
    "critica": false,
-   "cvss_max": 7.5,
+   "cvss_max": null,
    "epss_max": 0.0147,
    "exploit_publico": false,
    "exploitdb": null
@@ -4234,7 +4259,7 @@
    "kev": [],
    "explotada": false,
    "critica": false,
-   "cvss_max": 7.5,
+   "cvss_max": null,
    "epss_max": 0.0127,
    "exploit_publico": false,
    "exploitdb": null
@@ -5835,8 +5860,8 @@
    "sin_parche": false,
    "kev": [],
    "explotada": false,
-   "critica": false,
-   "cvss_max": null,
+   "critica": true,
+   "cvss_max": 9.9,
    "epss_max": 0.0081,
    "exploit_publico": false,
    "exploitdb": null
@@ -7172,195 +7197,6 @@
    "critica": true,
    "cvss_max": 9.8,
    "epss_max": 0.0731,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "ubuntu",
-   "titulo": "USN-9805-1: UnRAR vulnerabilities",
-   "enlace": "https://ubuntu.com/security/notices/USN-9805-1",
-   "fecha": "2026-12-15T00:43Z",
-   "cves": [
-    "CVE-2017-12938",
-    "CVE-2017-12940",
-    "CVE-2017-12941",
-    "CVE-2017-12942",
-    "CVE-2017-20006",
-    "CVE-2018-25018",
-    "CVE-2022-30333",
-    "CVE-2024-33899",
-    "CVE-2026-14191"
-   ],
-   "cves_total": 9,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [
-    "CVE-2022-30333"
-   ],
-   "explotada": true,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.9923,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "ubuntu",
-   "titulo": "USN-9804-1: Sudo vulnerabilities",
-   "enlace": "https://ubuntu.com/security/notices/USN-9804-1",
-   "fecha": "2026-12-15T00:38Z",
-   "cves": [
-    "CVE-2015-8239",
-    "CVE-2026-149763",
-    "CVE-2026-150135"
-   ],
-   "cves_total": 3,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.013,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "cert_fr_avis",
-   "titulo": "Vulnérabilité dans GitLab (15 décembre 2026)",
-   "enlace": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1738/",
-   "fecha": "2026-12-15T00:00Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "siemens",
-   "titulo": "SSA-944461 V1.0: SSH Vulnerability in Siveillance Intrusion",
-   "enlace": "https://cert-portal.siemens.com/productcert/html/ssa-944461.html",
-   "fecha": "2026-12-15T00:00Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "gitlab",
-   "titulo": "GitLab Critical Patch Release: 19.6.4, 19.5.11, 19.4.13",
-   "enlace": "https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-4-released/",
-   "fecha": "2026-12-15T00:00Z",
-   "cves": [
-    "CVE-2026-151084"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": true,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": true,
-   "cvss_max": null,
-   "epss_max": 0.0119,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "debian",
-   "titulo": "DSA-6715-1 wpa - security update",
-   "enlace": "https://lists.debian.org/debian-security-announce/2026/msg00638.html",
-   "fecha": "2026-12-15T00:00Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "debian",
-   "titulo": "DSA-6714-1 shadow - security update",
-   "enlace": "https://lists.debian.org/debian-security-announce/2026/msg00637.html",
-   "fecha": "2026-12-15T00:00Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "ubuntu",
-   "titulo": "USN-9803-1: Lua vulnerability",
-   "enlace": "https://ubuntu.com/security/notices/USN-9803-1",
-   "fecha": "2026-12-14T22:04Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "bleeping",
-   "titulo": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
-   "enlace": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
-   "fecha": "2026-12-14T21:56Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
    "exploit_publico": false,
    "exploitdb": null
   }
