@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-22 18:51",
+ "generado_utc": "2026-12-23 01:09",
  "ventana_dias": 7,
  "tipos": {
   "fabricante": "Fabricantes",
@@ -23,9 +23,8 @@
    "tipo": "cert",
    "idioma": "es",
    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/feed",
-   "estado": "error",
-   "avisos": 9,
-   "detalle": "ConnectionError: HTTPSConnectionPool(host='www.incibe.es', port=443): Read timed out."
+   "estado": "ok",
+   "avisos": 9
   },
   {
    "id": "cisa",
@@ -34,7 +33,7 @@
    "idioma": "en",
    "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
    "estado": "ok",
-   "avisos": 14
+   "avisos": 15
   },
   {
    "id": "cert_eu",
@@ -61,7 +60,7 @@
    "idioma": "fr",
    "url": "https://www.cert.ssi.gouv.fr/avis/feed/",
    "estado": "ok",
-   "avisos": 12
+   "avisos": 10
   },
   {
    "id": "certcc",
@@ -106,7 +105,7 @@
    "idioma": "en",
    "url": "https://security.paloaltonetworks.com/rss.xml",
    "estado": "ok",
-   "avisos": 5
+   "avisos": 4
   },
   {
    "id": "ivanti",
@@ -124,7 +123,7 @@
    "idioma": "en",
    "url": "https://chromereleases.googleblog.com/feeds/posts/default",
    "estado": "ok",
-   "avisos": 6
+   "avisos": 4
   },
   {
    "id": "siemens",
@@ -133,7 +132,7 @@
    "idioma": "en",
    "url": "https://cert-portal.siemens.com/productcert/rss/advisories.atom",
    "estado": "ok",
-   "avisos": 6
+   "avisos": 3
   },
   {
    "id": "gitlab",
@@ -151,7 +150,7 @@
    "idioma": "en",
    "url": "https://ubuntu.com/security/notices/rss.xml",
    "estado": "ok",
-   "avisos": 45
+   "avisos": 38
   },
   {
    "id": "debian",
@@ -160,7 +159,7 @@
    "idioma": "en",
    "url": "https://www.debian.org/security/dsa-long",
    "estado": "ok",
-   "avisos": 14
+   "avisos": 12
   },
   {
    "id": "zdi",
@@ -245,20 +244,20 @@
   }
  ],
  "resumen": {
-  "avisos": 293,
+  "avisos": 277,
   "por_tipo": {
    "noticia": 72,
-   "fabricante": 141,
-   "cert": 63,
+   "fabricante": 126,
+   "cert": 62,
    "exploit": 17
   },
-  "explotados": 51,
+  "explotados": 52,
   "dia_cero": 8,
   "sin_parche": 10,
   "criticos": 63,
   "exploit_publico": 1,
-  "cves_citados": 427,
-  "fuentes_ok": 25,
+  "cves_citados": 412,
+  "fuentes_ok": 26,
   "fuentes_total": 26
  },
  "mas_citados": [
@@ -330,6 +329,19 @@
    "cvss": null,
    "epss": 0.72739,
    "ultimo": "2026-12-21T00:00Z"
+  },
+  {
+   "cve": "CVE-2026-145459",
+   "fuentes": [
+    "cisa",
+    "securityweek",
+    "thehackernews"
+   ],
+   "avisos": 3,
+   "kev": true,
+   "cvss": 7.0,
+   "epss": 0.00355,
+   "ultimo": "2026-12-22T12:00Z"
   },
   {
    "cve": "CVE-2026-152654",
@@ -405,18 +417,6 @@
    "cvss": 9.3,
    "epss": 0.01843,
    "ultimo": "2026-12-22T11:09Z"
-  },
-  {
-   "cve": "CVE-2026-155251",
-   "fuentes": [
-    "chrome",
-    "msrc"
-   ],
-   "avisos": 4,
-   "kev": false,
-   "cvss": null,
-   "epss": 0.00723,
-   "ultimo": "2026-12-22T16:00Z"
   }
  ],
  "avisos": [
@@ -436,6 +436,48 @@
    "critica": true,
    "cvss_max": null,
    "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "CVE-2026-96321 Remote Desktop Display Driver Information Disclosure Vulnerability",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96321",
+   "fecha": "2026-12-22T16:00Z",
+   "cves": [
+    "CVE-2026-96321"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0044,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "CVE-2026-105537 Mailslot File System Information Disclosure Vulnerability",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105537",
+   "fecha": "2026-12-22T16:00Z",
+   "cves": [
+    "CVE-2026-105537"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0052,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -945,6 +987,31 @@
    "critica": false,
    "cvss_max": null,
    "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "cisa",
+   "titulo": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+   "enlace": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+   "fecha": "2026-12-22T12:00Z",
+   "cves": [
+    "CVE-2026-138442",
+    "CVE-2026-145459"
+   ],
+   "cves_total": 2,
+   "texto_explotada": true,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [
+    "CVE-2026-138442",
+    "CVE-2026-145459"
+   ],
+   "explotada": true,
+   "critica": true,
+   "cvss_max": 10.0,
+   "epss_max": 0.0158,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -1631,6 +1698,38 @@
    "fecha": "2026-12-22T00:00Z",
    "cves": [],
    "cves_total": 0,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "debian",
+   "titulo": "DSA-6730-1 lemonldap-ng - security update",
+   "enlace": "https://lists.debian.org/debian-security-announce/2026/msg00653.html",
+   "fecha": "2026-12-22T00:00Z",
+   "cves": [
+    "CVE-2026-129497",
+    "CVE-2026-129498",
+    "CVE-2026-129499",
+    "CVE-2026-135672",
+    "CVE-2026-135680",
+    "CVE-2026-156971",
+    "CVE-2026-156972",
+    "CVE-2026-156973",
+    "CVE-2026-156974",
+    "CVE-2026-156975",
+    "CVE-2026-156976",
+    "CVE-2026-156977"
+   ],
+   "cves_total": 19,
    "texto_explotada": false,
    "texto_critica": false,
    "dia_cero": false,
@@ -2723,48 +2822,6 @@
    "exploitdb": null
   },
   {
-   "fuente": "msrc",
-   "titulo": "Chromium CVE-2026-153209: Missing authorization in MediaCapture in Google Chrome",
-   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153209",
-   "fecha": "2026-12-18T16:00Z",
-   "cves": [
-    "CVE-2026-153209"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0019,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "msrc",
-   "titulo": "Chromium CVE-2026-153210: Incorrect authorization in Canvas in Google Chrome",
-   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153210",
-   "fecha": "2026-12-18T16:00Z",
-   "cves": [
-    "CVE-2026-153210"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0021,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
    "fuente": "seguinfo",
    "titulo": "Vulnerabilidad crítica en JSON.parse de Node.js 26 permitiría la ejecución remota de código sin necesidad de autenticación",
    "enlace": "http://blog.segu-info.com.ar/2026/12/vulnerabilidad-critica-en-jsonparse-de.html",
@@ -3419,7 +3476,7 @@
    ],
    "explotada": true,
    "critica": true,
-   "cvss_max": 9.3,
+   "cvss_max": 10.0,
    "epss_max": 0.0158,
    "exploit_publico": false,
    "exploitdb": null
@@ -4282,27 +4339,6 @@
   },
   {
    "fuente": "cisa",
-   "titulo": "Netis Systems MW5360",
-   "enlace": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
-   "fecha": "2026-12-17T12:00Z",
-   "cves": [
-    "CVE-2026-144285"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": true,
-   "cvss_max": 9.3,
-   "epss_max": 0.0137,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "cisa",
    "titulo": "LPD-MAX LPD-503",
    "enlace": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
    "fecha": "2026-12-17T12:00Z",
@@ -4341,6 +4377,27 @@
    "critica": false,
    "cvss_max": null,
    "epss_max": 0.0025,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "cisa",
+   "titulo": "Netis Systems MW5360",
+   "enlace": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
+   "fecha": "2026-12-17T12:00Z",
+   "cves": [
+    "CVE-2026-144285"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": true,
+   "cvss_max": 9.3,
+   "epss_max": 0.0137,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -6088,7 +6145,7 @@
    "kev": [],
    "explotada": false,
    "critica": true,
-   "cvss_max": 9.9,
+   "cvss_max": null,
    "epss_max": 0.5064,
    "exploit_publico": false,
    "exploitdb": null
@@ -6237,8 +6294,8 @@
     "CVE-2026-111497"
    ],
    "explotada": true,
-   "critica": true,
-   "cvss_max": 9.9,
+   "critica": false,
+   "cvss_max": null,
    "epss_max": 1.0,
    "exploit_publico": false,
    "exploitdb": null
@@ -6413,388 +6470,6 @@
    "titulo": "USN-9813-1: uriparser vulnerability",
    "enlace": "https://ubuntu.com/security/notices/USN-9813-1",
    "fecha": "2026-12-16T04:24Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "ubuntu",
-   "titulo": "USN-9812-1: GDCM vulnerabilities",
-   "enlace": "https://ubuntu.com/security/notices/USN-9812-1",
-   "fecha": "2026-12-16T00:48Z",
-   "cves": [
-    "CVE-2024-25569",
-    "CVE-2025-11266"
-   ],
-   "cves_total": 2,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0107,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "ubuntu",
-   "titulo": "USN-9811-1: Wget vulnerabilities",
-   "enlace": "https://ubuntu.com/security/notices/USN-9811-1",
-   "fecha": "2026-12-16T00:24Z",
-   "cves": [
-    "CVE-2021-31879",
-    "CVE-2024-10524",
-    "CVE-2026-16599"
-   ],
-   "cves_total": 3,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0107,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "cert_fr_avis",
-   "titulo": "Vulnérabilité dans Oracle Database Server (Oracle24Shell) (16 décembre 2026)",
-   "enlace": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1739/",
-   "fecha": "2026-12-16T00:00Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "cert_fr_avis",
-   "titulo": "Compromission de l'environnement de développement Redis (16 décembre 2026)",
-   "enlace": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1740/",
-   "fecha": "2026-12-16T00:00Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "siemens",
-   "titulo": "SSA-750527 V1.0: DLL Sideloading Vulnerability in Siemens Software Center Installer",
-   "enlace": "https://cert-portal.siemens.com/productcert/html/ssa-750527.html",
-   "fecha": "2026-12-16T00:00Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "siemens",
-   "titulo": "SSA-376555 V1.0: Hard-Coded Credentials Authentication Bypass in SICAM FSI Manager Before V1.5.0",
-   "enlace": "https://cert-portal.siemens.com/productcert/html/ssa-376555.html",
-   "fecha": "2026-12-16T00:00Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "siemens",
-   "titulo": "SSA-282898 V1.0: Insufficiently Protected Credential Vulnerability in Mendix Forgot Password Module",
-   "enlace": "https://cert-portal.siemens.com/productcert/html/ssa-282898.html",
-   "fecha": "2026-12-16T00:00Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "debian",
-   "titulo": "DSA-6718-1 ark - security update",
-   "enlace": "https://lists.debian.org/debian-security-announce/2026/msg00641.html",
-   "fecha": "2026-12-16T00:00Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "debian",
-   "titulo": "DSA-6717-1 puppetserver - security update",
-   "enlace": "https://lists.debian.org/debian-security-announce/2026/msg00640.html",
-   "fecha": "2026-12-16T00:00Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "debian",
-   "titulo": "DSA-6716-1 linux - security update",
-   "enlace": "https://lists.debian.org/debian-security-announce/2026/msg00639.html",
-   "fecha": "2026-12-16T00:00Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "paloalto",
-   "titulo": "CVE-2026-0337 Idira PAM Self-Hosted - PSM: Sensitive Information Disclosure in Deployment Logs (Severity: MEDIUM)",
-   "enlace": "https://security.paloaltonetworks.com/CVE-2026-0337",
-   "fecha": "2026-12-15T22:45Z",
-   "cves": [
-    "CVE-2026-0337"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0021,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "chrome",
-   "titulo": "Extended Stable Update for Desktop",
-   "enlace": "http://chromereleases.googleblog.com/2026/12/extended-stable-update-for-desktop_01746129279.html",
-   "fecha": "2026-12-15T21:49Z",
-   "cves": [
-    "CVE-2026-121035",
-    "CVE-2026-121052",
-    "CVE-2026-121083",
-    "CVE-2026-121118",
-    "CVE-2026-147884",
-    "CVE-2026-147895",
-    "CVE-2026-148009",
-    "CVE-2026-148081",
-    "CVE-2026-147986"
-   ],
-   "cves_total": 9,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.006,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "chrome",
-   "titulo": "Stable Channel Update for Desktop",
-   "enlace": "http://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
-   "fecha": "2026-12-15T21:49Z",
-   "cves": [
-    "CVE-2026-153134",
-    "CVE-2026-153207",
-    "CVE-2026-153241",
-    "CVE-2026-153227",
-    "CVE-2026-153324",
-    "CVE-2026-153226",
-    "CVE-2026-153268",
-    "CVE-2026-153270",
-    "CVE-2026-153124",
-    "CVE-2026-153315",
-    "CVE-2026-153260",
-    "CVE-2026-153100"
-   ],
-   "cves_total": 236,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.008,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "ubuntu",
-   "titulo": "USN-8685-2: bzip2 vulnerability",
-   "enlace": "https://ubuntu.com/security/notices/USN-8685-2",
-   "fecha": "2026-12-15T20:20Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "ubuntu",
-   "titulo": "USN-9810-1: GNU patch vulnerability",
-   "enlace": "https://ubuntu.com/security/notices/USN-9810-1",
-   "fecha": "2026-12-15T19:58Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "ubuntu",
-   "titulo": "USN-9709-2: Varnish regression",
-   "enlace": "https://ubuntu.com/security/notices/USN-9709-2",
-   "fecha": "2026-12-15T19:42Z",
-   "cves": [
-    "CVE-2022-23959",
-    "CVE-2025-8671",
-    "CVE-2025-30346",
-    "CVE-2025-47905",
-    "CVE-2026-34475",
-    "CVE-2026-50052",
-    "CVE-2026-93894"
-   ],
-   "cves_total": 7,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0344,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "ubuntu",
-   "titulo": "USN-9809-1: Certbot update",
-   "enlace": "https://ubuntu.com/security/notices/USN-9809-1",
-   "fecha": "2026-12-15T19:40Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "ubuntu",
-   "titulo": "USN-9808-1: LibBPF vulnerability",
-   "enlace": "https://ubuntu.com/security/notices/USN-9808-1",
-   "fecha": "2026-12-15T19:32Z",
    "cves": [],
    "cves_total": 0,
    "texto_explotada": false,
