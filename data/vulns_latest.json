@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-23 01:09",
+ "generado_utc": "2026-12-23 09:39",
  "ventana_dias": 7,
  "fuentes": {
   "nvd": "ok",
@@ -10,22 +10,22 @@
   "github_advisories": "ok"
  },
  "resumen": {
-  "cves": 5014,
-  "criticos": 394,
+  "cves": 5030,
+  "criticos": 393,
   "explotados": 17,
-  "urgentes": 148,
+  "urgentes": 143,
   "epss_10": 1,
-  "sin_puntuar": 795,
+  "sin_puntuar": 798,
   "por_prioridad": {
    "explotada": 17,
-   "urgente": 148,
-   "alta": 2170,
-   "media": 1636,
-   "baja": 1043
+   "urgente": 143,
+   "alta": 2190,
+   "media": 1651,
+   "baja": 1029
   },
-  "paquetes_maliciosos": 414,
+  "paquetes_maliciosos": 421,
   "exploit_publico": 0,
-  "poc_github": 62,
+  "poc_github": 67,
   "ransomware": 0,
   "dia_cero": 15
  },
@@ -561,7 +561,7 @@
     "CWE-89"
    ],
    "estado_nvd": "Analyzed",
-   "exploit_publico": null,
+   "exploit_publico": "github",
    "exploitdb": null,
    "ransomware": false,
    "dia_cero": true,
@@ -1661,30 +1661,6 @@
    "avisos_total": 0
   },
   {
-   "cve": "CVE-2026-125284",
-   "publicado": "2026-12-16",
-   "prioridad": "urgente",
-   "cvss": 9.8,
-   "gravedad": "critical",
-   "epss": 0.01814,
-   "epss_percentil": 0.79897,
-   "kev": false,
-   "categoria": "web",
-   "fabricante": "WordPress (plugins)",
-   "cwe": [
-    "CWE-434"
-   ],
-   "estado_nvd": "Deferred",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "The VikAppointments Services Booking Calendar plugin for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 1.2.23 via the upload function. This is due to missing executable-extension validation in the upload function, which bypasses WordPress …",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
    "cve": "CVE-2026-147383",
    "publicado": "2026-12-17",
    "prioridad": "urgente",
@@ -1778,54 +1754,6 @@
    "dia_cero": false,
    "explotacion_ssvc": "none",
    "descripcion": "An unauthenticated remote code execution is possible in RackTables due to a combination of two weaknesses in the installer. One contributing weakness is that the function init_config() stores user-provided MySQL/MariaDB connection parameters into the installation-specific configu…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
-   "cve": "CVE-2026-141463",
-   "publicado": "2026-12-16",
-   "prioridad": "urgente",
-   "cvss": 9.8,
-   "gravedad": "critical",
-   "epss": 0.01638,
-   "epss_percentil": 0.77714,
-   "kev": false,
-   "categoria": "web",
-   "fabricante": "WordPress (plugins)",
-   "cwe": [
-    "CWE-434"
-   ],
-   "estado_nvd": "Deferred",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "The LocalFonts plugin for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 2.0.1 via the lgfl_process_google_font function. This is due to substring-only URL validation that checks only for the literal string 'fonts.googleapis.com/css' anywhe…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
-   "cve": "CVE-2026-145201",
-   "publicado": "2026-12-16",
-   "prioridad": "urgente",
-   "cvss": 9.8,
-   "gravedad": "critical",
-   "epss": 0.01553,
-   "epss_percentil": 0.76534,
-   "kev": false,
-   "categoria": "web",
-   "fabricante": "WordPress (plugins)",
-   "cwe": [
-    "CWE-434"
-   ],
-   "estado_nvd": "Deferred",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "The VikAppointments Services Booking Calendar plugin for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 1.2.24 via the getTemplate function. This is due to missing capability checks on the media.dropupload and configuration.mailpreview AJAX…",
    "avisos": [],
    "avisos_total": 0
   },
@@ -2333,30 +2261,6 @@
    "avisos_total": 0
   },
   {
-   "cve": "CVE-2026-135648",
-   "publicado": "2026-12-16",
-   "prioridad": "urgente",
-   "cvss": 9.8,
-   "gravedad": "critical",
-   "epss": 0.01292,
-   "epss_percentil": 0.71885,
-   "kev": false,
-   "categoria": "web",
-   "fabricante": "WordPress (plugins)",
-   "cwe": [
-    "CWE-269"
-   ],
-   "estado_nvd": "Deferred",
-   "exploit_publico": "github",
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "The User Frontend – Membership, User Registration, User Profile, User Directory & Content Restriction with Frontend Post Submission plugin for WordPress is vulnerable to Privilege Escalation via Account Takeover in all versions up to, and including, 4.3.15 This is due to an asymm…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
    "cve": "CVE-2026-156245",
    "publicado": "2026-12-21",
    "prioridad": "urgente",
@@ -2786,30 +2690,6 @@
    "dia_cero": false,
    "explotacion_ssvc": null,
    "descripcion": "mcp-python-interpreter versions 1.2.4 through 1.2.5 contain a missing authentication vulnerability in the streamable-http and sse transports, which bind to 0.0.0.0:8000 by default and expose the run_python_code tool without any authentication. The run_python_code tool passes call…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
-   "cve": "CVE-2026-133427",
-   "publicado": "2026-12-16",
-   "prioridad": "urgente",
-   "cvss": 9.8,
-   "gravedad": "critical",
-   "epss": 0.01175,
-   "epss_percentil": 0.6924,
-   "kev": false,
-   "categoria": "web",
-   "fabricante": "WordPress (plugins)",
-   "cwe": [
-    "CWE-287"
-   ],
-   "estado_nvd": "Deferred",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "The WP Steam Auth plugin for WordPress is vulnerable to Authentication Bypass in all versions up to, and including, 0.6.4. This is due to the plugin's OpenID login callback trusting any OpenID provider named in the request's 'openid.claimed_id' parameter, and not stopping when th…",
    "avisos": [],
    "avisos_total": 0
   },
@@ -6289,10 +6169,15 @@
     {
      "fuente": "incibe",
      "nombre": "INCIBE-CERT",
+     "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/https%3A//www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-broadcom-2"
+    },
+    {
+     "fuente": "incibe",
+     "nombre": "INCIBE-CERT",
      "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-broadcom-2"
     }
    ],
-   "avisos_total": 1
+   "avisos_total": 2
   },
   {
    "cve": "CVE-2026-154347",
@@ -12064,10 +11949,15 @@
     {
      "fuente": "incibe",
      "nombre": "INCIBE-CERT",
+     "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/https%3A//www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-broadcom-2"
+    },
+    {
+     "fuente": "incibe",
+     "nombre": "INCIBE-CERT",
      "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-broadcom-2"
     }
    ],
-   "avisos_total": 1
+   "avisos_total": 2
   },
   {
    "cve": "CVE-2026-154164",
@@ -12313,55 +12203,6 @@
     }
    ],
    "avisos_total": 1
-  },
-  {
-   "cve": "CVE-2026-134907",
-   "publicado": "2026-12-16",
-   "prioridad": "alta",
-   "cvss": 8.2,
-   "gravedad": "high",
-   "epss": 0.00885,
-   "epss_percentil": 0.61076,
-   "kev": false,
-   "categoria": "otros",
-   "fabricante": "",
-   "cwe": [
-    "CWE-407"
-   ],
-   "estado_nvd": "Awaiting Analysis",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "poc",
-   "descripcion": "Inefficient Algorithmic Complexity vulnerability in Phoenix.LiveView.UploadConfig in phoenixframework phoenix_live_view allows an attacker who can load a LiveView page with a file upload to exhaust server CPU and memory via upload messages that list a large number of entries. put…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
-   "cve": "CVE-2026-151723",
-   "publicado": "2026-12-16",
-   "prioridad": "alta",
-   "cvss": 8.2,
-   "gravedad": "high",
-   "epss": 0.00885,
-   "epss_percentil": 0.6109,
-   "kev": false,
-   "categoria": "otros",
-   "fabricante": "",
-   "cwe": [
-    "CWE-200",
-    "CWE-522"
-   ],
-   "estado_nvd": "Deferred",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "HttpBrowser follows redirects itself, and sends each hop as a new request through its HTTP client. Before a redirect to another origin, it removes the Authorization and Cookie headers of the previous request. But the client then added its own default options again. These include …",
-   "avisos": [],
-   "avisos_total": 0
   },
   {
    "cve": "CVE-2026-114015",
@@ -13795,7 +13636,7 @@
    "ransomware": false,
    "dia_cero": false,
    "explotacion_ssvc": "none",
-   "descripcion": "llama.cpp b12658 through b13467 contains an out-of-bounds read and write vulnerability in deserialize_tensor() that allows unauthenticated remote attackers to bypass bounds checks using zero-stride quantized tensors. Attackers can send a GRAPH_COMPUTE request to ggml-rpc-server w…",
+   "descripcion": "llama.cpp b12658 through b13638 contains an out-of-bounds read and write vulnerability in deserialize_tensor() that allows unauthenticated remote attackers to bypass bounds checks using zero-stride quantized tensors. Attackers can send a GRAPH_COMPUTE request to ggml-rpc-server w…",
    "avisos": [],
    "avisos_total": 0
   },
@@ -15062,6 +14903,174 @@
    "descripcion": "WsgiDAV is a generic and extendable WebDAV server based on WSGI. In versions up to and including 4.3.5, share routing selects an authentication realm and read-only setting using a literal prefix match on the unnormalized request path, while filesystem lookup later normalizes dot …",
    "avisos": [],
    "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-156551",
+   "publicado": "2026-12-21",
+   "prioridad": "alta",
+   "cvss": 8.7,
+   "gravedad": "high",
+   "epss": 0.00811,
+   "epss_percentil": 0.58787,
+   "kev": false,
+   "categoria": "otros",
+   "fabricante": "",
+   "cwe": [
+    "CWE-476"
+   ],
+   "estado_nvd": "Awaiting Analysis",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "Excelize 2.11.1 contains a NULL pointer dereference vulnerability in File.GetShapes that allows attackers to crash applications by supplying drawings lacking xdr:spPr elements. Attackers can provide a crafted XLSX workbook whose xdr:sp element omits xdr:spPr, causing a panic that…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-154208",
+   "publicado": "2026-12-20",
+   "prioridad": "alta",
+   "cvss": 7.5,
+   "gravedad": "high",
+   "epss": 0.00811,
+   "epss_percentil": 0.58787,
+   "kev": false,
+   "categoria": "otros",
+   "fabricante": "",
+   "cwe": [
+    "CWE-770"
+   ],
+   "estado_nvd": "Deferred",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "The repository file list rendered the full first line of the latest commit message for every file row, and the commit body was also rendered in full, without a length limit. A user who can push to a public repository, including one they create, could push a small commit with a ve…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-156562",
+   "publicado": "2026-12-21",
+   "prioridad": "alta",
+   "cvss": 7.1,
+   "gravedad": "high",
+   "epss": 0.00811,
+   "epss_percentil": 0.58795,
+   "kev": false,
+   "categoria": "otros",
+   "fabricante": "",
+   "cwe": [
+    "CWE-416"
+   ],
+   "estado_nvd": "Awaiting Analysis",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "Redis 8.0.0 through 8.12.2 contains a use-after-free vulnerability in Vector Sets RDB deserialization that accepts duplicate HNSW node IDs in serialized payloads. Authenticated attackers can RESTORE a crafted payload, remove a node with VREM, then dereference the stale link with …",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-155389",
+   "publicado": "2026-12-21",
+   "prioridad": "alta",
+   "cvss": 9.8,
+   "gravedad": "critical",
+   "epss": 0.0081,
+   "epss_percentil": 0.58745,
+   "kev": false,
+   "categoria": "oss",
+   "fabricante": "Código abierto (GitHub)",
+   "cwe": [
+    "CWE-90"
+   ],
+   "estado_nvd": "Deferred",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "Fireshare facilitates self-hosted media and link sharing. Prior to version 1.7.8, an unauthenticated LDAP Injection in app/server/fireshare/auth.py for the username field, allowing authentication bypass and directory enumeration. This issue has been patched in version 1.7.8.",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-154210",
+   "publicado": "2026-12-18",
+   "prioridad": "alta",
+   "cvss": 8.7,
+   "gravedad": "high",
+   "epss": 0.0081,
+   "epss_percentil": 0.58746,
+   "kev": false,
+   "categoria": "android",
+   "fabricante": "Android",
+   "cwe": [
+    "CWE-321"
+   ],
+   "estado_nvd": "Deferred",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "SIBIONICS GS3 Android application stores a Hard-coded cryptographic key in its native library libdata-handle-lib2.so. The app embeds a static RC4 key used to encrypt and decrypt Bluetooth Low Energy glucose data. This key can later be used by a nearby attacker who intercepts BLE …",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-138673",
+   "publicado": "2026-12-18",
+   "prioridad": "alta",
+   "cvss": 9.8,
+   "gravedad": "critical",
+   "epss": 0.00809,
+   "epss_percentil": 0.58715,
+   "kev": false,
+   "categoria": "web",
+   "fabricante": "Prestashop",
+   "cwe": [
+    "CWE-306"
+   ],
+   "estado_nvd": "Deferred",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "Missing authentication for critical function vulnerability in EticSoft Bilgi Teknolojileri Anonim Şirketi SanalPosPRO PrestaShop Payment Module allows Authentication Bypass. This issue affects SanalPosPRO PrestaShop Payment Module: from 10.1.0 before 10.1.1.",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-137380",
+   "publicado": "2026-12-17",
+   "prioridad": "alta",
+   "cvss": 9.1,
+   "gravedad": "critical",
+   "epss": 0.00807,
+   "epss_percentil": 0.58652,
+   "kev": false,
+   "categoria": "empresarial",
+   "fabricante": "IBM",
+   "cwe": [
+    "CWE-200"
+   ],
+   "estado_nvd": "Awaiting Analysis",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "IBM WebSphere Extreme Scale 8.6.1.0 through 8.6.2.2 could allow a remote authenticated attacker to obtain sensitive information due to exposure of sensitive information to an unauthorized actor.",
+   "avisos": [],
+   "avisos_total": 0
   }
  ],
  "cves_publicados": 600,
@@ -15078,13 +15087,35 @@
     "explotados": [],
     "explotados_total": 0
    },
-   "maliciosos": 307,
+   "maliciosos": 309,
    "maliciosos_mas": false,
    "avisos": 39,
    "avisos_mas": false,
    "criticos": 5,
    "altos": 16,
    "ejemplos_maliciosos": [
+    {
+     "ghsa": "GHSA-vxqq-g3f3-8mrm",
+     "cve": null,
+     "paquete": "@vinzzstarid/baileys",
+     "resumen": "Malicious code in @vinzzstarid/baileys (npm)",
+     "gravedad": "critical",
+     "cvss": null,
+     "epss": null,
+     "corregido_en": null,
+     "publicado": "2026-12-23"
+    },
+    {
+     "ghsa": "GHSA-rjhg-9q87-5vf8",
+     "cve": null,
+     "paquete": "termtint",
+     "resumen": "Malware in termtint",
+     "gravedad": "critical",
+     "cvss": null,
+     "epss": null,
+     "corregido_en": null,
+     "publicado": "2026-12-23"
+    },
     {
      "ghsa": "GHSA-x5p5-hmqv-wvch",
      "cve": null,
@@ -15112,28 +15143,6 @@
      "cve": null,
      "paquete": "@okkishops/aireach-cli-linux-arm64",
      "resumen": "Malware in @okkishops/aireach-cli-linux-arm64",
-     "gravedad": "critical",
-     "cvss": null,
-     "epss": null,
-     "corregido_en": null,
-     "publicado": "2026-12-22"
-    },
-    {
-     "ghsa": "GHSA-h9v6-mr26-hv49",
-     "cve": null,
-     "paquete": "@okkishops/aireach-cli-darwin-x64",
-     "resumen": "Malware in @okkishops/aireach-cli-darwin-x64",
-     "gravedad": "critical",
-     "cvss": null,
-     "epss": null,
-     "corregido_en": null,
-     "publicado": "2026-12-22"
-    },
-    {
-     "ghsa": "GHSA-j9qm-cx6x-qrfm",
-     "cve": null,
-     "paquete": "@okkishops/social-cli-win32-x64",
-     "resumen": "Malware in @okkishops/social-cli-win32-x64",
      "gravedad": "critical",
      "cvss": null,
      "epss": null,
@@ -15212,7 +15221,7 @@
     "explotados": [],
     "explotados_total": 0
    },
-   "maliciosos": 94,
+   "maliciosos": 99,
    "maliciosos_mas": false,
    "avisos": 18,
    "avisos_mas": false,
@@ -15220,10 +15229,10 @@
    "altos": 9,
    "ejemplos_maliciosos": [
     {
-     "ghsa": "GHSA-h78j-2w5m-fgmj",
+     "ghsa": "GHSA-9w5f-hpwj-gvm2",
      "cve": null,
-     "paquete": "wsebetvsex",
-     "resumen": "Malicious code in wsebetvsex (PyPI)",
+     "paquete": "tg-sync-flash-91",
+     "resumen": "Malicious code in tg-sync-flash-91 (PyPI)",
      "gravedad": "critical",
      "cvss": null,
      "epss": null,
@@ -15231,48 +15240,48 @@
      "publicado": "2026-12-23"
     },
     {
-     "ghsa": "GHSA-6276-97vr-ffc6",
+     "ghsa": "GHSA-7hhp-qcp9-2jph",
      "cve": null,
-     "paquete": "assets-sync",
-     "resumen": "Malicious code in assets-sync (PyPI)",
+     "paquete": "tg-sync-flash-88",
+     "resumen": "Malicious code in tg-sync-flash-88 (PyPI)",
      "gravedad": "critical",
      "cvss": null,
      "epss": null,
      "corregido_en": null,
-     "publicado": "2026-12-22"
+     "publicado": "2026-12-23"
     },
     {
-     "ghsa": "GHSA-3qrm-jmpj-x547",
+     "ghsa": "GHSA-287c-4cf4-7w7f",
      "cve": null,
-     "paquete": "pymilvus",
-     "resumen": "Malicious code in pymilvus (PyPI)",
+     "paquete": "tg-sync-flash-90",
+     "resumen": "Malicious code in tg-sync-flash-90 (PyPI)",
      "gravedad": "critical",
      "cvss": null,
      "epss": null,
      "corregido_en": null,
-     "publicado": "2026-12-22"
+     "publicado": "2026-12-23"
     },
     {
-     "ghsa": "GHSA-rhmm-j729-c237",
+     "ghsa": "GHSA-8w3v-p3hv-vh7p",
      "cve": null,
-     "paquete": "my-lib-management",
-     "resumen": "Malicious code in my-lib-management (PyPI)",
+     "paquete": "tg-host-helper-99",
+     "resumen": "Malicious code in tg-host-helper-99 (PyPI)",
      "gravedad": "critical",
      "cvss": null,
      "epss": null,
      "corregido_en": null,
-     "publicado": "2026-12-22"
+     "publicado": "2026-12-23"
     },
     {
-     "ghsa": "GHSA-gqqj-m359-r25p",
+     "ghsa": "GHSA-q453-hx77-6q57",
      "cve": null,
-     "paquete": "pyxcp",
-     "resumen": "Malicious code in pyxcp (PyPI)",
+     "paquete": "tg-sync-flash-93",
+     "resumen": "Malicious code in tg-sync-flash-93 (PyPI)",
      "gravedad": "critical",
      "cvss": null,
      "epss": null,
      "corregido_en": null,
-     "publicado": "2026-12-22"
+     "publicado": "2026-12-23"
     }
    ],
    "ejemplos_graves": [
@@ -15847,15 +15856,15 @@
    "categoria": "web",
    "nombre": "Aplicaciones web y CMS",
    "estado": "explotacion_activa",
-   "cves": 1232,
-   "criticos": 70,
-   "altos": 359,
-   "urgentes": 28,
+   "cves": 1283,
+   "criticos": 67,
+   "altos": 373,
+   "urgentes": 23,
    "epss_max": 0.0617,
    "fabricantes": [
     "WordPress (plugins)",
-    "Joomla",
     "Wordpress",
+    "Joomla",
     "Woocommerce",
     "Drupal"
    ],
@@ -15944,9 +15953,9 @@
    "categoria": "empresarial",
    "nombre": "Software empresarial",
    "estado": "explotacion_activa",
-   "cves": 407,
+   "cves": 409,
    "criticos": 54,
-   "altos": 163,
+   "altos": 165,
    "urgentes": 15,
    "epss_max": 0.0436,
    "fabricantes": [
@@ -16041,9 +16050,9 @@
    "categoria": "linux",
    "nombre": "Linux",
    "estado": "explotacion_activa",
-   "cves": 1095,
-   "criticos": 33,
-   "altos": 157,
+   "cves": 1098,
+   "criticos": 34,
+   "altos": 186,
    "urgentes": 9,
    "epss_max": 0.0446,
    "fabricantes": [
@@ -16187,7 +16196,7 @@
    "categoria": "red",
    "nombre": "Red, VPN y firewalls",
    "estado": "explotacion_activa",
-   "cves": 25,
+   "cves": 26,
    "criticos": 4,
    "altos": 13,
    "urgentes": 4,
@@ -16536,9 +16545,9 @@
    "categoria": "otros",
    "nombre": "Otros",
    "estado": "explotacion_activa",
-   "cves": 1769,
-   "criticos": 140,
-   "altos": 685,
+   "cves": 1725,
+   "criticos": 141,
+   "altos": 676,
    "urgentes": 49,
    "epss_max": 0.0702,
    "fabricantes": [
@@ -16689,9 +16698,9 @@
    "categoria": "oss",
    "nombre": "Librerías de código abierto",
    "estado": "riesgo_alto",
-   "cves": 102,
+   "cves": 103,
    "criticos": 11,
-   "altos": 48,
+   "altos": 46,
    "urgentes": 5,
    "epss_max": 0.0137,
    "fabricantes": [
@@ -16794,7 +16803,7 @@
    "categoria": "android",
    "nombre": "Android",
    "estado": "riesgo_alto",
-   "cves": 18,
+   "cves": 17,
    "criticos": 1,
    "altos": 3,
    "urgentes": 1,
@@ -16899,15 +16908,15 @@
    "categoria": "servidores",
    "nombre": "Servidores y servicios",
    "estado": "vigilar",
-   "cves": 64,
+   "cves": 67,
    "criticos": 0,
    "altos": 21,
    "urgentes": 0,
    "epss_max": 0.0102,
    "fabricantes": [
     "Ffmpeg",
-    "Openssl",
     "Haproxy",
+    "Openssl",
     "Nginx",
     "Openssh"
    ],

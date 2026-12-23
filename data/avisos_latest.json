@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-23 01:09",
+ "generado_utc": "2026-12-23 09:40",
  "ventana_dias": 7,
  "tipos": {
   "fabricante": "Fabricantes",
@@ -15,7 +15,7 @@
    "idioma": "es",
    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/feed",
    "estado": "ok",
-   "avisos": 23
+   "avisos": 24
   },
   {
    "id": "incibe_sci",
@@ -24,7 +24,7 @@
    "idioma": "es",
    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/feed",
    "estado": "ok",
-   "avisos": 9
+   "avisos": 10
   },
   {
    "id": "cisa",
@@ -105,7 +105,7 @@
    "idioma": "en",
    "url": "https://security.paloaltonetworks.com/rss.xml",
    "estado": "ok",
-   "avisos": 4
+   "avisos": 6
   },
   {
    "id": "ivanti",
@@ -150,7 +150,7 @@
    "idioma": "en",
    "url": "https://ubuntu.com/security/notices/rss.xml",
    "estado": "ok",
-   "avisos": 38
+   "avisos": 37
   },
   {
    "id": "debian",
@@ -222,7 +222,7 @@
    "idioma": "en",
    "url": "https://feeds.feedburner.com/TheHackersNews",
    "estado": "ok",
-   "avisos": 32
+   "avisos": 30
   },
   {
    "id": "bleeping",
@@ -231,7 +231,7 @@
    "idioma": "en",
    "url": "https://www.bleepingcomputer.com/feed/",
    "estado": "ok",
-   "avisos": 14
+   "avisos": 13
   },
   {
    "id": "securityweek",
@@ -246,17 +246,17 @@
  "resumen": {
   "avisos": 277,
   "por_tipo": {
-   "noticia": 72,
-   "fabricante": 126,
-   "cert": 62,
+   "noticia": 69,
+   "cert": 64,
+   "fabricante": 127,
    "exploit": 17
   },
   "explotados": 52,
   "dia_cero": 8,
-  "sin_parche": 10,
-  "criticos": 63,
-  "exploit_publico": 1,
-  "cves_citados": 412,
+  "sin_parche": 11,
+  "criticos": 64,
+  "exploit_publico": 2,
+  "cves_citados": 406,
   "fuentes_ok": 26,
   "fuentes_total": 26
  },
@@ -285,11 +285,11 @@
     "securityweek",
     "siemens"
    ],
-   "avisos": 4,
+   "avisos": 5,
    "kev": true,
    "cvss": null,
    "epss": 0.80786,
-   "ultimo": "2026-12-18T09:28Z"
+   "ultimo": "2026-12-23T08:45Z"
   },
   {
    "cve": "CVE-2026-142748",
@@ -298,11 +298,11 @@
     "incibe_sci",
     "siemens"
    ],
-   "avisos": 4,
+   "avisos": 5,
    "kev": true,
    "cvss": null,
    "epss": 0.9984,
-   "ultimo": "2026-12-21T08:57Z"
+   "ultimo": "2026-12-23T08:45Z"
   },
   {
    "cve": "CVE-2026-105519",
@@ -311,11 +311,24 @@
     "incibe_sci",
     "siemens"
    ],
-   "avisos": 3,
+   "avisos": 4,
    "kev": true,
    "cvss": null,
    "epss": 0.9918,
-   "ultimo": "2026-12-18T09:28Z"
+   "ultimo": "2026-12-23T08:45Z"
+  },
+  {
+   "cve": "CVE-2026-111497",
+   "fuentes": [
+    "incibe",
+    "incibe_sci",
+    "paloalto"
+   ],
+   "avisos": 3,
+   "kev": true,
+   "cvss": null,
+   "epss": 0.99999,
+   "ultimo": "2026-12-23T00:00Z"
   },
   {
    "cve": "CVE-2026-114938",
@@ -370,19 +383,6 @@
    "ultimo": "2026-12-18T11:04Z"
   },
   {
-   "cve": "CVE-2026-98432",
-   "fuentes": [
-    "incibe",
-    "incibe_sci",
-    "seguinfo"
-   ],
-   "avisos": 3,
-   "kev": false,
-   "cvss": null,
-   "epss": 0.85109,
-   "ultimo": "2026-12-21T12:58Z"
-  },
-  {
    "cve": "CVE-2026-128988",
    "fuentes": [
     "incibe",
@@ -420,6 +420,206 @@
   }
  ],
  "avisos": [
+  {
+   "fuente": "securityweek",
+   "titulo": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
+   "enlace": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
+   "fecha": "2026-12-23T09:22Z",
+   "cves": [],
+   "cves_total": 0,
+   "texto_explotada": true,
+   "texto_critica": false,
+   "dia_cero": true,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": true,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "incibe",
+   "titulo": "Múltiples vulnerabilidades en Dynamo de NVIDIA",
+   "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-dynamo-de-nvidia",
+   "fecha": "2026-12-23T09:17Z",
+   "cves": [
+    "CVE-2026-67470",
+    "CVE-2026-47474",
+    "CVE-2026-67467"
+   ],
+   "cves_total": 3,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "incibe",
+   "titulo": "Condición de carrera en Grafana",
+   "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/condicion-de-carrera-en-grafana",
+   "fecha": "2026-12-23T09:11Z",
+   "cves": [
+    "CVE-2026-142621"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "incibe",
+   "titulo": "Gestión incorrecta de mayúsculas y minúsculas en Ops Manager de MongoDB",
+   "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/gestion-incorrecta-de-mayusculas-y-minusculas-en-ops-manager-de-mongodb",
+   "fecha": "2026-12-23T09:03Z",
+   "cves": [
+    "CVE-2026-155101"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "incibe_sci",
+   "titulo": "Uso de credenciales débiles en supervisores boss de CAREL",
+   "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/uso-de-credenciales-debiles-en-supervisores-boss-de-carel",
+   "fecha": "2026-12-23T08:56Z",
+   "cves": [
+    "CVE-2026-149358"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "incibe_sci",
+   "titulo": "Múltiples vulnerabilidades en productos de Beckhoff",
+   "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-beckhoff-1",
+   "fecha": "2026-12-23T08:45Z",
+   "cves": [
+    "CVE-2026-93557",
+    "CVE-2026-142748",
+    "CVE-2026-145705",
+    "CVE-2026-105519"
+   ],
+   "cves_total": 4,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [
+    "CVE-2026-142748",
+    "CVE-2026-145705",
+    "CVE-2026-105519"
+   ],
+   "explotada": true,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.9984,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "securityweek",
+   "titulo": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
+   "enlace": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
+   "fecha": "2026-12-23T06:47Z",
+   "cves": [],
+   "cves_total": 0,
+   "texto_explotada": true,
+   "texto_critica": true,
+   "dia_cero": true,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": true,
+   "critica": true,
+   "cvss_max": null,
+   "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "paloalto",
+   "titulo": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
+   "enlace": "https://security.paloaltonetworks.com/CVE-2026-111497",
+   "fecha": "2026-12-23T00:00Z",
+   "cves": [
+    "CVE-2026-111497"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": true,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [
+    "CVE-2026-111497"
+   ],
+   "explotada": true,
+   "critica": true,
+   "cvss_max": null,
+   "epss_max": 1.0,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "paloalto",
+   "titulo": "CVE-2026-109618 Impact of Critical Vulnerabilities in PHP (CVE-2026-109618, CVE-2026-109619) on Palo Alto Networks Products (Severity: CRITICAL)",
+   "enlace": "https://security.paloaltonetworks.com/CVE-2026-109618",
+   "fecha": "2026-12-23T00:00Z",
+   "cves": [
+    "CVE-2026-109618",
+    "CVE-2026-109619"
+   ],
+   "cves_total": 2,
+   "texto_explotada": false,
+   "texto_critica": true,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [
+    "CVE-2026-109618",
+    "CVE-2026-109619"
+   ],
+   "explotada": true,
+   "critica": true,
+   "cvss_max": null,
+   "epss_max": 1.0,
+   "exploit_publico": true,
+   "exploitdb": 52704
+  },
   {
    "fuente": "thehackernews",
    "titulo": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
@@ -2471,6 +2671,27 @@
   },
   {
    "fuente": "paloalto",
+   "titulo": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
+   "enlace": "https://security.paloaltonetworks.com/CVE-2026-0339",
+   "fecha": "2026-12-19T00:20Z",
+   "cves": [
+    "CVE-2026-0339"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0025,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "paloalto",
    "titulo": "CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)",
    "enlace": "https://security.paloaltonetworks.com/CVE-2026-0340",
    "fecha": "2026-12-19T00:20Z",
@@ -2492,13 +2713,11 @@
   },
   {
    "fuente": "paloalto",
-   "titulo": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
-   "enlace": "https://security.paloaltonetworks.com/CVE-2026-0339",
-   "fecha": "2026-12-19T00:20Z",
-   "cves": [
-    "CVE-2026-0339"
-   ],
-   "cves_total": 1,
+   "titulo": "PAN-SA-2026-0006 Informational Bulletin: Impact assessment of OSS CVEs in PAN-OS (Severity: INFORMATIONAL)",
+   "enlace": "https://security.paloaltonetworks.com/PAN-SA-2026-0006",
+   "fecha": "2026-12-18T23:35Z",
+   "cves": [],
+   "cves_total": 0,
    "texto_explotada": false,
    "texto_critica": false,
    "dia_cero": false,
@@ -2507,7 +2726,7 @@
    "explotada": false,
    "critica": false,
    "cvss_max": null,
-   "epss_max": 0.0025,
+   "epss_max": null,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -3045,6 +3264,38 @@
   },
   {
    "fuente": "incibe",
+   "titulo": "[Actualización 23/12/2026] Múltiples vulnerabilidades en productos de Broadcom",
+   "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/https%3A//www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-broadcom-2",
+   "fecha": "2026-12-18T09:34Z",
+   "cves": [
+    "CVE-2026-126533",
+    "CVE-2026-149556",
+    "CVE-2026-149557",
+    "CVE-2026-149558",
+    "CVE-2026-149559",
+    "CVE-2026-149560",
+    "CVE-2026-149561",
+    "CVE-2026-149562",
+    "CVE-2026-149563",
+    "CVE-2026-149564",
+    "CVE-2026-149565",
+    "CVE-2026-149566"
+   ],
+   "cves_total": 14,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": true,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": 8.8,
+   "epss_max": 0.0126,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "incibe",
    "titulo": "Múltiples vulnerabilidades en productos de Broadcom",
    "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-broadcom-2",
    "fecha": "2026-12-18T09:34Z",
@@ -3217,48 +3468,6 @@
    "exploitdb": null
   },
   {
-   "fuente": "incibe",
-   "titulo": "Omisión de autenticación en SMA 1000 de SonicWall",
-   "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/omision-de-autenticacion-en-sma-1000-de-sonicwall",
-   "fecha": "2026-12-18T09:06Z",
-   "cves": [
-    "CVE-2026-152654"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": true,
-   "cvss_max": 9.8,
-   "epss_max": 0.0199,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "incibe",
-   "titulo": "Corrupción de memoria en Node.js",
-   "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/corrupcion-de-memoria-en-nodejs",
-   "fecha": "2026-12-18T09:06Z",
-   "cves": [
-    "CVE-2026-143945"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": true,
-   "cvss_max": 9.8,
-   "epss_max": 0.1767,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
    "fuente": "incibe_sci",
    "titulo": "Escritura fuera de límites en productos de Sprecher Automation",
    "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/escritura-fuera-de-limites-en-productos-de-sprecher-automation",
@@ -3298,6 +3507,48 @@
    "critica": true,
    "cvss_max": 9.3,
    "epss_max": 0.01,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "incibe",
+   "titulo": "Omisión de autenticación en SMA 1000 de SonicWall",
+   "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/omision-de-autenticacion-en-sma-1000-de-sonicwall",
+   "fecha": "2026-12-18T09:06Z",
+   "cves": [
+    "CVE-2026-152654"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": true,
+   "cvss_max": 9.8,
+   "epss_max": 0.0199,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "incibe",
+   "titulo": "Corrupción de memoria en Node.js",
+   "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/corrupcion-de-memoria-en-nodejs",
+   "fecha": "2026-12-18T09:06Z",
+   "cves": [
+    "CVE-2026-143945"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": true,
+   "cvss_max": 9.8,
+   "epss_max": 0.1767,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -3584,25 +3835,6 @@
    "critica": false,
    "cvss_max": null,
    "epss_max": 0.0263,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "paloalto",
-   "titulo": "PAN-SA-2026-0006 Informational Bulletin: Impact assessment of OSS CVEs in PAN-OS (Severity: INFORMATIONAL)",
-   "enlace": "https://security.paloaltonetworks.com/PAN-SA-2026-0006",
-   "fecha": "2026-12-18T02:00Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -6254,224 +6486,6 @@
     "CVE-2026-105478"
    ],
    "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "incibe",
-   "titulo": "Múltiples vulnerabilidades en productos de Oracle",
-   "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-oracle-1",
-   "fecha": "2026-12-16T09:34Z",
-   "cves": [
-    "CVE-2026-127507",
-    "CVE-2026-127506",
-    "CVE-2026-127505",
-    "CVE-2026-78662",
-    "CVE-2026-98432",
-    "CVE-2026-111497",
-    "CVE-2026-53914",
-    "CVE-2026-119618",
-    "CVE-2026-63073",
-    "CVE-2026-28808",
-    "CVE-2026-44973",
-    "CVE-2026-101356"
-   ],
-   "cves_total": 36,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": true,
-   "sin_parche": false,
-   "kev": [
-    "CVE-2026-111497"
-   ],
-   "explotada": true,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 1.0,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "securityweek",
-   "titulo": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day",
-   "enlace": "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/",
-   "fecha": "2026-12-16T09:30Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": true,
-   "texto_critica": false,
-   "dia_cero": true,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": true,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "incibe",
-   "titulo": "Múltiples vulnerabilidades en Pandora ITSM de Pandora FMS",
-   "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-pandora-itsm-de-pandora-fms",
-   "fecha": "2026-12-16T09:28Z",
-   "cves": [
-    "CVE-2026-75788",
-    "CVE-2026-75789",
-    "CVE-2026-107109",
-    "CVE-2026-107111"
-   ],
-   "cves_total": 4,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0121,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "incibe",
-   "titulo": "Desbordamiento de búfer en la pila de los routers Vigor de DrayTek",
-   "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/desbordamiento-de-bufer-en-la-pila-de-los-routers-vigor-de-draytek",
-   "fecha": "2026-12-16T09:21Z",
-   "cves": [
-    "CVE-2026-151937"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0105,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "incibe_sci",
-   "titulo": "Escritura fuera de límites en Smart Home Controller II de Bosch",
-   "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/escritura-fuera-de-limites-en-smart-home-controller-ii-de-bosch",
-   "fecha": "2026-12-16T09:07Z",
-   "cves": [
-    "CVE-2026-102440"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0081,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "bleeping",
-   "titulo": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
-   "enlace": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
-   "fecha": "2026-12-16T08:29Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": true,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": true,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "securityweek",
-   "titulo": "Critical VMware vCenter Flaw Exploited in AI-Assisted Attack",
-   "enlace": "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/",
-   "fecha": "2026-12-16T08:18Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": true,
-   "texto_critica": true,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": true,
-   "critica": true,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "thehackernews",
-   "titulo": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
-   "enlace": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
-   "fecha": "2026-12-16T06:26Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "thehackernews",
-   "titulo": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
-   "enlace": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
-   "fecha": "2026-12-16T05:46Z",
-   "cves": [
-    "CVE-2026-123903"
-   ],
-   "cves_total": 1,
-   "texto_explotada": true,
-   "texto_critica": true,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [
-    "CVE-2026-123903"
-   ],
-   "explotada": true,
-   "critica": true,
-   "cvss_max": null,
-   "epss_max": 0.8605,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "ubuntu",
-   "titulo": "USN-9813-1: uriparser vulnerability",
-   "enlace": "https://ubuntu.com/security/notices/USN-9813-1",
-   "fecha": "2026-12-16T04:24Z",
-   "cves": [],
-   "cves_total": 0,
    "texto_explotada": false,
    "texto_critica": false,
    "dia_cero": false,
