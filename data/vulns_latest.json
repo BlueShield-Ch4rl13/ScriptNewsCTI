@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-24 01:15",
+ "generado_utc": "2026-12-24 09:56",
  "ventana_dias": 7,
  "fuentes": {
   "nvd": "ok",
@@ -10,22 +10,22 @@
   "github_advisories": "ok"
  },
  "resumen": {
-  "cves": 4704,
-  "criticos": 385,
+  "cves": 4794,
+  "criticos": 391,
   "explotados": 18,
-  "urgentes": 151,
+  "urgentes": 153,
   "epss_10": 1,
-  "sin_puntuar": 582,
+  "sin_puntuar": 590,
   "por_prioridad": {
    "explotada": 18,
-   "urgente": 151,
-   "alta": 2169,
-   "media": 1585,
-   "baja": 781
+   "urgente": 153,
+   "alta": 2190,
+   "media": 1641,
+   "baja": 792
   },
-  "paquetes_maliciosos": 426,
+  "paquetes_maliciosos": 428,
   "exploit_publico": 0,
-  "poc_github": 68,
+  "poc_github": 77,
   "ransomware": 0,
   "dia_cero": 14
  },
@@ -438,12 +438,17 @@
    "descripcion": "Quantum CatDV Server before 10.8.1 does not properly restrict creation of user accounts. A remote attacker can create an account (e.g., an administrator user account) and use it to obtain authenticated access to the application, as exploited in the wild in December 2026. This pro…",
    "avisos": [
     {
+     "fuente": "thehackernews",
+     "nombre": "The Hacker News",
+     "enlace": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"
+    },
+    {
      "fuente": "cisa",
      "nombre": "CISA",
      "enlace": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog"
     }
    ],
-   "avisos_total": 1
+   "avisos_total": 2
   },
   {
    "cve": "CVE-2026-144980",
@@ -2971,11 +2976,11 @@
    "epss_percentil": 0.68867,
    "kev": false,
    "categoria": "navegadores",
-   "fabricante": "Google Chrome",
+   "fabricante": "Google",
    "cwe": [
     "CWE-416"
    ],
-   "estado_nvd": "Undergoing Analysis",
+   "estado_nvd": "Analyzed",
    "exploit_publico": null,
    "exploitdb": null,
    "ransomware": false,
@@ -3356,7 +3361,7 @@
     "CWE-94"
    ],
    "estado_nvd": "Deferred",
-   "exploit_publico": null,
+   "exploit_publico": "github",
    "exploitdb": null,
    "ransomware": false,
    "dia_cero": false,
@@ -4414,12 +4419,61 @@
     "CWE-94"
    ],
    "estado_nvd": "Awaiting Analysis",
-   "exploit_publico": null,
+   "exploit_publico": "github",
    "exploitdb": null,
    "ransomware": false,
    "dia_cero": false,
    "explotacion_ssvc": "poc",
    "descripcion": "A vulnerability in keras-team/keras versions prior to 3.12.3 and 3.15.0 allows for arbitrary code execution when deserializing attacker-controlled configurations using keras.Model.from_config() or keras.Sequential.from_config(). Specifically, a Lambda layer configuration that omi…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-159263",
+   "publicado": "2026-12-24",
+   "prioridad": "urgente",
+   "cvss": 9.2,
+   "gravedad": "critical",
+   "epss": null,
+   "epss_percentil": null,
+   "kev": false,
+   "categoria": "otros",
+   "fabricante": "",
+   "cwe": [
+    "CWE-918"
+   ],
+   "estado_nvd": "Received",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "poc",
+   "descripcion": "LacusCore, the capture engine used by Lacus and Lookyloo, includes an 'only_global_lookups' setting (enabled by default) that is intended to prevent server-side captures of private or loopback IP addresses. In affected versions the guard that enforces this setting is conditioned …",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-159278",
+   "publicado": "2026-12-24",
+   "prioridad": "urgente",
+   "cvss": 9.2,
+   "gravedad": "critical",
+   "epss": null,
+   "epss_percentil": null,
+   "kev": false,
+   "categoria": "otros",
+   "fabricante": "",
+   "cwe": [
+    "CWE-552",
+    "CWE-862"
+   ],
+   "estado_nvd": "Received",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "poc",
+   "descripcion": "PlaywrightCapture, a browser-based capture library used by Lookyloo, contains an improper access control vulnerability in its route interception logic. The library uses Playwright route handlers to block access to local files (file:// URLs) and local network resources during page…",
    "avisos": [],
    "avisos_total": 0
   },
@@ -7713,11 +7767,11 @@
    "epss_percentil": 0.67543,
    "kev": false,
    "categoria": "navegadores",
-   "fabricante": "Google Chrome",
+   "fabricante": "Google",
    "cwe": [
     "CWE-416"
    ],
-   "estado_nvd": "Undergoing Analysis",
+   "estado_nvd": "Analyzed",
    "exploit_publico": null,
    "exploitdb": null,
    "ransomware": false,
@@ -10564,11 +10618,11 @@
    "epss_percentil": 0.62216,
    "kev": false,
    "categoria": "navegadores",
-   "fabricante": "Google Chrome",
+   "fabricante": "Google",
    "cwe": [
     "CWE-416"
    ],
-   "estado_nvd": "Undergoing Analysis",
+   "estado_nvd": "Analyzed",
    "exploit_publico": null,
    "exploitdb": null,
    "ransomware": false,
@@ -10583,31 +10637,6 @@
     }
    ],
    "avisos_total": 1
-  },
-  {
-   "cve": "CVE-2026-154419",
-   "publicado": "2026-12-17",
-   "prioridad": "alta",
-   "cvss": 2.1,
-   "gravedad": "low",
-   "epss": 0.00919,
-   "epss_percentil": 0.62197,
-   "kev": false,
-   "categoria": "otros",
-   "fabricante": "",
-   "cwe": [
-    "CWE-369",
-    "CWE-404"
-   ],
-   "estado_nvd": "Deferred",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "poc",
-   "descripcion": "A security vulnerability has been detected in vgmstream r2083/r2117/r2168. Impacted is the function init_vgmstream_wbnd_sdbk of the file src/meta/xwb.c of the component XWB Parser. Such manipulation leads to divide by zero. It is possible to launch the attack remotely. The exploi…",
-   "avisos": [],
-   "avisos_total": 0
   },
   {
    "cve": "CVE-2026-140450",
@@ -11028,30 +11057,6 @@
    "avisos_total": 0
   },
   {
-   "cve": "CVE-2026-154418",
-   "publicado": "2026-12-17",
-   "prioridad": "alta",
-   "cvss": 5.5,
-   "gravedad": "medium",
-   "epss": 0.00903,
-   "epss_percentil": 0.61705,
-   "kev": false,
-   "categoria": "otros",
-   "fabricante": "",
-   "cwe": [
-    "CWE-613"
-   ],
-   "estado_nvd": "Deferred",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "poc",
-   "descripcion": "A weakness has been identified in awinogrodzki next-firebase-auth-edge 1.12.0/1.12.1/1.13.0-canary.1. This issue affects the function setAuthCookies/getCustomIdAndRefreshTokens of the file src/next/cookies/index.ts of the component authMiddleware. This manipulation causes session…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
    "cve": "CVE-2026-155155",
    "publicado": "2026-12-17",
    "prioridad": "alta",
@@ -11450,14 +11455,8 @@
    "dia_cero": false,
    "explotacion_ssvc": "none",
    "descripcion": "Insecure direct object reference (IDOR) in the space booking module ('/Modulos/VentaServicios/Alquileres/ReservaEspacios') of i2A CronosWeb 25.00.00.15. The application does not verify that the authenticated user is authorized to access the requested resource. An authenticated at…",
-   "avisos": [
-    {
-     "fuente": "incibe",
-     "nombre": "INCIBE-CERT",
-     "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-cronosweb-de-i2a-proyectos-informaticos"
-    }
-   ],
-   "avisos_total": 1
+   "avisos": [],
+   "avisos_total": 0
   },
   {
    "cve": "CVE-2026-126667",
@@ -11480,14 +11479,8 @@
    "dia_cero": false,
    "explotacion_ssvc": "none",
    "descripcion": "Insecure direct object reference (IDOR) in the access logs module ('/Modulos/ControlAccesos/LoggedAccesses') of i2A CronosWeb versions from 25.00.00.15 and prior to 26.00. The application uses the 'personCode' parameter to identify the owner of the resource and does not verify th…",
-   "avisos": [
-    {
-     "fuente": "incibe",
-     "nombre": "INCIBE-CERT",
-     "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-cronosweb-de-i2a-proyectos-informaticos"
-    }
-   ],
-   "avisos_total": 1
+   "avisos": [],
+   "avisos_total": 0
   },
   {
    "cve": "CVE-2026-126668",
@@ -11510,14 +11503,8 @@
    "dia_cero": false,
    "explotacion_ssvc": "none",
    "descripcion": "Insecure direct object reference (IDOR) in the rentals module ('/Modulos/Alquileres/Alquileres') of i2A CronosWeb 25.00.00.15. The application uses the 'personCode' parameter to identify the owner of the resource and does not verify that the authenticated user is authorized to ac…",
-   "avisos": [
-    {
-     "fuente": "incibe",
-     "nombre": "INCIBE-CERT",
-     "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-cronosweb-de-i2a-proyectos-informaticos"
-    }
-   ],
-   "avisos_total": 1
+   "avisos": [],
+   "avisos_total": 0
   },
   {
    "cve": "CVE-2026-126669",
@@ -11540,14 +11527,8 @@
    "dia_cero": false,
    "explotacion_ssvc": "none",
    "descripcion": "Insecure direct object reference (IDOR) in the passes module ('/Modulos/EntradasBonosAbonos/Bonos') of i2A CronosWeb 25.00.00.15. The application uses the 'personCode' parameter to identify the owner of the resource and does not verify that the authenticated user is authorized to…",
-   "avisos": [
-    {
-     "fuente": "incibe",
-     "nombre": "INCIBE-CERT",
-     "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-cronosweb-de-i2a-proyectos-informaticos"
-    }
-   ],
-   "avisos_total": 1
+   "avisos": [],
+   "avisos_total": 0
   },
   {
    "cve": "CVE-2026-126670",
@@ -11570,14 +11551,8 @@
    "dia_cero": false,
    "explotacion_ssvc": "none",
    "descripcion": "Insecure direct object reference (IDOR) in the access cards module ('/Modulos/ControlAccesos/Carnets') of i2A CronosWeb 25.00.00.15. The application uses the 'personCode' parameter to identify the owner of the resource and does not verify that the authenticated user is authorized…",
-   "avisos": [
-    {
-     "fuente": "incibe",
-     "nombre": "INCIBE-CERT",
-     "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-cronosweb-de-i2a-proyectos-informaticos"
-    }
-   ],
-   "avisos_total": 1
+   "avisos": [],
+   "avisos_total": 0
   },
   {
    "cve": "CVE-2026-114015",
@@ -12430,7 +12405,7 @@
     "CWE-502"
    ],
    "estado_nvd": "Awaiting Analysis",
-   "exploit_publico": null,
+   "exploit_publico": "github",
    "exploitdb": null,
    "ransomware": false,
    "dia_cero": false,
@@ -15079,13 +15054,35 @@
     "explotados": [],
     "explotados_total": 0
    },
-   "maliciosos": 314,
+   "maliciosos": 316,
    "maliciosos_mas": false,
    "avisos": 40,
    "avisos_mas": false,
    "criticos": 4,
    "altos": 16,
    "ejemplos_maliciosos": [
+    {
+     "ghsa": "GHSA-pqpg-737m-7q87",
+     "cve": null,
+     "paquete": "mzazibaileys",
+     "resumen": "Malicious code in mzazibaileys (npm)",
+     "gravedad": "critical",
+     "cvss": null,
+     "epss": null,
+     "corregido_en": null,
+     "publicado": "2026-12-24"
+    },
+    {
+     "ghsa": "GHSA-gw7q-q6vp-4mpx",
+     "cve": null,
+     "paquete": "@invulnerabile/baileys",
+     "resumen": "Malicious code in @invulnerabile/baileys (npm)",
+     "gravedad": "critical",
+     "cvss": null,
+     "epss": null,
+     "corregido_en": null,
+     "publicado": "2026-12-24"
+    },
     {
      "ghsa": "GHSA-rf83-2f8x-62v5",
      "cve": null,
@@ -15113,28 +15110,6 @@
      "cve": null,
      "paquete": "quiet-lantern-ae19c5",
      "resumen": "Malware in quiet-lantern-ae19c5",
-     "gravedad": "critical",
-     "cvss": null,
-     "epss": null,
-     "corregido_en": null,
-     "publicado": "2026-12-23"
-    },
-    {
-     "ghsa": "GHSA-cfcf-pm7c-67pf",
-     "cve": null,
-     "paquete": "lane-m-snackager-clean2",
-     "resumen": "Malware in lane-m-snackager-clean2",
-     "gravedad": "critical",
-     "cvss": null,
-     "epss": null,
-     "corregido_en": null,
-     "publicado": "2026-12-23"
-    },
-    {
-     "ghsa": "GHSA-8p5g-2jx8-x9j8",
-     "cve": null,
-     "paquete": "lane-m-snackager-probe",
-     "resumen": "Malware in lane-m-snackager-probe",
      "gravedad": "critical",
      "cvss": null,
      "epss": null,
@@ -15848,7 +15823,7 @@
    "categoria": "web",
    "nombre": "Aplicaciones web y CMS",
    "estado": "explotacion_activa",
-   "cves": 1182,
+   "cves": 1214,
    "criticos": 68,
    "altos": 340,
    "urgentes": 22,
@@ -16115,7 +16090,7 @@
    "categoria": "virtualizacion",
    "nombre": "Virtualización y nube",
    "estado": "explotacion_activa",
-   "cves": 53,
+   "cves": 54,
    "criticos": 16,
    "altos": 28,
    "urgentes": 6,
@@ -16188,7 +16163,7 @@
    "categoria": "microsoft",
    "nombre": "Windows y Microsoft",
    "estado": "explotacion_activa",
-   "cves": 40,
+   "cves": 41,
    "criticos": 6,
    "altos": 23,
    "urgentes": 2,
@@ -16307,14 +16282,14 @@
     },
     {
      "cve": "CVE-2026-155242",
-     "fabricante": "Google Chrome",
+     "fabricante": "Google",
      "cvss": 9.6,
      "epss": 0.01157,
      "prioridad": "urgente"
     },
     {
      "cve": "CVE-2026-155243",
-     "fabricante": "Google Chrome",
+     "fabricante": "Google",
      "cvss": 8.8,
      "epss": 0.01102,
      "prioridad": "alta"
@@ -16433,9 +16408,9 @@
    "categoria": "apple",
    "nombre": "Apple (macOS · iOS)",
    "estado": "explotacion_activa",
-   "cves": 10,
+   "cves": 11,
    "criticos": 0,
-   "altos": 7,
+   "altos": 8,
    "urgentes": 1,
    "epss_max": 0.0089,
    "fabricantes": [
@@ -16534,10 +16509,10 @@
    "categoria": "otros",
    "nombre": "Otros",
    "estado": "explotacion_activa",
-   "cves": 1784,
-   "criticos": 140,
-   "altos": 730,
-   "urgentes": 62,
+   "cves": 1815,
+   "criticos": 144,
+   "altos": 738,
+   "urgentes": 64,
    "epss_max": 0.0702,
    "fabricantes": [
     "Zephyr RTOS",
@@ -16631,16 +16606,16 @@
    "categoria": "iot",
    "nombre": "Routers domésticos, IoT y cámaras",
    "estado": "riesgo_alto",
-   "cves": 98,
+   "cves": 101,
    "criticos": 42,
-   "altos": 39,
+   "altos": 42,
    "urgentes": 36,
    "epss_max": 0.045,
    "fabricantes": [
     "TOTOLINK",
     "Linksys",
-    "Trendnet",
     "D-Link",
+    "Trendnet",
     "Tenda"
    ],
    "kev_recientes": [],
@@ -16687,9 +16662,9 @@
    "categoria": "oss",
    "nombre": "Librerías de código abierto",
    "estado": "riesgo_alto",
-   "cves": 139,
-   "criticos": 11,
-   "altos": 63,
+   "cves": 159,
+   "criticos": 13,
+   "altos": 67,
    "urgentes": 5,
    "epss_max": 0.0137,
    "fabricantes": [
@@ -16793,7 +16768,7 @@
    "categoria": "android",
    "nombre": "Android",
    "estado": "riesgo_alto",
-   "cves": 17,
+   "cves": 18,
    "criticos": 1,
    "altos": 3,
    "urgentes": 1,
