@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-25 09:58",
+ "generado_utc": "2026-12-25 18:25",
  "ventana_dias": 7,
  "tipos": {
   "fabricante": "Fabricantes",
@@ -34,7 +34,7 @@
    "idioma": "en",
    "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
    "estado": "ok",
-   "avisos": 3
+   "avisos": 2
   },
   {
    "id": "cert_eu",
@@ -79,7 +79,7 @@
    "idioma": "en",
    "url": "https://api.msrc.microsoft.com/update-guide/rss",
    "estado": "ok",
-   "avisos": 60
+   "avisos": 52
   },
   {
    "id": "cisco",
@@ -151,7 +151,7 @@
    "idioma": "en",
    "url": "https://ubuntu.com/security/notices/rss.xml",
    "estado": "ok",
-   "avisos": 24
+   "avisos": 25
   },
   {
    "id": "debian",
@@ -214,7 +214,7 @@
    "idioma": "es",
    "url": "https://blog.segu-info.com.ar/feeds/posts/default",
    "estado": "ok",
-   "avisos": 6
+   "avisos": 4
   },
   {
    "id": "thehackernews",
@@ -223,7 +223,7 @@
    "idioma": "en",
    "url": "https://feeds.feedburner.com/TheHackersNews",
    "estado": "ok",
-   "avisos": 23
+   "avisos": 21
   },
   {
    "id": "bleeping",
@@ -241,22 +241,22 @@
    "idioma": "en",
    "url": "https://www.securityweek.com/feed/",
    "estado": "ok",
-   "avisos": 11
+   "avisos": 10
   }
  ],
  "resumen": {
-  "avisos": 175,
+  "avisos": 162,
   "por_tipo": {
-   "noticia": 48,
-   "fabricante": 104,
-   "cert": 23
+   "noticia": 43,
+   "fabricante": 97,
+   "cert": 22
   },
-  "explotados": 28,
-  "dia_cero": 11,
+  "explotados": 24,
+  "dia_cero": 10,
   "sin_parche": 5,
-  "criticos": 21,
+  "criticos": 19,
   "exploit_publico": 1,
-  "cves_citados": 246,
+  "cves_citados": 226,
   "fuentes_ok": 25,
   "fuentes_total": 26
  },
@@ -271,7 +271,7 @@
    "avisos": 3,
    "kev": true,
    "cvss": 7.0,
-   "epss": 0.00574,
+   "epss": 0.01835,
    "ultimo": "2026-12-22T12:00Z"
   },
   {
@@ -331,7 +331,7 @@
    "avisos": 3,
    "kev": false,
    "cvss": null,
-   "epss": 0.0436,
+   "epss": 0.07437,
    "ultimo": "2026-12-24T02:19Z"
   },
   {
@@ -347,18 +347,6 @@
    "ultimo": "2026-12-23T00:00Z"
   },
   {
-   "cve": "CVE-2026-146888",
-   "fuentes": [
-    "cisa",
-    "thehackernews"
-   ],
-   "avisos": 2,
-   "kev": true,
-   "cvss": 9.0,
-   "epss": 0.03843,
-   "ultimo": "2026-12-18T17:44Z"
-  },
-  {
    "cve": "CVE-2026-150691",
    "fuentes": [
     "incibe",
@@ -371,18 +359,6 @@
    "ultimo": "2026-12-22T09:08Z"
   },
   {
-   "cve": "CVE-2026-153097",
-   "fuentes": [
-    "chrome",
-    "msrc"
-   ],
-   "avisos": 2,
-   "kev": false,
-   "cvss": null,
-   "epss": 0.00698,
-   "ultimo": "2026-12-18T20:33Z"
-  },
-  {
    "cve": "CVE-2026-155101",
    "fuentes": [
     "incibe",
@@ -390,8 +366,8 @@
    ],
    "avisos": 2,
    "kev": false,
-   "cvss": null,
-   "epss": 0.00526,
+   "cvss": 9.3,
+   "epss": 0.08832,
    "ultimo": "2026-12-23T16:09Z"
   },
   {
@@ -405,9 +381,147 @@
    "cvss": null,
    "epss": 0.00723,
    "ultimo": "2026-12-22T16:00Z"
+  },
+  {
+   "cve": "CVE-2026-156441",
+   "fuentes": [
+    "cisa",
+    "thehackernews"
+   ],
+   "avisos": 2,
+   "kev": true,
+   "cvss": 9.1,
+   "epss": 0.01624,
+   "ultimo": "2026-12-24T05:48Z"
+  },
+  {
+   "cve": "CVE-2026-98432",
+   "fuentes": [
+    "incibe_sci",
+    "seguinfo"
+   ],
+   "avisos": 2,
+   "kev": false,
+   "cvss": null,
+   "epss": 0.85109,
+   "ultimo": "2026-12-21T12:58Z"
   }
  ],
  "avisos": [
+  {
+   "fuente": "thehackernews",
+   "titulo": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+   "enlace": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+   "fecha": "2026-12-25T17:19Z",
+   "cves": [],
+   "cves_total": 0,
+   "texto_explotada": true,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": true,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "thehackernews",
+   "titulo": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+   "enlace": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+   "fecha": "2026-12-25T15:53Z",
+   "cves": [],
+   "cves_total": 0,
+   "texto_explotada": false,
+   "texto_critica": true,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": true,
+   "cvss_max": null,
+   "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "bleeping",
+   "titulo": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+   "enlace": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+   "fecha": "2026-12-25T15:21Z",
+   "cves": [],
+   "cves_total": 0,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "securityweek",
+   "titulo": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+   "enlace": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
+   "fecha": "2026-12-25T12:33Z",
+   "cves": [],
+   "cves_total": 0,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": true,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "ubuntu",
+   "titulo": "USN-9926-1: Anacron vulnerability",
+   "enlace": "https://ubuntu.com/security/notices/USN-9926-1",
+   "fecha": "2026-12-25T10:15Z",
+   "cves": [],
+   "cves_total": 0,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "thehackernews",
+   "titulo": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+   "enlace": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+   "fecha": "2026-12-25T09:15Z",
+   "cves": [],
+   "cves_total": 0,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
   {
    "fuente": "thehackernews",
    "titulo": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
@@ -425,7 +539,7 @@
    "explotada": false,
    "critica": false,
    "cvss_max": 8.1,
-   "epss_max": 0.0089,
+   "epss_max": 0.0113,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -655,7 +769,7 @@
    "explotada": true,
    "critica": true,
    "cvss_max": null,
-   "epss_max": 0.007,
+   "epss_max": 0.0081,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -697,7 +811,7 @@
    "explotada": true,
    "critica": true,
    "cvss_max": 9.1,
-   "epss_max": 0.014,
+   "epss_max": 0.0162,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -728,7 +842,7 @@
    "explotada": false,
    "critica": false,
    "cvss_max": null,
-   "epss_max": 0.0436,
+   "epss_max": 0.0744,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -808,7 +922,7 @@
    "explotada": false,
    "critica": false,
    "cvss_max": null,
-   "epss_max": 0.0042,
+   "epss_max": 0.0043,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -1157,8 +1271,8 @@
    "kev": [],
    "explotada": false,
    "critica": true,
-   "cvss_max": null,
-   "epss_max": 0.0053,
+   "cvss_max": 9.3,
+   "epss_max": 0.0883,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -1234,7 +1348,7 @@
    "explotada": false,
    "critica": false,
    "cvss_max": null,
-   "epss_max": 0.0113,
+   "epss_max": 0.0124,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -1362,7 +1476,7 @@
    "explotada": true,
    "critica": true,
    "cvss_max": 9.1,
-   "epss_max": 0.7463,
+   "epss_max": 0.8246,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -1423,7 +1537,7 @@
    "explotada": false,
    "critica": true,
    "cvss_max": 9.8,
-   "epss_max": 0.0085,
+   "epss_max": 0.0155,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -1442,9 +1556,9 @@
    "sin_parche": false,
    "kev": [],
    "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0041,
+   "critica": true,
+   "cvss_max": 9.2,
+   "epss_max": 0.0131,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -1463,9 +1577,9 @@
    "sin_parche": false,
    "kev": [],
    "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0053,
+   "critica": true,
+   "cvss_max": 9.3,
+   "epss_max": 0.0883,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -1949,7 +2063,7 @@
    "explotada": false,
    "critica": false,
    "cvss_max": null,
-   "epss_max": 0.011,
+   "epss_max": 0.0119,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -2054,7 +2168,7 @@
    "explotada": false,
    "critica": false,
    "cvss_max": null,
-   "epss_max": 0.0077,
+   "epss_max": 0.0079,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -2075,7 +2189,7 @@
    "explotada": false,
    "critica": false,
    "cvss_max": null,
-   "epss_max": 0.0036,
+   "epss_max": 0.0037,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -2252,7 +2366,7 @@
    "explotada": true,
    "critica": false,
    "cvss_max": 7.0,
-   "epss_max": 0.0284,
+   "epss_max": 0.0313,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -2302,7 +2416,7 @@
    "explotada": false,
    "critica": false,
    "cvss_max": null,
-   "epss_max": 0.0436,
+   "epss_max": 0.0744,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -2365,7 +2479,7 @@
    "explotada": false,
    "critica": false,
    "cvss_max": null,
-   "epss_max": 0.0436,
+   "epss_max": 0.0744,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -2848,7 +2962,7 @@
    "explotada": true,
    "critica": false,
    "cvss_max": 7.0,
-   "epss_max": 0.0057,
+   "epss_max": 0.0184,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -2871,7 +2985,7 @@
    "explotada": true,
    "critica": false,
    "cvss_max": 7.0,
-   "epss_max": 0.0057,
+   "epss_max": 0.0184,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -2979,7 +3093,7 @@
    "explotada": false,
    "critica": false,
    "cvss_max": null,
-   "epss_max": 0.0054,
+   "epss_max": 0.0084,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -3228,7 +3342,7 @@
    "explotada": false,
    "critica": true,
    "cvss_max": 9.8,
-   "epss_max": 0.0093,
+   "epss_max": 0.0109,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -3341,7 +3455,7 @@
    "explotada": false,
    "critica": false,
    "cvss_max": null,
-   "epss_max": 0.005,
+   "epss_max": 0.0049,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -3538,7 +3652,7 @@
    "explotada": false,
    "critica": false,
    "cvss_max": null,
-   "epss_max": 0.004,
+   "epss_max": 0.0044,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -3691,27 +3805,6 @@
   },
   {
    "fuente": "paloalto",
-   "titulo": "CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)",
-   "enlace": "https://security.paloaltonetworks.com/CVE-2026-0332",
-   "fecha": "2026-12-19T00:20Z",
-   "cves": [
-    "CVE-2026-0332"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0077,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "paloalto",
    "titulo": "CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)",
    "enlace": "https://security.paloaltonetworks.com/CVE-2026-0340",
    "fecha": "2026-12-19T00:20Z",
@@ -3728,6 +3821,27 @@
    "critica": false,
    "cvss_max": null,
    "epss_max": 0.007,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "paloalto",
+   "titulo": "CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)",
+   "enlace": "https://security.paloaltonetworks.com/CVE-2026-0332",
+   "fecha": "2026-12-19T00:20Z",
+   "cves": [
+    "CVE-2026-0332"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0077,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -3807,417 +3921,6 @@
    "critica": false,
    "cvss_max": null,
    "epss_max": 0.0078,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "thehackernews",
-   "titulo": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
-   "enlace": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
-   "fecha": "2026-12-18T17:45Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "thehackernews",
-   "titulo": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
-   "enlace": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
-   "fecha": "2026-12-18T17:44Z",
-   "cves": [
-    "CVE-2026-146888"
-   ],
-   "cves_total": 1,
-   "texto_explotada": true,
-   "texto_critica": true,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [
-    "CVE-2026-146888"
-   ],
-   "explotada": true,
-   "critica": true,
-   "cvss_max": 9.0,
-   "epss_max": 0.0384,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "msrc",
-   "titulo": "Chromium CVE-2026-153200: Use after free in Ruby in Google Chrome",
-   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153200",
-   "fecha": "2026-12-18T16:00Z",
-   "cves": [
-    "CVE-2026-153200"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0057,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "msrc",
-   "titulo": "Chromium CVE-2026-153201: Incorrect authorization in Core in Google Chrome",
-   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153201",
-   "fecha": "2026-12-18T16:00Z",
-   "cves": [
-    "CVE-2026-153201"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0021,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "msrc",
-   "titulo": "Chromium CVE-2026-153202: Use after free in DOM in Google Chrome",
-   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153202",
-   "fecha": "2026-12-18T16:00Z",
-   "cves": [
-    "CVE-2026-153202"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0057,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "msrc",
-   "titulo": "Chromium CVE-2026-153096: Type confusion in V8 in Google Chrome",
-   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153096",
-   "fecha": "2026-12-18T16:00Z",
-   "cves": [
-    "CVE-2026-153096"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0069,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "msrc",
-   "titulo": "Chromium CVE-2026-153097: Use after free in UI in Google Chrome",
-   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153097",
-   "fecha": "2026-12-18T16:00Z",
-   "cves": [
-    "CVE-2026-153097"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.007,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "msrc",
-   "titulo": "Chromium CVE-2026-153203: Use after free in Loader in Google Chrome",
-   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153203",
-   "fecha": "2026-12-18T16:00Z",
-   "cves": [
-    "CVE-2026-153203"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0033,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "msrc",
-   "titulo": "Chromium CVE-2026-153204: Use after free in Geometry in Google Chrome",
-   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153204",
-   "fecha": "2026-12-18T16:00Z",
-   "cves": [
-    "CVE-2026-153204"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0033,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "msrc",
-   "titulo": "Chromium CVE-2026-153205: Incorrect authorization in Workers in Google Chrome",
-   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153205",
-   "fecha": "2026-12-18T16:00Z",
-   "cves": [
-    "CVE-2026-153205"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0029,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "seguinfo",
-   "titulo": "Vulnerabilidad crítica en JSON.parse de Node.js 26 permitiría la ejecución remota de código sin necesidad de autenticación",
-   "enlace": "http://blog.segu-info.com.ar/2026/12/vulnerabilidad-critica-en-jsonparse-de.html",
-   "fecha": "2026-12-18T15:30Z",
-   "cves": [
-    "CVE-2026-143945"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": true,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": true,
-   "cvss_max": null,
-   "epss_max": 0.1767,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "seguinfo",
-   "titulo": "Dirty Wrap: vulnerabilidad en Linux permite a usuarios locales obtener root (CVE-2026-145930)",
-   "enlace": "http://blog.segu-info.com.ar/2026/12/dirty-wrap-vulnerabilidad-en-linux.html",
-   "fecha": "2026-12-18T12:30Z",
-   "cves": [
-    "CVE-2026-145930"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": true,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0063,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "thehackernews",
-   "titulo": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
-   "enlace": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
-   "fecha": "2026-12-18T12:02Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": true,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": true,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "cisa",
-   "titulo": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
-   "enlace": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
-   "fecha": "2026-12-18T12:00Z",
-   "cves": [
-    "CVE-2026-146857",
-    "CVE-2026-146859",
-    "CVE-2026-146868",
-    "CVE-2026-146879",
-    "CVE-2026-146888",
-    "CVE-2026-152070",
-    "CVE-2026-152079",
-    "CVE-2026-155111",
-    "CVE-2026-155112",
-    "CVE-2026-155117"
-   ],
-   "cves_total": 10,
-   "texto_explotada": true,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [
-    "CVE-2026-146857",
-    "CVE-2026-146859",
-    "CVE-2026-146868",
-    "CVE-2026-146879",
-    "CVE-2026-146888",
-    "CVE-2026-152070",
-    "CVE-2026-152079",
-    "CVE-2026-155111",
-    "CVE-2026-155112",
-    "CVE-2026-155117"
-   ],
-   "explotada": true,
-   "critica": true,
-   "cvss_max": 9.9,
-   "epss_max": 0.0384,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "securityweek",
-   "titulo": "Critical Ping Identity Vulnerability Exploited in Attacks",
-   "enlace": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
-   "fecha": "2026-12-18T11:41Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": true,
-   "texto_critica": true,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": true,
-   "critica": true,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "thehackernews",
-   "titulo": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
-   "enlace": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
-   "fecha": "2026-12-18T11:37Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "bleeping",
-   "titulo": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-   "enlace": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
-   "fecha": "2026-12-18T11:24Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": true,
-   "texto_critica": false,
-   "dia_cero": true,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": true,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "thehackernews",
-   "titulo": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
-   "enlace": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
-   "fecha": "2026-12-18T11:13Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "securityweek",
-   "titulo": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
-   "enlace": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
-   "fecha": "2026-12-18T11:04Z",
-   "cves": [
-    "CVE-2026-154269"
-   ],
-   "cves_total": 1,
-   "texto_explotada": true,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [
-    "CVE-2026-154269"
-   ],
-   "explotada": true,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.113,
    "exploit_publico": false,
    "exploitdb": null
   }
