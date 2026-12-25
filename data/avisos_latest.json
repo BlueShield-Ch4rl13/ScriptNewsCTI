@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-24 18:23",
+ "generado_utc": "2026-12-25 01:13",
  "ventana_dias": 7,
  "tipos": {
   "fabricante": "Fabricantes",
@@ -14,8 +14,9 @@
    "tipo": "cert",
    "idioma": "es",
    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/feed",
-   "estado": "ok",
-   "avisos": 17
+   "estado": "error",
+   "avisos": 17,
+   "detalle": "ConnectionError: HTTPSConnectionPool(host='www.incibe.es', port=443): Read timed out."
   },
   {
    "id": "incibe_sci",
@@ -51,7 +52,7 @@
    "idioma": "fr",
    "url": "https://www.cert.ssi.gouv.fr/alerte/feed/",
    "estado": "ok",
-   "avisos": 2
+   "avisos": 1
   },
   {
    "id": "cert_fr_avis",
@@ -60,7 +61,7 @@
    "idioma": "fr",
    "url": "https://www.cert.ssi.gouv.fr/avis/feed/",
    "estado": "ok",
-   "avisos": 9
+   "avisos": 7
   },
   {
    "id": "certcc",
@@ -87,7 +88,7 @@
    "idioma": "en",
    "url": "https://sec.cloudapps.cisco.com/security/center/psirtrss20/CiscoSecurityAdvisory.xml",
    "estado": "ok",
-   "avisos": 2
+   "avisos": 1
   },
   {
    "id": "fortinet",
@@ -123,7 +124,7 @@
    "idioma": "en",
    "url": "https://chromereleases.googleblog.com/feeds/posts/default",
    "estado": "ok",
-   "avisos": 4
+   "avisos": 1
   },
   {
    "id": "siemens",
@@ -150,7 +151,7 @@
    "idioma": "en",
    "url": "https://ubuntu.com/security/notices/rss.xml",
    "estado": "ok",
-   "avisos": 29
+   "avisos": 27
   },
   {
    "id": "debian",
@@ -222,7 +223,7 @@
    "idioma": "en",
    "url": "https://feeds.feedburner.com/TheHackersNews",
    "estado": "ok",
-   "avisos": 27
+   "avisos": 26
   },
   {
    "id": "bleeping",
@@ -240,24 +241,24 @@
    "idioma": "en",
    "url": "https://www.securityweek.com/feed/",
    "estado": "ok",
-   "avisos": 14
+   "avisos": 13
   }
  ],
  "resumen": {
-  "avisos": 210,
+  "avisos": 199,
   "por_tipo": {
-   "fabricante": 113,
-   "noticia": 56,
-   "cert": 40,
+   "fabricante": 107,
+   "noticia": 54,
+   "cert": 37,
    "exploit": 1
   },
-  "explotados": 34,
-  "dia_cero": 10,
-  "sin_parche": 8,
-  "criticos": 37,
+  "explotados": 35,
+  "dia_cero": 11,
+  "sin_parche": 9,
+  "criticos": 26,
   "exploit_publico": 1,
-  "cves_citados": 332,
-  "fuentes_ok": 26,
+  "cves_citados": 311,
+  "fuentes_ok": 25,
   "fuentes_total": 26
  },
  "mas_citados": [
@@ -299,19 +300,6 @@
    "cvss": 7.0,
    "epss": 0.00574,
    "ultimo": "2026-12-22T12:00Z"
-  },
-  {
-   "cve": "CVE-2026-152654",
-   "fuentes": [
-    "cert_fr",
-    "incibe",
-    "thehackernews"
-   ],
-   "avisos": 3,
-   "kev": false,
-   "cvss": 9.8,
-   "epss": 0.01991,
-   "ultimo": "2026-12-18T09:06Z"
   },
   {
    "cve": "CVE-2026-128988",
@@ -362,18 +350,6 @@
    "ultimo": "2026-12-24T02:19Z"
   },
   {
-   "cve": "CVE-2026-155251",
-   "fuentes": [
-    "chrome",
-    "msrc"
-   ],
-   "avisos": 4,
-   "kev": false,
-   "cvss": null,
-   "epss": 0.00723,
-   "ultimo": "2026-12-22T16:00Z"
-  },
-  {
    "cve": "CVE-2026-105519",
    "fuentes": [
     "incibe",
@@ -408,6 +384,30 @@
    "cvss": null,
    "epss": 0.00476,
    "ultimo": "2026-12-18T09:46Z"
+  },
+  {
+   "cve": "CVE-2026-150691",
+   "fuentes": [
+    "incibe",
+    "ubuntu"
+   ],
+   "avisos": 3,
+   "kev": false,
+   "cvss": null,
+   "epss": 0.02383,
+   "ultimo": "2026-12-22T09:08Z"
+  },
+  {
+   "cve": "CVE-2026-114938",
+   "fuentes": [
+    "incibe_sci",
+    "siemens"
+   ],
+   "avisos": 2,
+   "kev": false,
+   "cvss": null,
+   "epss": 0.72739,
+   "ultimo": "2026-12-21T00:00Z"
   }
  ],
  "avisos": [
@@ -424,6 +424,25 @@
    "sin_parche": false,
    "kev": [],
    "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "thehackernews",
+   "titulo": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+   "enlace": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+   "fecha": "2026-12-24T16:02Z",
+   "cves": [],
+   "cves_total": 0,
+   "texto_explotada": true,
+   "texto_critica": false,
+   "dia_cero": true,
+   "sin_parche": true,
+   "kev": [],
+   "explotada": true,
    "critica": false,
    "cvss_max": null,
    "epss_max": null,
@@ -1521,6 +1540,29 @@
   },
   {
    "fuente": "paloalto",
+   "titulo": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
+   "enlace": "https://security.paloaltonetworks.com/CVE-2026-111497",
+   "fecha": "2026-12-23T00:00Z",
+   "cves": [
+    "CVE-2026-111497"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": true,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [
+    "CVE-2026-111497"
+   ],
+   "explotada": true,
+   "critica": true,
+   "cvss_max": null,
+   "epss_max": 1.0,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "paloalto",
    "titulo": "CVE-2026-109618 Impact of Critical Vulnerabilities in PHP (CVE-2026-109618, CVE-2026-109619) on Palo Alto Networks Products (Severity: CRITICAL)",
    "enlace": "https://security.paloaltonetworks.com/CVE-2026-109618",
    "fecha": "2026-12-23T00:00Z",
@@ -1543,29 +1585,6 @@
    "epss_max": 1.0,
    "exploit_publico": true,
    "exploitdb": 52704
-  },
-  {
-   "fuente": "paloalto",
-   "titulo": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
-   "enlace": "https://security.paloaltonetworks.com/CVE-2026-111497",
-   "fecha": "2026-12-23T00:00Z",
-   "cves": [
-    "CVE-2026-111497"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": true,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [
-    "CVE-2026-111497"
-   ],
-   "explotada": true,
-   "critica": true,
-   "cvss_max": null,
-   "epss_max": 1.0,
-   "exploit_publico": false,
-   "exploitdb": null
   },
   {
    "fuente": "debian",
@@ -1891,8 +1910,8 @@
    "sin_parche": false,
    "kev": [],
    "explotada": false,
-   "critica": true,
-   "cvss_max": 9.6,
+   "critica": false,
+   "cvss_max": null,
    "epss_max": 0.011,
    "exploit_publico": false,
    "exploitdb": null
@@ -1955,7 +1974,7 @@
    "kev": [],
    "explotada": false,
    "critica": false,
-   "cvss_max": 8.3,
+   "cvss_max": null,
    "epss_max": 0.0097,
    "exploit_publico": false,
    "exploitdb": null
@@ -1976,7 +1995,7 @@
    "kev": [],
    "explotada": false,
    "critica": false,
-   "cvss_max": 8.3,
+   "cvss_max": null,
    "epss_max": 0.0097,
    "exploit_publico": false,
    "exploitdb": null
@@ -2039,7 +2058,7 @@
    "kev": [],
    "explotada": false,
    "critica": false,
-   "cvss_max": 8.1,
+   "cvss_max": null,
    "epss_max": 0.0086,
    "exploit_publico": false,
    "exploitdb": null
@@ -2194,8 +2213,8 @@
     "CVE-2026-145459"
    ],
    "explotada": true,
-   "critica": true,
-   "cvss_max": 10.0,
+   "critica": false,
+   "cvss_max": 7.0,
    "epss_max": 0.0284,
    "exploit_publico": false,
    "exploitdb": null
@@ -3723,7 +3742,7 @@
    "kev": [],
    "explotada": false,
    "critica": false,
-   "cvss_max": 8.8,
+   "cvss_max": null,
    "epss_max": 0.0101,
    "exploit_publico": false,
    "exploitdb": null
@@ -3980,7 +3999,7 @@
    "kev": [],
    "explotada": false,
    "critica": true,
-   "cvss_max": 9.8,
+   "cvss_max": null,
    "epss_max": 0.1767,
    "exploit_publico": false,
    "exploitdb": null
@@ -4160,7 +4179,7 @@
    ],
    "explotada": true,
    "critica": false,
-   "cvss_max": 5.3,
+   "cvss_max": null,
    "epss_max": 0.113,
    "exploit_publico": false,
    "exploitdb": null
@@ -4428,8 +4447,8 @@
    "sin_parche": false,
    "kev": [],
    "explotada": false,
-   "critica": true,
-   "cvss_max": 9.3,
+   "critica": false,
+   "cvss_max": null,
    "epss_max": 0.01,
    "exploit_publico": false,
    "exploitdb": null
@@ -4449,8 +4468,8 @@
    "sin_parche": false,
    "kev": [],
    "explotada": false,
-   "critica": true,
-   "cvss_max": 9.8,
+   "critica": false,
+   "cvss_max": null,
    "epss_max": 0.0199,
    "exploit_publico": false,
    "exploitdb": null
@@ -4470,8 +4489,8 @@
    "sin_parche": false,
    "kev": [],
    "explotada": false,
-   "critica": true,
-   "cvss_max": 9.8,
+   "critica": false,
+   "cvss_max": null,
    "epss_max": 0.1767,
    "exploit_publico": false,
    "exploitdb": null
@@ -4651,7 +4670,7 @@
    ],
    "explotada": true,
    "critica": true,
-   "cvss_max": 10.0,
+   "cvss_max": null,
    "epss_max": 0.0284,
    "exploit_publico": false,
    "exploitdb": null
@@ -4672,7 +4691,7 @@
    "kev": [],
    "explotada": false,
    "critica": true,
-   "cvss_max": 9.8,
+   "cvss_max": null,
    "epss_max": 0.0199,
    "exploit_publico": false,
    "exploitdb": null
@@ -4790,280 +4809,6 @@
    "critica": false,
    "cvss_max": null,
    "epss_max": 0.011,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "cert_fr",
-   "titulo": "Vulnérabilité dans Sonicwall Secure Mobile Access 1000 (18 décembre 2026)",
-   "enlace": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-024/",
-   "fecha": "2026-12-18T00:00Z",
-   "cves": [
-    "CVE-2026-152654"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": true,
-   "cvss_max": 9.8,
-   "epss_max": 0.0199,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "cert_fr_avis",
-   "titulo": "Vulnérabilité dans Node.js (18 décembre 2026)",
-   "enlace": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1745/",
-   "fecha": "2026-12-18T00:00Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "cert_fr_avis",
-   "titulo": "Vulnérabilité dans le noyau Linux (DirtyWrap) (18 décembre 2026)",
-   "enlace": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1746/",
-   "fecha": "2026-12-18T00:00Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "ubuntu",
-   "titulo": "USN-9883-1: OpenEXR vulnerability",
-   "enlace": "https://ubuntu.com/security/notices/USN-9883-1",
-   "fecha": "2026-12-17T23:57Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "ubuntu",
-   "titulo": "USN-9882-1: ldb vulnerability",
-   "enlace": "https://ubuntu.com/security/notices/USN-9882-1",
-   "fecha": "2026-12-17T21:25Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "thehackernews",
-   "titulo": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
-   "enlace": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
-   "fecha": "2026-12-17T19:48Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": true,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": true,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "cisco",
-   "titulo": "Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software SSL VPN Vulnerabilities",
-   "enlace": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-authbypass-h79qD82x?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Secure%20Firewall%20Adaptive%20Security%20Appliance%20and%20Secure%20Firewall%20Threat%20Defense%20Software%20SSL%20VPN%20Vulnerabilities%26vs_k=1",
-   "fecha": "2026-12-17T19:43Z",
-   "cves": [
-    "CVE-2026-131525",
-    "CVE-2026-131526",
-    "CVE-2026-131527",
-    "CVE-2026-131529"
-   ],
-   "cves_total": 4,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.014,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "chrome",
-   "titulo": "Extended Stable Update for Desktop",
-   "enlace": "http://chromereleases.googleblog.com/2026/12/extended-stable-update-for-desktop_01884818848.html",
-   "fecha": "2026-12-17T19:39Z",
-   "cves": [
-    "CVE-2026-155242",
-    "CVE-2026-121185",
-    "CVE-2026-130982",
-    "CVE-2026-153128",
-    "CVE-2026-153232",
-    "CVE-2026-153233",
-    "CVE-2026-153311",
-    "CVE-2026-155244",
-    "CVE-2026-155247",
-    "CVE-2026-155248",
-    "CVE-2026-155250",
-    "CVE-2026-155251"
-   ],
-   "cves_total": 17,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": true,
-   "cvss_max": 9.6,
-   "epss_max": 0.011,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "chrome",
-   "titulo": "Stable Channel Update for Desktop",
-   "enlace": "http://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html",
-   "fecha": "2026-12-17T19:38Z",
-   "cves": [
-    "CVE-2026-155242",
-    "CVE-2026-155243",
-    "CVE-2026-155244",
-    "CVE-2026-155245",
-    "CVE-2026-155246",
-    "CVE-2026-155247",
-    "CVE-2026-155248",
-    "CVE-2026-155249",
-    "CVE-2026-155250",
-    "CVE-2026-155251",
-    "CVE-2026-155252",
-    "CVE-2026-155253"
-   ],
-   "cves_total": 16,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": true,
-   "cvss_max": 9.6,
-   "epss_max": 0.011,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "chrome",
-   "titulo": "Long Term Support Channel Update for ChromeOS",
-   "enlace": "http://chromereleases.googleblog.com/2026/12/long-term-support-channel-update-for.html",
-   "fecha": "2026-12-17T19:23Z",
-   "cves": [
-    "CVE-2026-121174",
-    "CVE-2026-121161",
-    "CVE-2026-121107",
-    "CVE-2026-121102",
-    "CVE-2026-121108",
-    "CVE-2026-121134",
-    "CVE-2026-153126",
-    "CVE-2026-153144",
-    "CVE-2026-153272",
-    "CVE-2026-153100",
-    "CVE-2026-153285",
-    "CVE-2026-153303"
-   ],
-   "cves_total": 89,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.008,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "thehackernews",
-   "titulo": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
-   "enlace": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
-   "fecha": "2026-12-17T18:55Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": true,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": true,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "securityweek",
-   "titulo": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
-   "enlace": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
-   "fecha": "2026-12-17T18:35Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": true,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": true,
-   "cvss_max": null,
-   "epss_max": null,
    "exploit_publico": false,
    "exploitdb": null
   }
