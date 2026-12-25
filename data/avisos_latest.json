@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-25 01:13",
+ "generado_utc": "2026-12-25 09:58",
  "ventana_dias": 7,
  "tipos": {
   "fabricante": "Fabricantes",
@@ -15,7 +15,7 @@
    "idioma": "es",
    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/feed",
    "estado": "error",
-   "avisos": 17,
+   "avisos": 7,
    "detalle": "ConnectionError: HTTPSConnectionPool(host='www.incibe.es', port=443): Read timed out."
   },
   {
@@ -25,7 +25,7 @@
    "idioma": "es",
    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/feed",
    "estado": "ok",
-   "avisos": 8
+   "avisos": 4
   },
   {
    "id": "cisa",
@@ -151,7 +151,7 @@
    "idioma": "en",
    "url": "https://ubuntu.com/security/notices/rss.xml",
    "estado": "ok",
-   "avisos": 27
+   "avisos": 24
   },
   {
    "id": "debian",
@@ -169,7 +169,7 @@
    "idioma": "en",
    "url": "https://www.zerodayinitiative.com/rss/published/",
    "estado": "ok",
-   "avisos": 1
+   "avisos": 0
   },
   {
    "id": "exploitdb",
@@ -223,7 +223,7 @@
    "idioma": "en",
    "url": "https://feeds.feedburner.com/TheHackersNews",
    "estado": "ok",
-   "avisos": 26
+   "avisos": 23
   },
   {
    "id": "bleeping",
@@ -232,7 +232,7 @@
    "idioma": "en",
    "url": "https://www.bleepingcomputer.com/feed/",
    "estado": "ok",
-   "avisos": 9
+   "avisos": 8
   },
   {
    "id": "securityweek",
@@ -241,53 +241,26 @@
    "idioma": "en",
    "url": "https://www.securityweek.com/feed/",
    "estado": "ok",
-   "avisos": 13
+   "avisos": 11
   }
  ],
  "resumen": {
-  "avisos": 199,
+  "avisos": 175,
   "por_tipo": {
-   "fabricante": 107,
-   "noticia": 54,
-   "cert": 37,
-   "exploit": 1
+   "noticia": 48,
+   "fabricante": 104,
+   "cert": 23
   },
-  "explotados": 35,
+  "explotados": 28,
   "dia_cero": 11,
-  "sin_parche": 9,
-  "criticos": 26,
+  "sin_parche": 5,
+  "criticos": 21,
   "exploit_publico": 1,
-  "cves_citados": 311,
+  "cves_citados": 246,
   "fuentes_ok": 25,
   "fuentes_total": 26
  },
  "mas_citados": [
-  {
-   "cve": "CVE-2026-142748",
-   "fuentes": [
-    "incibe",
-    "incibe_sci",
-    "msrc"
-   ],
-   "avisos": 5,
-   "kev": true,
-   "cvss": null,
-   "epss": 0.9984,
-   "ultimo": "2026-12-23T16:00Z"
-  },
-  {
-   "cve": "CVE-2026-111497",
-   "fuentes": [
-    "incibe",
-    "incibe_sci",
-    "paloalto"
-   ],
-   "avisos": 3,
-   "kev": true,
-   "cvss": null,
-   "epss": 0.99999,
-   "ultimo": "2026-12-23T00:00Z"
-  },
   {
    "cve": "CVE-2026-145459",
    "fuentes": [
@@ -307,7 +280,7 @@
     "incibe",
     "ubuntu"
    ],
-   "avisos": 5,
+   "avisos": 4,
    "kev": false,
    "cvss": null,
    "epss": 0.03726,
@@ -319,7 +292,7 @@
     "incibe",
     "ubuntu"
    ],
-   "avisos": 5,
+   "avisos": 4,
    "kev": false,
    "cvss": null,
    "epss": 0.03416,
@@ -331,11 +304,23 @@
     "incibe",
     "ubuntu"
    ],
-   "avisos": 5,
+   "avisos": 4,
    "kev": false,
    "cvss": null,
    "epss": 0.01843,
    "ultimo": "2026-12-24T02:19Z"
+  },
+  {
+   "cve": "CVE-2026-142748",
+   "fuentes": [
+    "incibe_sci",
+    "msrc"
+   ],
+   "avisos": 3,
+   "kev": true,
+   "cvss": null,
+   "epss": 0.9984,
+   "ultimo": "2026-12-23T16:00Z"
   },
   {
    "cve": "CVE-2026-151113",
@@ -343,47 +328,35 @@
     "incibe",
     "ubuntu"
    ],
-   "avisos": 4,
+   "avisos": 3,
    "kev": false,
    "cvss": null,
    "epss": 0.0436,
    "ultimo": "2026-12-24T02:19Z"
   },
   {
-   "cve": "CVE-2026-105519",
+   "cve": "CVE-2026-111497",
    "fuentes": [
-    "incibe",
-    "incibe_sci"
+    "incibe_sci",
+    "paloalto"
    ],
-   "avisos": 3,
+   "avisos": 2,
    "kev": true,
    "cvss": null,
-   "epss": 0.9918,
-   "ultimo": "2026-12-23T08:45Z"
+   "epss": 0.99999,
+   "ultimo": "2026-12-23T00:00Z"
   },
   {
-   "cve": "CVE-2026-145705",
+   "cve": "CVE-2026-146888",
    "fuentes": [
-    "incibe",
-    "incibe_sci"
-   ],
-   "avisos": 3,
-   "kev": true,
-   "cvss": null,
-   "epss": 0.80786,
-   "ultimo": "2026-12-23T08:45Z"
-  },
-  {
-   "cve": "CVE-2026-149556",
-   "fuentes": [
-    "incibe",
+    "cisa",
     "thehackernews"
    ],
-   "avisos": 3,
-   "kev": false,
-   "cvss": null,
-   "epss": 0.00476,
-   "ultimo": "2026-12-18T09:46Z"
+   "avisos": 2,
+   "kev": true,
+   "cvss": 9.0,
+   "epss": 0.03843,
+   "ultimo": "2026-12-18T17:44Z"
   },
   {
    "cve": "CVE-2026-150691",
@@ -391,26 +364,90 @@
     "incibe",
     "ubuntu"
    ],
-   "avisos": 3,
+   "avisos": 2,
    "kev": false,
    "cvss": null,
    "epss": 0.02383,
    "ultimo": "2026-12-22T09:08Z"
   },
   {
-   "cve": "CVE-2026-114938",
+   "cve": "CVE-2026-153097",
    "fuentes": [
-    "incibe_sci",
-    "siemens"
+    "chrome",
+    "msrc"
    ],
    "avisos": 2,
    "kev": false,
    "cvss": null,
-   "epss": 0.72739,
-   "ultimo": "2026-12-21T00:00Z"
+   "epss": 0.00698,
+   "ultimo": "2026-12-18T20:33Z"
+  },
+  {
+   "cve": "CVE-2026-155101",
+   "fuentes": [
+    "incibe",
+    "thehackernews"
+   ],
+   "avisos": 2,
+   "kev": false,
+   "cvss": null,
+   "epss": 0.00526,
+   "ultimo": "2026-12-23T16:09Z"
+  },
+  {
+   "cve": "CVE-2026-155251",
+   "fuentes": [
+    "chrome",
+    "msrc"
+   ],
+   "avisos": 2,
+   "kev": false,
+   "cvss": null,
+   "epss": 0.00723,
+   "ultimo": "2026-12-22T16:00Z"
   }
  ],
  "avisos": [
+  {
+   "fuente": "thehackernews",
+   "titulo": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+   "enlace": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+   "fecha": "2026-12-25T06:53Z",
+   "cves": [
+    "CVE-2026-114015"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": 8.1,
+   "epss_max": 0.0089,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "thehackernews",
+   "titulo": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+   "enlace": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+   "fecha": "2026-12-25T05:46Z",
+   "cves": [],
+   "cves_total": 0,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
   {
    "fuente": "ubuntu",
    "titulo": "USN-9925-1: Expat vulnerability",
@@ -1540,29 +1577,6 @@
   },
   {
    "fuente": "paloalto",
-   "titulo": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
-   "enlace": "https://security.paloaltonetworks.com/CVE-2026-111497",
-   "fecha": "2026-12-23T00:00Z",
-   "cves": [
-    "CVE-2026-111497"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": true,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [
-    "CVE-2026-111497"
-   ],
-   "explotada": true,
-   "critica": true,
-   "cvss_max": null,
-   "epss_max": 1.0,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "paloalto",
    "titulo": "CVE-2026-109618 Impact of Critical Vulnerabilities in PHP (CVE-2026-109618, CVE-2026-109619) on Palo Alto Networks Products (Severity: CRITICAL)",
    "enlace": "https://security.paloaltonetworks.com/CVE-2026-109618",
    "fecha": "2026-12-23T00:00Z",
@@ -1585,6 +1599,29 @@
    "epss_max": 1.0,
    "exploit_publico": true,
    "exploitdb": 52704
+  },
+  {
+   "fuente": "paloalto",
+   "titulo": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
+   "enlace": "https://security.paloaltonetworks.com/CVE-2026-111497",
+   "fecha": "2026-12-23T00:00Z",
+   "cves": [
+    "CVE-2026-111497"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": true,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [
+    "CVE-2026-111497"
+   ],
+   "explotada": true,
+   "critica": true,
+   "cvss_max": null,
+   "epss_max": 1.0,
+   "exploit_publico": false,
+   "exploitdb": null
   },
   {
    "fuente": "debian",
@@ -3654,27 +3691,6 @@
   },
   {
    "fuente": "paloalto",
-   "titulo": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
-   "enlace": "https://security.paloaltonetworks.com/CVE-2026-0339",
-   "fecha": "2026-12-19T00:20Z",
-   "cves": [
-    "CVE-2026-0339"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0025,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "paloalto",
    "titulo": "CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)",
    "enlace": "https://security.paloaltonetworks.com/CVE-2026-0332",
    "fecha": "2026-12-19T00:20Z",
@@ -3712,6 +3728,27 @@
    "critica": false,
    "cvss_max": null,
    "epss_max": 0.007,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "paloalto",
+   "titulo": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
+   "enlace": "https://security.paloaltonetworks.com/CVE-2026-0339",
+   "fecha": "2026-12-19T00:20Z",
+   "cves": [
+    "CVE-2026-0339"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0025,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -4181,634 +4218,6 @@
    "critica": false,
    "cvss_max": null,
    "epss_max": 0.113,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "incibe",
-   "titulo": "[Actualización 23/12/2026] Múltiples vulnerabilidades en productos de Broadcom",
-   "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-broadcom-2",
-   "fecha": "2026-12-18T09:46Z",
-   "cves": [
-    "CVE-2026-126533",
-    "CVE-2026-149556",
-    "CVE-2026-149557",
-    "CVE-2026-149558",
-    "CVE-2026-149559",
-    "CVE-2026-149560",
-    "CVE-2026-149561",
-    "CVE-2026-149562",
-    "CVE-2026-149563",
-    "CVE-2026-149564",
-    "CVE-2026-149565",
-    "CVE-2026-149566"
-   ],
-   "cves_total": 14,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": true,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0126,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "incibe",
-   "titulo": "Omisión de autenticación en Keycloak y Red Hat Single Sign-On",
-   "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/omision-de-autenticacion-en-keycloak-y-red-hat-single-sign",
-   "fecha": "2026-12-18T09:39Z",
-   "cves": [
-    "CVE-2026-127227"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0149,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "incibe",
-   "titulo": "[Actualización 23/12/2026] Múltiples vulnerabilidades en productos de Broadcom",
-   "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/https%3A//www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-broadcom-2",
-   "fecha": "2026-12-18T09:34Z",
-   "cves": [
-    "CVE-2026-126533",
-    "CVE-2026-149556",
-    "CVE-2026-149557",
-    "CVE-2026-149558",
-    "CVE-2026-149559",
-    "CVE-2026-149560",
-    "CVE-2026-149561",
-    "CVE-2026-149562",
-    "CVE-2026-149563",
-    "CVE-2026-149564",
-    "CVE-2026-149565",
-    "CVE-2026-149566"
-   ],
-   "cves_total": 14,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": true,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0126,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "incibe_sci",
-   "titulo": "Múltiples vulnerabilidades en productos de Siemens",
-   "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-siemens-3",
-   "fecha": "2026-12-18T09:28Z",
-   "cves": [
-    "CVE-2026-142748",
-    "CVE-2026-145705",
-    "CVE-2026-105519"
-   ],
-   "cves_total": 3,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [
-    "CVE-2026-142748",
-    "CVE-2026-145705",
-    "CVE-2026-105519"
-   ],
-   "explotada": true,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.9984,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "incibe",
-   "titulo": "Múltiples vulnerabilidades en Samba",
-   "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-samba",
-   "fecha": "2026-12-18T09:24Z",
-   "cves": [
-    "CVE-2026-125632",
-    "CVE-2026-135113"
-   ],
-   "cves_total": 2,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": true,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0063,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "incibe_sci",
-   "titulo": "Múltiples vulnerabilidades en TPDIN-SC48-20 de Tycon Systems",
-   "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-tpdin-sc48-20-de-tycon-systems",
-   "fecha": "2026-12-18T09:16Z",
-   "cves": [
-    "CVE-2026-149937",
-    "CVE-2026-149932",
-    "CVE-2026-149933",
-    "CVE-2026-149934",
-    "CVE-2026-149936",
-    "CVE-2026-149935"
-   ],
-   "cves_total": 6,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": true,
-   "cvss_max": 9.9,
-   "epss_max": 0.0099,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "bleeping",
-   "titulo": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
-   "enlace": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
-   "fecha": "2026-12-18T09:16Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": true,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": true,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "securityweek",
-   "titulo": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
-   "enlace": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
-   "fecha": "2026-12-18T09:12Z",
-   "cves": [
-    "CVE-2026-151754"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [
-    "CVE-2026-151754"
-   ],
-   "explotada": true,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0278,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "incibe",
-   "titulo": "Múltiples vulnerabilidades en FUEL CMS de Daylight Studio",
-   "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-fuel-cms-de-daylight-studio",
-   "fecha": "2026-12-18T09:07Z",
-   "cves": [
-    "CVE-2026-135904",
-    "CVE-2026-135905",
-    "CVE-2026-135906",
-    "CVE-2026-135907"
-   ],
-   "cves_total": 4,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": true,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0071,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "incibe_sci",
-   "titulo": "Escritura fuera de límites en productos de Sprecher Automation",
-   "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/escritura-fuera-de-limites-en-productos-de-sprecher-automation",
-   "fecha": "2026-12-18T09:06Z",
-   "cves": [
-    "CVE-2026-114938"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.7274,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "incibe_sci",
-   "titulo": "Múltiples vulnerabilidades en HG15 de Tenda Technology Co.",
-   "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-hg15-de-tenda-technology-co",
-   "fecha": "2026-12-18T09:06Z",
-   "cves": [
-    "CVE-2026-134905",
-    "CVE-2026-146410"
-   ],
-   "cves_total": 2,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.01,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "incibe",
-   "titulo": "Omisión de autenticación en SMA 1000 de SonicWall",
-   "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/omision-de-autenticacion-en-sma-1000-de-sonicwall",
-   "fecha": "2026-12-18T09:06Z",
-   "cves": [
-    "CVE-2026-152654"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0199,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "incibe",
-   "titulo": "Corrupción de memoria en Node.js",
-   "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/corrupcion-de-memoria-en-nodejs",
-   "fecha": "2026-12-18T09:06Z",
-   "cves": [
-    "CVE-2026-143945"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.1767,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "securityweek",
-   "titulo": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
-   "enlace": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
-   "fecha": "2026-12-18T09:06Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "incibe",
-   "titulo": "Desbordamiento de búfer en CI Server de Yokogawa",
-   "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/desbordamiento-de-bufer-en-ci-server-de-yokogawa",
-   "fecha": "2026-12-18T09:00Z",
-   "cves": [
-    "CVE-2026-111497"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [
-    "CVE-2026-111497"
-   ],
-   "explotada": true,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 1.0,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "incibe",
-   "titulo": "Múltiples vulnerabilidades en PHP",
-   "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-php-1",
-   "fecha": "2026-12-18T09:00Z",
-   "cves": [
-    "CVE-2026-151113",
-    "CVE-2026-150630",
-    "CVE-2026-151070",
-    "CVE-2026-128988",
-    "CVE-2026-150691"
-   ],
-   "cves_total": 5,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0436,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "incibe",
-   "titulo": "Múltiples vulnerabilidades en productos de Mitel",
-   "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-mitel-1",
-   "fecha": "2026-12-18T09:00Z",
-   "cves": [
-    "CVE-2026-145705",
-    "CVE-2026-105519",
-    "CVE-2026-142748"
-   ],
-   "cves_total": 3,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [
-    "CVE-2026-145705",
-    "CVE-2026-105519",
-    "CVE-2026-142748"
-   ],
-   "explotada": true,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.9984,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "thehackernews",
-   "titulo": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
-   "enlace": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
-   "fecha": "2026-12-18T08:56Z",
-   "cves": [
-    "CVE-2026-133146"
-   ],
-   "cves_total": 1,
-   "texto_explotada": true,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [
-    "CVE-2026-133146"
-   ],
-   "explotada": true,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0287,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "zdi",
-   "titulo": "ZDI-26-1285: Apache Pinot create Deserialization of Untrusted Data Remote Code Execution Vulnerability",
-   "enlace": "http://www.zerodayinitiative.com/advisories/ZDI-26-1285/",
-   "fecha": "2026-12-18T06:00Z",
-   "cves": [
-    "CVE-2026-138348"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0132,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "thehackernews",
-   "titulo": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
-   "enlace": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
-   "fecha": "2026-12-18T06:00Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": true,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": true,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "thehackernews",
-   "titulo": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
-   "enlace": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
-   "fecha": "2026-12-18T05:21Z",
-   "cves": [
-    "CVE-2026-138442"
-   ],
-   "cves_total": 1,
-   "texto_explotada": true,
-   "texto_critica": true,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [
-    "CVE-2026-138442"
-   ],
-   "explotada": true,
-   "critica": true,
-   "cvss_max": null,
-   "epss_max": 0.0284,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "thehackernews",
-   "titulo": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
-   "enlace": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
-   "fecha": "2026-12-18T05:21Z",
-   "cves": [
-    "CVE-2026-152654"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": true,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": true,
-   "cvss_max": null,
-   "epss_max": 0.0199,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "thehackernews",
-   "titulo": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
-   "enlace": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
-   "fecha": "2026-12-18T05:18Z",
-   "cves": [
-    "CVE-2026-149556"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": true,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": true,
-   "cvss_max": null,
-   "epss_max": 0.0048,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "ubuntu",
-   "titulo": "USN-9886-1: curl vulnerabilities",
-   "enlace": "https://ubuntu.com/security/notices/USN-9886-1",
-   "fecha": "2026-12-18T02:25Z",
-   "cves": [
-    "CVE-2026-8926",
-    "CVE-2026-111480",
-    "CVE-2026-111481",
-    "CVE-2026-111482",
-    "CVE-2026-111878",
-    "CVE-2026-111950",
-    "CVE-2026-111951",
-    "CVE-2026-111952",
-    "CVE-2026-111954",
-    "CVE-2026-124333",
-    "CVE-2026-124334",
-    "CVE-2026-125700"
-   ],
-   "cves_total": 12,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": 7.5,
-   "epss_max": 0.0097,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "ubuntu",
-   "titulo": "USN-9885-1: Samba vulnerabilities",
-   "enlace": "https://ubuntu.com/security/notices/USN-9885-1",
-   "fecha": "2026-12-18T02:19Z",
-   "cves": [
-    "CVE-2016-2124",
-    "CVE-2018-14628",
-    "CVE-2019-14902",
-    "CVE-2019-14907",
-    "CVE-2020-25722",
-    "CVE-2021-3670",
-    "CVE-2021-3671",
-    "CVE-2021-43566",
-    "CVE-2022-1615",
-    "CVE-2022-2127",
-    "CVE-2022-32742",
-    "CVE-2022-32744"
-   ],
-   "cves_total": 45,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0263,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "ubuntu",
-   "titulo": "USN-9884-1: Perl vulnerabilities",
-   "enlace": "https://ubuntu.com/security/notices/USN-9884-1",
-   "fecha": "2026-12-18T01:14Z",
-   "cves": [
-    "CVE-2017-20230",
-    "CVE-2025-40909",
-    "CVE-2026-139841",
-    "CVE-2026-139842",
-    "CVE-2026-139843",
-    "CVE-2026-139845",
-    "CVE-2026-148636",
-    "CVE-2026-151128",
-    "CVE-2026-151129",
-    "CVE-2026-15534",
-    "CVE-2026-40558"
-   ],
-   "cves_total": 11,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.011,
    "exploit_publico": false,
    "exploitdb": null
   }
