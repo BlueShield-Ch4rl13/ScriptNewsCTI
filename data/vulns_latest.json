@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-26 01:00",
+ "generado_utc": "2026-12-26 09:30",
  "ventana_dias": 7,
  "fuentes": {
   "nvd": "ok",
@@ -10,8 +10,8 @@
   "github_advisories": "ok"
  },
  "resumen": {
-  "cves": 3795,
-  "criticos": 257,
+  "cves": 3888,
+  "criticos": 263,
   "explotados": 4,
   "urgentes": 134,
   "epss_10": 0,
@@ -19,13 +19,13 @@
   "por_prioridad": {
    "explotada": 4,
    "urgente": 134,
-   "alta": 1554,
-   "media": 1336,
-   "baja": 767
+   "alta": 1595,
+   "media": 1386,
+   "baja": 769
   },
-  "paquetes_maliciosos": 330,
+  "paquetes_maliciosos": 331,
   "exploit_publico": 0,
-  "poc_github": 62,
+  "poc_github": 67,
   "ransomware": 0,
   "dia_cero": 2
  },
@@ -14650,13 +14650,24 @@
     "explotados": [],
     "explotados_total": 0
    },
-   "maliciosos": 240,
+   "maliciosos": 241,
    "maliciosos_mas": false,
    "avisos": 34,
    "avisos_mas": false,
    "criticos": 3,
    "altos": 15,
    "ejemplos_maliciosos": [
+    {
+     "ghsa": "GHSA-4jfx-7h3v-m2v4",
+     "cve": null,
+     "paquete": "oh-my-gigabytes-win32-x64",
+     "resumen": "Malware in oh-my-gigabytes-win32-x64",
+     "gravedad": "critical",
+     "cvss": null,
+     "epss": null,
+     "corregido_en": null,
+     "publicado": "2026-12-26"
+    },
     {
      "ghsa": "GHSA-jp4g-3w4m-px43",
      "cve": null,
@@ -14700,17 +14711,6 @@
      "epss": null,
      "corregido_en": null,
      "publicado": "2026-12-25"
-    },
-    {
-     "ghsa": "GHSA-9x4v-2x99-mx7c",
-     "cve": null,
-     "paquete": "sophia-ctf-probe-7f3c",
-     "resumen": "Malicious code in sophia-ctf-probe-7f3c (npm)",
-     "gravedad": "critical",
-     "cvss": null,
-     "epss": null,
-     "corregido_en": null,
-     "publicado": "2026-12-24"
     }
    ],
    "ejemplos_graves": [
@@ -15351,9 +15351,9 @@
    "categoria": "web",
    "nombre": "Aplicaciones web y CMS",
    "estado": "explotacion_activa",
-   "cves": 984,
+   "cves": 1012,
    "criticos": 42,
-   "altos": 270,
+   "altos": 281,
    "urgentes": 16,
    "epss_max": 0.0617,
    "fabricantes": [
@@ -15683,9 +15683,9 @@
    "categoria": "microsoft",
    "nombre": "Windows y Microsoft",
    "estado": "explotacion_activa",
-   "cves": 20,
+   "cves": 28,
    "criticos": 4,
-   "altos": 11,
+   "altos": 13,
    "urgentes": 1,
    "epss_max": 0.0113,
    "fabricantes": [
@@ -15769,9 +15769,9 @@
    "categoria": "apple",
    "nombre": "Apple (macOS · iOS)",
    "estado": "explotacion_activa",
-   "cves": 8,
+   "cves": 9,
    "criticos": 0,
-   "altos": 6,
+   "altos": 7,
    "urgentes": 1,
    "epss_max": 0.0184,
    "fabricantes": [
@@ -15997,9 +15997,9 @@
    "categoria": "otros",
    "nombre": "Otros",
    "estado": "explotacion_activa",
-   "cves": 1534,
-   "criticos": 107,
-   "altos": 572,
+   "cves": 1583,
+   "criticos": 113,
+   "altos": 589,
    "urgentes": 53,
    "epss_max": 0.0883,
    "fabricantes": [
@@ -16094,9 +16094,9 @@
    "categoria": "iot",
    "nombre": "Routers domésticos, IoT y cámaras",
    "estado": "riesgo_alto",
-   "cves": 97,
+   "cves": 98,
    "criticos": 35,
-   "altos": 41,
+   "altos": 42,
    "urgentes": 34,
    "epss_max": 0.0469,
    "fabricantes": [
@@ -16150,9 +16150,9 @@
    "categoria": "oss",
    "nombre": "Librerías de código abierto",
    "estado": "riesgo_alto",
-   "cves": 134,
-   "criticos": 11,
-   "altos": 53,
+   "cves": 138,
+   "criticos": 10,
+   "altos": 55,
    "urgentes": 6,
    "epss_max": 0.0137,
    "fabricantes": [
@@ -16255,16 +16255,16 @@
   {
    "categoria": "servidores",
    "nombre": "Servidores y servicios",
-   "estado": "vigilar",
-   "cves": 39,
-   "criticos": 0,
-   "altos": 15,
+   "estado": "riesgo_alto",
+   "cves": 41,
+   "criticos": 1,
+   "altos": 16,
    "urgentes": 0,
    "epss_max": 0.0089,
    "fabricantes": [
     "Ffmpeg",
-    "Openssl",
     "Haproxy",
+    "Openssl",
     "Nginx",
     "Openssh"
    ],
