@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-25 18:23",
+ "generado_utc": "2026-12-26 01:00",
  "ventana_dias": 7,
  "fuentes": {
   "nvd": "ok",
@@ -10,22 +10,22 @@
   "github_advisories": "ok"
  },
  "resumen": {
-  "cves": 3865,
-  "criticos": 260,
+  "cves": 3795,
+  "criticos": 257,
   "explotados": 4,
-  "urgentes": 136,
+  "urgentes": 134,
   "epss_10": 0,
   "sin_puntuar": 618,
   "por_prioridad": {
    "explotada": 4,
-   "urgente": 136,
-   "alta": 1598,
-   "media": 1362,
-   "baja": 765
+   "urgente": 134,
+   "alta": 1554,
+   "media": 1336,
+   "baja": 767
   },
-  "paquetes_maliciosos": 394,
+  "paquetes_maliciosos": 330,
   "exploit_publico": 0,
-  "poc_github": 64,
+  "poc_github": 62,
   "ransomware": 0,
   "dia_cero": 2
  },
@@ -906,30 +906,6 @@
    "dia_cero": false,
    "explotacion_ssvc": "none",
    "descripcion": "wiki-plugin-datalog 0.1.0 before 0.1.6 contains an unauthenticated OS command injection vulnerability in the GET /plugin/datalog/curl route in server/server.js. Attackers can send a url parameter containing a single quote followed by shell commands to execute commands with the wi…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
-   "cve": "CVE-2026-155912",
-   "publicado": "2026-12-18",
-   "prioridad": "urgente",
-   "cvss": 9.3,
-   "gravedad": "critical",
-   "epss": 0.02298,
-   "epss_percentil": 0.84314,
-   "kev": false,
-   "categoria": "web",
-   "fabricante": "",
-   "cwe": [
-    "CWE-78"
-   ],
-   "estado_nvd": "Deferred",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "poc",
-   "descripcion": "LinkPi ENC1 firmware builds 20260731 through 20260930 contain an unauthenticated OS command injection vulnerability in the /link/upgrade.php endpoint, which lacks the session.php login check. Attackers can inject shell metacharacters into the name JSON parameter of the update act…",
    "avisos": [],
    "avisos_total": 0
   },
@@ -1964,30 +1940,6 @@
    "avisos_total": 0
   },
   {
-   "cve": "CVE-2026-155908",
-   "publicado": "2026-12-18",
-   "prioridad": "urgente",
-   "cvss": 9.3,
-   "gravedad": "critical",
-   "epss": 0.01197,
-   "epss_percentil": 0.69892,
-   "kev": false,
-   "categoria": "web",
-   "fabricante": "",
-   "cwe": [
-    "CWE-1392"
-   ],
-   "estado_nvd": "Deferred",
-   "exploit_publico": "github",
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "Agenta before 0.133.2 contains a use of default credentials vulnerability that allows unauthenticated remote attackers to gain administrator access when AGENTA_AUTH_KEY is unset or left as 'replace-me'. Attackers can send 'Authorization: Access replace-me' to /api/admin/ routes t…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
    "cve": "CVE-2026-156317",
    "publicado": "2026-12-21",
    "prioridad": "urgente",
@@ -2881,7 +2833,7 @@
     "CWE-434"
    ],
    "estado_nvd": "Deferred",
-   "exploit_publico": null,
+   "exploit_publico": "github",
    "exploitdb": null,
    "ransomware": false,
    "dia_cero": false,
@@ -5405,30 +5357,6 @@
    "avisos_total": 0
   },
   {
-   "cve": "CVE-2026-155893",
-   "publicado": "2026-12-18",
-   "prioridad": "alta",
-   "cvss": 8.7,
-   "gravedad": "high",
-   "epss": 0.012,
-   "epss_percentil": 0.69966,
-   "kev": false,
-   "categoria": "otros",
-   "fabricante": "",
-   "cwe": [
-    "CWE-770"
-   ],
-   "estado_nvd": "Deferred",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "poc",
-   "descripcion": "venomous-maker Grav 1.17.0 before 1.21.0 contains an allocation of resources without limits vulnerability in GrpcConn.onHeaders() in lib/net/grpc.grav that allows unauthenticated remote attackers to exhaust memory. Attackers can open one h2c connection and send HEADERS frames on …",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
    "cve": "CVE-2026-156779",
    "publicado": "2026-12-21",
    "prioridad": "alta",
@@ -6082,31 +6010,6 @@
    "avisos_total": 0
   },
   {
-   "cve": "CVE-2026-155688",
-   "publicado": "2026-12-18",
-   "prioridad": "alta",
-   "cvss": 7.0,
-   "gravedad": "high",
-   "epss": 0.01147,
-   "epss_percentil": 0.68635,
-   "kev": false,
-   "categoria": "virtualizacion",
-   "fabricante": "AWS",
-   "cwe": [
-    "CWE-527",
-    "CWE-538"
-   ],
-   "estado_nvd": "Awaiting Analysis",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "Disclosure of version control metadata exists in the code artifact packaging in the AWS Lambda Deploy GitHub Action before 1.2.0. This might allow an authenticated remote user with read access to the Lambda function to obtain the GitHub token stored by the checkout step via the f…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
    "cve": "CVE-2026-118520",
    "publicado": "2026-12-23",
    "prioridad": "alta",
@@ -6302,30 +6205,6 @@
    "dia_cero": false,
    "explotacion_ssvc": null,
    "descripcion": "Dell System Update, versions prior to 2.3.0.2, contains an Improper Neutralization of Special Elements used in an OS Command vulnerability. A high privileged attacker with remote access could potentially exploit this vulnerability to execute arbitrary commands.",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
-   "cve": "CVE-2026-155902",
-   "publicado": "2026-12-18",
-   "prioridad": "alta",
-   "cvss": 6.9,
-   "gravedad": "medium",
-   "epss": 0.01107,
-   "epss_percentil": 0.67703,
-   "kev": false,
-   "categoria": "otros",
-   "fabricante": "",
-   "cwe": [
-    "CWE-209"
-   ],
-   "estado_nvd": "Deferred",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "poc",
-   "descripcion": "venomous-maker Grav before 1.21.0 contains an information disclosure vulnerability in HttpServer in lib/net/http_server.grav that returns handler panic or exception messages in 500 response bodies by default. Unauthenticated remote attackers can send requests that trigger handler…",
    "avisos": [],
    "avisos_total": 0
   },
@@ -7001,31 +6880,6 @@
    "dia_cero": false,
    "explotacion_ssvc": "none",
    "descripcion": "biobb_common before 5.4.1 contains an OS command injection vulnerability in unzip_list() and unzip_top() that allows attackers to execute shell commands via crafted zip member names. Attackers can supply topology or trajectory zips with shell metacharacters in member names, which…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
-   "cve": "CVE-2026-155687",
-   "publicado": "2026-12-18",
-   "prioridad": "alta",
-   "cvss": 8.3,
-   "gravedad": "high",
-   "epss": 0.01036,
-   "epss_percentil": 0.65772,
-   "kev": false,
-   "categoria": "virtualizacion",
-   "fabricante": "AWS",
-   "cwe": [
-    "CWE-538",
-    "CWE-59"
-   ],
-   "estado_nvd": "Awaiting Analysis",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "Improper link resolution before file access exists in the code artifact packaging in the AWS Lambda Deploy GitHub Action before 1.2.0. This might allow an actor who can add files to the artifact directory to obtain the deployment role's temporary AWS credentials via a symbolic li…",
    "avisos": [],
    "avisos_total": 0
   },
@@ -7829,30 +7683,6 @@
    "dia_cero": false,
    "explotacion_ssvc": null,
    "descripcion": "DeepTutor through 1.7.7 contains a permissive CORS policy vulnerability that allows any origin with credentials when authentication is disabled by default, while require_admin() treats every caller as an administrator. Malicious web pages visited by users can send cross-origin re…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
-   "cve": "CVE-2026-155890",
-   "publicado": "2026-12-18",
-   "prioridad": "alta",
-   "cvss": 8.7,
-   "gravedad": "high",
-   "epss": 0.00995,
-   "epss_percentil": 0.64587,
-   "kev": false,
-   "categoria": "otros",
-   "fabricante": "",
-   "cwe": [
-    "CWE-407"
-   ],
-   "estado_nvd": "Deferred",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "poc",
-   "descripcion": "venomous-maker Grav before 1.21.0 contains an inefficient algorithmic complexity vulnerability in grav_str_hash() that hashes HashMap string keys with an unseeded 31-bit FNV-1a function. Attackers can send JSON objects, query strings, form fields, cookies, or headers with precomp…",
    "avisos": [],
    "avisos_total": 0
   },
@@ -10490,30 +10320,6 @@
    "avisos_total": 0
   },
   {
-   "cve": "CVE-2026-155221",
-   "publicado": "2026-12-18",
-   "prioridad": "alta",
-   "cvss": 9.3,
-   "gravedad": "critical",
-   "epss": 0.00879,
-   "epss_percentil": 0.6101,
-   "kev": false,
-   "categoria": "virtualizacion",
-   "fabricante": "Amazon",
-   "cwe": [
-    "CWE-829"
-   ],
-   "estado_nvd": "Awaiting Analysis",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "Inclusion of functionality from an untrusted source exists in model loading in Amazon Deep Java Library before 0.37.0. This might allow an actor who controls a model package to run arbitrary code in the process that loads the model via Java source files bundled in the package. To…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
    "cve": "CVE-2026-1955",
    "publicado": "2026-12-21",
    "prioridad": "alta",
@@ -11163,30 +10969,6 @@
    "avisos_total": 0
   },
   {
-   "cve": "CVE-2026-155906",
-   "publicado": "2026-12-18",
-   "prioridad": "alta",
-   "cvss": 7.1,
-   "gravedad": "high",
-   "epss": 0.00854,
-   "epss_percentil": 0.60262,
-   "kev": false,
-   "categoria": "web",
-   "fabricante": "",
-   "cwe": [
-    "CWE-863"
-   ],
-   "estado_nvd": "Deferred",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "poc",
-   "descripcion": "Potato (potato-annotation) before 2.16.0 contains an incorrect authorization vulnerability in admin data export routes that call validate_admin_api_key() without a permission argument, falling back to view_admin_dashboard. Authenticated users with only dashboard viewing rights ca…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
    "cve": "CVE-2026-138761",
    "publicado": "2026-12-23",
    "prioridad": "alta",
@@ -11400,30 +11182,6 @@
    "dia_cero": false,
    "explotacion_ssvc": "none",
    "descripcion": "Crypto++ through 8.9.0 does not check that the x coordinate of a compressed point decoded by EC2N::DecodePoint (ec2n.cpp) is a reduced field element. On binary curves with a trinomial basis (GF2NT, e.g., sect193r1/r2, sect233r1/k1, or sect409r1/k1), an x coordinate equal to the f…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
-   "cve": "CVE-2026-155920",
-   "publicado": "2026-12-18",
-   "prioridad": "alta",
-   "cvss": 9.3,
-   "gravedad": "critical",
-   "epss": 0.00845,
-   "epss_percentil": 0.59991,
-   "kev": false,
-   "categoria": "otros",
-   "fabricante": "",
-   "cwe": [
-    "CWE-1284"
-   ],
-   "estado_nvd": "Awaiting Analysis",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "llama.cpp b12658 through b13656 contains an out-of-bounds read and write vulnerability in deserialize_tensor() that allows unauthenticated remote attackers to bypass bounds checks using zero-stride quantized tensors. Attackers can send a GRAPH_COMPUTE request to ggml-rpc-server w…",
    "avisos": [],
    "avisos_total": 0
   },
@@ -12226,30 +11984,6 @@
    "avisos_total": 0
   },
   {
-   "cve": "CVE-2026-32855",
-   "publicado": "2026-12-18",
-   "prioridad": "alta",
-   "cvss": 8.6,
-   "gravedad": "high",
-   "epss": 0.00826,
-   "epss_percentil": 0.59399,
-   "kev": false,
-   "categoria": "web",
-   "fabricante": "",
-   "cwe": [
-    "CWE-918"
-   ],
-   "estado_nvd": "Deferred",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": null,
-   "descripcion": "IFM (Improved File Manager) before 4.2.0 contains a server-side request forgery vulnerability in the remoteUpload function in src/main.php, where checkUrlSsrf() validates the host returned by parse_url() on the raw URL but the cURL request is made to urldecode() of that URL. An a…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
    "cve": "CVE-2026-152221",
    "publicado": "2026-12-22",
    "prioridad": "alta",
@@ -12490,30 +12224,6 @@
    "avisos_total": 0
   },
   {
-   "cve": "CVE-2026-155891",
-   "publicado": "2026-12-18",
-   "prioridad": "alta",
-   "cvss": 7.5,
-   "gravedad": "high",
-   "epss": 0.0082,
-   "epss_percentil": 0.59203,
-   "kev": false,
-   "categoria": "otros",
-   "fabricante": "",
-   "cwe": [
-    "CWE-770"
-   ],
-   "estado_nvd": "Deferred",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": null,
-   "descripcion": "venomous-maker Grav 1.13.0 before 1.21.0 contains an uncontrolled resource allocation vulnerability in HTTP/2 header block assembly in lib/net/grpc.grav and lib/net/http2.grav. Unauthenticated remote attackers can open an h2c connection to a GrpcServer and send CONTINUATION frame…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
    "cve": "CVE-2026-157062",
    "publicado": "2026-12-22",
    "prioridad": "alta",
@@ -12703,30 +12413,6 @@
    "dia_cero": false,
    "explotacion_ssvc": "none",
    "descripcion": "A flaw was found in TrustyAI LMEvalJob. This vulnerability allows a user with standard edit permissions in any namespace to bypass security policies by creating an LMEvalJob that references a malicious git repository. When `permitOnline: allow` is set, the system fails to enforce…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
-   "cve": "CVE-2026-144287",
-   "publicado": "2026-12-18",
-   "prioridad": "alta",
-   "cvss": 9.2,
-   "gravedad": "critical",
-   "epss": 0.00814,
-   "epss_percentil": 0.58988,
-   "kev": false,
-   "categoria": "virtualizacion",
-   "fabricante": "Amazon",
-   "cwe": [
-    "CWE-416"
-   ],
-   "estado_nvd": "Awaiting Analysis",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "Use after free in the TCP listen handler in Amazon FreeRTOS-Plus-TCP from V4.2.0 before V4.4.3 might allow remote unauthenticated actor to crash the device or corrupt heap memory via a TCP connection request received while the device's heap is exhausted. To remediate this issue, …",
    "avisos": [],
    "avisos_total": 0
   },
@@ -13311,30 +12997,6 @@
    "avisos_total": 0
   },
   {
-   "cve": "CVE-2026-155490",
-   "publicado": "2026-12-18",
-   "prioridad": "alta",
-   "cvss": 8.5,
-   "gravedad": "high",
-   "epss": 0.00799,
-   "epss_percentil": 0.58479,
-   "kev": false,
-   "categoria": "linux",
-   "fabricante": "Red Hat",
-   "cwe": [
-    "CWE-269"
-   ],
-   "estado_nvd": "Awaiting Analysis",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "A privilege escalation flaw was found in Migration Toolkit for Virtualization (MTV). Via OLMv0 role aggregation, a namespace-scoped user with edit permissions can access MTV custom resources that the forklift controller and operator process with cluster-wide privileges. A user-co…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
    "cve": "CVE-2026-156534",
    "publicado": "2026-12-21",
    "prioridad": "alta",
@@ -13865,30 +13527,6 @@
    "avisos_total": 0
   },
   {
-   "cve": "CVE-2026-155897",
-   "publicado": "2026-12-18",
-   "prioridad": "alta",
-   "cvss": 6.9,
-   "gravedad": "medium",
-   "epss": 0.00784,
-   "epss_percentil": 0.58001,
-   "kev": false,
-   "categoria": "otros",
-   "fabricante": "",
-   "cwe": [
-    "CWE-444"
-   ],
-   "estado_nvd": "Deferred",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "poc",
-   "descripcion": "venomous-maker Grav before 1.21.0 contains an HTTP request smuggling vulnerability in HttpServer because grav_http_request_ready() and Http.readHeaders() disagree on header names with whitespace before the colon. Unauthenticated attackers behind a connection-reusing proxy can sen…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
    "cve": "CVE-2026-19235",
    "publicado": "2026-12-23",
    "prioridad": "alta",
@@ -14034,30 +13672,6 @@
    "avisos_total": 0
   },
   {
-   "cve": "CVE-2026-128891",
-   "publicado": "2026-12-18",
-   "prioridad": "alta",
-   "cvss": 9.8,
-   "gravedad": "critical",
-   "epss": 0.00778,
-   "epss_percentil": 0.57785,
-   "kev": false,
-   "categoria": "empresarial",
-   "fabricante": "IBM",
-   "cwe": [
-    "CWE-134"
-   ],
-   "estado_nvd": "Awaiting Analysis",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "IBM Netezza Appliance CallHome 1.0.0.0 - 1.0.2.7, NPS 11.3.0.2-IF2 - 11.3.1.5, Cyclops 11.3.0.2-IF2 - 11.3.1.5, and Platform 1.0.0.0 - 1.0.2.0 SP04 could allow a remote attacker to execute arbitrary code due to use of a format string with an unbounded '%s' placeholder.",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
    "cve": "CVE-2026-156092",
    "publicado": "2026-12-20",
    "prioridad": "alta",
@@ -14078,54 +13692,6 @@
    "dia_cero": false,
    "explotacion_ssvc": "poc",
    "descripcion": "OpenRemote or-dashboard-builder before 1.35.1, as used in OpenRemote Manager, renders the dashboard screenPresets displayName through Lit's unsafeHTML without encoding, causing stored cross-site scripting. A tenant user with write:insights can plant a shared dashboard whose scrip…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
-   "cve": "CVE-2026-155901",
-   "publicado": "2026-12-18",
-   "prioridad": "alta",
-   "cvss": 6.9,
-   "gravedad": "medium",
-   "epss": 0.00777,
-   "epss_percentil": 0.57761,
-   "kev": false,
-   "categoria": "otros",
-   "fabricante": "",
-   "cwe": [
-    "CWE-93"
-   ],
-   "estado_nvd": "Deferred",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "poc",
-   "descripcion": "venomous-maker Grav before 1.21.0 contains a CRLF injection vulnerability in the EmailMessage class of lib/net/smtp.grav that allows attackers to inject MIME headers through unvalidated attachment filenames or content types. Attackers can supply carriage return, line feed, or dou…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
-   "cve": "CVE-2026-151697",
-   "publicado": "2026-12-18",
-   "prioridad": "alta",
-   "cvss": 8.8,
-   "gravedad": "high",
-   "epss": 0.00776,
-   "epss_percentil": 0.57738,
-   "kev": false,
-   "categoria": "linux",
-   "fabricante": "Red Hat",
-   "cwe": [
-    "CWE-266"
-   ],
-   "estado_nvd": "Awaiting Analysis",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "A flaw was found in the Ansible Automation Platform (AAP) gateway. When an existing deployment is upgraded in place to AAP 2.6 or 2.7, the migration step that imports organization- and team-scoped role assignments does not record the stable object identifier for each assignment. …",
    "avisos": [],
    "avisos_total": 0
   },
@@ -14634,6 +14200,440 @@
    "descripcion": "WeeChat (Wee Enhanced Environment for Chat) is a free chat client. In versions 4.3.0 through 4.9.3, WeeChat's relay password-hash handler has no case for the plain algorithm and returns its initial success result without checking a password. An unauthenticated attacker who can re…",
    "avisos": [],
    "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-115238",
+   "publicado": "2026-12-20",
+   "prioridad": "alta",
+   "cvss": 9.8,
+   "gravedad": "critical",
+   "epss": 0.00759,
+   "epss_percentil": 0.57183,
+   "kev": false,
+   "categoria": "web",
+   "fabricante": "Wordpress",
+   "cwe": [
+    "CWE-269"
+   ],
+   "estado_nvd": "Deferred",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "The WP Roster WordPress plugin before 2.35 does not perform any authentication, capability, or ownership check in a function that updates WordPress user accounts, allowing unauthenticated attackers to overwrite any user's email address, including an administrator's, and, via the …",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-91975",
+   "publicado": "2026-12-20",
+   "prioridad": "alta",
+   "cvss": 8.7,
+   "gravedad": "high",
+   "epss": 0.00756,
+   "epss_percentil": 0.57048,
+   "kev": false,
+   "categoria": "virtualizacion",
+   "fabricante": "Xen",
+   "cwe": [
+    "CWE-532"
+   ],
+   "estado_nvd": "Awaiting Analysis",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "poc",
+   "descripcion": "xoa-updater before 0.53.0 in Xen Orchestra Appliance uses the vm-data/system-account-xoa-password XenStore entry to set the xoa SSH password, leaving it in cleartext in XenStore, which is accessible outside the guest and logged unmasked. Low-privileged users can retrieve it via t…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-111950",
+   "publicado": "2026-12-20",
+   "prioridad": "alta",
+   "cvss": 7.5,
+   "gravedad": "high",
+   "epss": 0.00756,
+   "epss_percentil": 0.57062,
+   "kev": false,
+   "categoria": "otros",
+   "fabricante": "",
+   "cwe": [
+    "CWE-295"
+   ],
+   "estado_nvd": "Awaiting Analysis",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "curl can reuse a TLS session created for a transfer using a particular scheme when opening a new connection to the same hostname and port using a different scheme. The TLS session-cache key contains the hostname, port, transport, TLS backend, and TLS configuration, but it does no…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-127107",
+   "publicado": "2026-12-22",
+   "prioridad": "alta",
+   "cvss": 9.8,
+   "gravedad": "critical",
+   "epss": 0.00755,
+   "epss_percentil": 0.57034,
+   "kev": false,
+   "categoria": "empresarial",
+   "fabricante": "Apache",
+   "cwe": [
+    "CWE-653",
+    "CWE-917"
+   ],
+   "estado_nvd": "Deferred",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "Improper isolation or compartmentalization, Improper neutralization of special elements used in an expression language statement ('expression language injection') vulnerability in Apache Syncope. An administrator with adequate entitlements can import arbitrary BPMN process defini…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-158985",
+   "publicado": "2026-12-23",
+   "prioridad": "alta",
+   "cvss": 8.8,
+   "gravedad": "high",
+   "epss": 0.00755,
+   "epss_percentil": 0.57019,
+   "kev": false,
+   "categoria": "web",
+   "fabricante": "",
+   "cwe": [
+    "CWE-640"
+   ],
+   "estado_nvd": "Received",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "AnQiCMS 3.5.2 before 3.8.1 contains a weak password recovery vulnerability in ApiResetUserPassword that allows unauthenticated attackers to reset passwords by forging reset tokens. Attackers who know the email of a Google sign-in account can compute the token as Md5 of the email,…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-128103",
+   "publicado": "2026-12-23",
+   "prioridad": "alta",
+   "cvss": 7.2,
+   "gravedad": "high",
+   "epss": 0.00755,
+   "epss_percentil": 0.57019,
+   "kev": false,
+   "categoria": "web",
+   "fabricante": "WordPress (plugins)",
+   "cwe": [
+    "CWE-79"
+   ],
+   "estado_nvd": "Deferred",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "The Newsletters plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'firstname' parameter in all versions up to, and including, 4.18.3 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject …",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-129324",
+   "publicado": "2026-12-23",
+   "prioridad": "alta",
+   "cvss": 7.2,
+   "gravedad": "high",
+   "epss": 0.00755,
+   "epss_percentil": 0.57021,
+   "kev": false,
+   "categoria": "web",
+   "fabricante": "WordPress (plugins)",
+   "cwe": [
+    "CWE-79"
+   ],
+   "estado_nvd": "Deferred",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "The OceanWP theme for WordPress is vulnerable to Stored DOM-Based Cross-Site Scripting via the 'post_content (a.mfp-inline / a[data-mfp-src])' parameter in all versions up to, and including, 4.2.9 due to insufficient input sanitization and output escaping. This makes it possible …",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-133328",
+   "publicado": "2026-12-23",
+   "prioridad": "alta",
+   "cvss": 7.2,
+   "gravedad": "high",
+   "epss": 0.00755,
+   "epss_percentil": 0.5702,
+   "kev": false,
+   "categoria": "web",
+   "fabricante": "WordPress (plugins)",
+   "cwe": [
+    "CWE-79"
+   ],
+   "estado_nvd": "Deferred",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "The WP QuickLaTeX plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' parameter in all versions up to, and including, 3.8.10 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject …",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-141427",
+   "publicado": "2026-12-23",
+   "prioridad": "alta",
+   "cvss": 7.2,
+   "gravedad": "high",
+   "epss": 0.00755,
+   "epss_percentil": 0.57019,
+   "kev": false,
+   "categoria": "web",
+   "fabricante": "WordPress (plugins)",
+   "cwe": [
+    "CWE-79"
+   ],
+   "estado_nvd": "Deferred",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "The Gift Wrapper for WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'note' parameter in all versions up to, and including, 6.32 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers …",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-151676",
+   "publicado": "2026-12-23",
+   "prioridad": "alta",
+   "cvss": 7.2,
+   "gravedad": "high",
+   "epss": 0.00755,
+   "epss_percentil": 0.5702,
+   "kev": false,
+   "categoria": "web",
+   "fabricante": "WordPress (plugins)",
+   "cwe": [
+    "CWE-79"
+   ],
+   "estado_nvd": "Deferred",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "The Events Manager – Calendar, Bookings, Tickets, Appointments and more! plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'content' parameter in all versions up to, and including, 7.10.1 due to insufficient input sanitization and output escaping. This mak…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-151963",
+   "publicado": "2026-12-23",
+   "prioridad": "alta",
+   "cvss": 7.2,
+   "gravedad": "high",
+   "epss": 0.00755,
+   "epss_percentil": 0.5702,
+   "kev": false,
+   "categoria": "web",
+   "fabricante": "WordPress (plugins)",
+   "cwe": [
+    "CWE-79"
+   ],
+   "estado_nvd": "Deferred",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "The Event Booking Manager for WooCommerce – Sell Tickets, Event Registration, RSVP & Event Calendar plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'mep_event_location_cart' parameter in all versions up to, and including, 5.7.18 due to insufficient input…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-158226",
+   "publicado": "2026-12-23",
+   "prioridad": "alta",
+   "cvss": 8.6,
+   "gravedad": "high",
+   "epss": 0.00754,
+   "epss_percentil": 0.56972,
+   "kev": false,
+   "categoria": "otros",
+   "fabricante": "",
+   "cwe": [
+    "CWE-290",
+    "CWE-807"
+   ],
+   "estado_nvd": "Received",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": null,
+   "descripcion": "Authentication Bypass by Spoofing and Reliance on Untrusted Inputs in Envoy ext_authz and ext_proc policy enforcement points (internal/envoy/server.go) in Google Agent Mesh (github.com/google/agentmesh) versions v0.1.0-rc.9 through v0.2.0 (fixed in v0.3.0). If a request includes …",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-158933",
+   "publicado": "2026-12-23",
+   "prioridad": "alta",
+   "cvss": 8.7,
+   "gravedad": "high",
+   "epss": 0.00753,
+   "epss_percentil": 0.56929,
+   "kev": false,
+   "categoria": "web",
+   "fabricante": "",
+   "cwe": [
+    "CWE-79"
+   ],
+   "estado_nvd": "Received",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": null,
+   "descripcion": "Gravitee API Management 4.4.0 before 4.10.44, 4.11.0 before 4.11.41, 4.12.0 before 4.12.35, 4.13.0 before 4.13.13, and 4.14.0 before 4.14.3 contains a stored cross-site scripting vulnerability in the Next Developer Portal that lets API owners inject scripts via AsciiDoc and Markd…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-75067",
+   "publicado": "2026-12-21",
+   "prioridad": "alta",
+   "cvss": 8.6,
+   "gravedad": "high",
+   "epss": 0.00753,
+   "epss_percentil": 0.5695,
+   "kev": false,
+   "categoria": "web",
+   "fabricante": "",
+   "cwe": [
+    "CWE-269"
+   ],
+   "estado_nvd": "Awaiting Analysis",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "MMGIS before 5.5.5 contains an improper privilege management vulnerability in the POST /api/accounts/generateResetPasswordLink endpoint, which lets any Admin generate a password reset token for any user ID and returns the token in the response. A mission-scoped Admin (permission …",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-159437",
+   "publicado": "2026-12-24",
+   "prioridad": "alta",
+   "cvss": 7.7,
+   "gravedad": "high",
+   "epss": 0.00753,
+   "epss_percentil": 0.56942,
+   "kev": false,
+   "categoria": "virtualizacion",
+   "fabricante": "Docker",
+   "cwe": [
+    "CWE-863"
+   ],
+   "estado_nvd": "Received",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "rConfig Core 8.2.3 before 8.3.11 and rConfig Pro 8.0.0 before 8.4.1 Docker deployments contain an incorrect authorization vulnerability in the /log-viewer route, letting any authenticated user view logs. Standard users can read REST API tokens recorded from the apitoken query par…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-19497",
+   "publicado": "2026-12-23",
+   "prioridad": "alta",
+   "cvss": 7.1,
+   "gravedad": "high",
+   "epss": 0.00753,
+   "epss_percentil": 0.56947,
+   "kev": false,
+   "categoria": "empresarial",
+   "fabricante": "IBM",
+   "cwe": [
+    "CWE-611"
+   ],
+   "estado_nvd": "Awaiting Analysis",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 Appliance could allow a remote authenticated attacker to obtain sensitive information due to an XML external entity (XXE) injection vulnerability.",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-50537",
+   "publicado": "2026-12-23",
+   "prioridad": "alta",
+   "cvss": 7.3,
+   "gravedad": "high",
+   "epss": 0.00752,
+   "epss_percentil": 0.56903,
+   "kev": false,
+   "categoria": "oss",
+   "fabricante": "Código abierto (GitHub)",
+   "cwe": [
+    "CWE-79"
+   ],
+   "estado_nvd": "Received",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "Fields is a GLPI plugin that allows users to add custom fields on GLPI items forms. In versions 1.24.0 and earlier, the plugin stores labels for additional-field blocks and renders them without adequate escaping in the Translation tab. An authenticated user with permission to con…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-107374",
+   "publicado": "2026-12-20",
+   "prioridad": "alta",
+   "cvss": 8.8,
+   "gravedad": "high",
+   "epss": 0.00751,
+   "epss_percentil": 0.56863,
+   "kev": false,
+   "categoria": "empresarial",
+   "fabricante": "IBM",
+   "cwe": [
+    "CWE-22"
+   ],
+   "estado_nvd": "Awaiting Analysis",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "IBM TRIRIGA Application Platform 5.0.0 through 5.0.10 could allow a remote authenticated attacker to read and write arbitrary files due to improper limitation of a pathname to a restricted directory.",
+   "avisos": [],
+   "avisos_total": 0
   }
  ],
  "cves_publicados": 600,
@@ -14650,12 +14650,12 @@
     "explotados": [],
     "explotados_total": 0
    },
-   "maliciosos": 269,
+   "maliciosos": 240,
    "maliciosos_mas": false,
-   "avisos": 38,
+   "avisos": 34,
    "avisos_mas": false,
    "criticos": 3,
-   "altos": 16,
+   "altos": 15,
    "ejemplos_maliciosos": [
     {
      "ghsa": "GHSA-jp4g-3w4m-px43",
@@ -14737,13 +14737,13 @@
      "publicado": "2026-12-22"
     },
     {
-     "ghsa": "GHSA-42h4-gpjh-8xhf",
-     "cve": "CVE-2026-145165",
+     "ghsa": "GHSA-67qx-9g9r-35qr",
+     "cve": "CVE-2026-145164",
      "paquete": "domutils",
-     "resumen": "domutils: Many nodes from deeply nested or wide documents cause excessive CPU use in removeSubsets()",
+     "resumen": "domutils: Nested feed items multiply media objects in getFeed()",
      "gravedad": "high",
      "cvss": 7.5,
-     "epss": 0.01365,
+     "epss": 0.01458,
      "corregido_en": "4.1.0",
      "publicado": "2026-12-22"
     },
@@ -14759,15 +14759,15 @@
      "publicado": "2026-12-21"
     },
     {
-     "ghsa": "GHSA-f763-mv98-7rv9",
-     "cve": "CVE-2026-139877",
-     "paquete": "mysql2",
-     "resumen": "mysql2: SQL injection under the server's NO_BACKSLASH_ESCAPES SQL mode",
+     "ghsa": "GHSA-mc5p-3gj7-h877",
+     "cve": "CVE-2026-144776",
+     "paquete": "es-toolkit",
+     "resumen": "es-toolkit `compat` `template` compiles attacker-controlled options into executable source (three injection sites)",
      "gravedad": "high",
-     "cvss": 7.4,
-     "epss": 0.00781,
-     "corregido_en": "3.25.0",
-     "publicado": "2026-12-21"
+     "cvss": 8.1,
+     "epss": 0.00943,
+     "corregido_en": "1.53.1",
+     "publicado": "2026-12-22"
     }
    ],
    "estado": "maliciosos"
@@ -14784,12 +14784,12 @@
     "explotados": [],
     "explotados_total": 0
    },
-   "maliciosos": 112,
+   "maliciosos": 79,
    "maliciosos_mas": false,
-   "avisos": 16,
+   "avisos": 15,
    "avisos_mas": false,
    "criticos": 1,
-   "altos": 9,
+   "altos": 8,
    "ejemplos_maliciosos": [
     {
      "ghsa": "GHSA-wxf5-8phr-vj53",
@@ -14893,15 +14893,15 @@
      "publicado": "2026-12-22"
     },
     {
-     "ghsa": "GHSA-cmj4-5g24-pp37",
-     "cve": "CVE-2026-137952",
-     "paquete": "svglib",
-     "resumen": "svglib: Unbounded Recursive Fragment Expansion and Exponential DoS via Internal <image href=\"#...\"> Vector References in SvgRenderer.renderNode()",
+     "ghsa": "GHSA-wm65-64rq-rh8r",
+     "cve": "CVE-2026-55560",
+     "paquete": "wsgidav",
+     "resumen": "WsgiDAV: Intermediate-symlink escape bypasses FilesystemProvider containment",
      "gravedad": "high",
-     "cvss": 7.5,
-     "epss": 0.00754,
-     "corregido_en": "2.5.0",
-     "publicado": "2026-12-22"
+     "cvss": 7.4,
+     "epss": 0.00774,
+     "corregido_en": "4.3.5",
+     "publicado": "2026-12-23"
     }
    ],
    "estado": "maliciosos"
@@ -14920,10 +14920,10 @@
    },
    "maliciosos": 0,
    "maliciosos_mas": false,
-   "avisos": 27,
+   "avisos": 20,
    "avisos_mas": false,
    "criticos": 2,
-   "altos": 9,
+   "altos": 8,
    "ejemplos_maliciosos": [],
    "ejemplos_graves": [
     {
@@ -14955,7 +14955,7 @@
      "resumen": "Vaadin Flow does not enforce configured upload limits on non-multipart requests",
      "gravedad": "high",
      "cvss": null,
-     "epss": 0.01203,
+     "epss": 0.01205,
      "corregido_en": "14.14.12",
      "publicado": "2026-12-22"
     },
@@ -14971,15 +14971,15 @@
      "publicado": "2026-12-22"
     },
     {
-     "ghsa": "GHSA-m257-f4fp-gr9f",
-     "cve": "CVE-2026-61657",
-     "paquete": "io.github.ndsev:zserio-runtime",
-     "resumen": "zserio-runtime: Denial of service via unchecked variable-size array preallocation",
+     "ghsa": "GHSA-w858-46wv-v45w",
+     "cve": "CVE-2026-63463",
+     "paquete": "org.openidentityplatform.openam:openam-core",
+     "resumen": "OpenAM has unauthenticated stored SSRF (JAXRPC notification registration)",
      "gravedad": "high",
-     "cvss": 7.5,
-     "epss": 0.00925,
-     "corregido_en": "2.18.2",
-     "publicado": "2026-12-18"
+     "cvss": 7.3,
+     "epss": 0.00567,
+     "corregido_en": "16.1.2",
+     "publicado": "2026-12-22"
     }
    ],
    "estado": "critico"
@@ -15074,10 +15074,10 @@
    },
    "maliciosos": 1,
    "maliciosos_mas": false,
-   "avisos": 8,
+   "avisos": 7,
    "avisos_mas": false,
    "criticos": 0,
-   "altos": 3,
+   "altos": 2,
    "ejemplos_maliciosos": [
     {
      "ghsa": "GHSA-mvj9-v8wm-6grv",
@@ -15113,17 +15113,6 @@
      "epss": 0.00087,
      "corregido_en": "2.0.0-beta.25",
      "publicado": "2026-12-21"
-    },
-    {
-     "ghsa": "GHSA-w2xj-4v44-6rqr",
-     "cve": null,
-     "paquete": "github.com/getplumber/plumber",
-     "resumen": "plumber: Remote Code Execution and Arbitrary File Read from Untrusted Repositories",
-     "gravedad": "high",
-     "cvss": 8.8,
-     "epss": null,
-     "corregido_en": "0.3.87",
-     "publicado": "2026-12-18"
     }
    ],
    "estado": "maliciosos"
@@ -15230,7 +15219,7 @@
     "explotados": [],
     "explotados_total": 0
    },
-   "maliciosos": 5,
+   "maliciosos": 3,
    "maliciosos_mas": false,
    "avisos": 0,
    "avisos_mas": false,
@@ -15269,28 +15258,6 @@
      "epss": null,
      "corregido_en": null,
      "publicado": "2026-12-24"
-    },
-    {
-     "ghsa": "GHSA-hv57-3w85-366q",
-     "cve": null,
-     "paquete": "ErisRubyBackend",
-     "resumen": "Malicious code in ErisRubyBackend (RubyGems)",
-     "gravedad": "critical",
-     "cvss": null,
-     "epss": null,
-     "corregido_en": null,
-     "publicado": "2026-12-18"
-    },
-    {
-     "ghsa": "GHSA-5fc3-2wwr-h6gv",
-     "cve": null,
-     "paquete": "rgsectest22285path",
-     "resumen": "Malicious code in rgsectest22285path (RubyGems)",
-     "gravedad": "critical",
-     "cvss": null,
-     "epss": null,
-     "corregido_en": null,
-     "publicado": "2026-12-18"
     }
    ],
    "ejemplos_graves": [],
@@ -15370,25 +15337,13 @@
    "runtime": null,
    "maliciosos": 0,
    "maliciosos_mas": false,
-   "avisos": 1,
+   "avisos": 0,
    "avisos_mas": false,
    "criticos": 0,
-   "altos": 1,
+   "altos": 0,
    "ejemplos_maliciosos": [],
-   "ejemplos_graves": [
-    {
-     "ghsa": "GHSA-w2xj-4v44-6rqr",
-     "cve": null,
-     "paquete": "getplumber/plumber",
-     "resumen": "plumber: Remote Code Execution and Arbitrary File Read from Untrusted Repositories",
-     "gravedad": "high",
-     "cvss": 8.8,
-     "epss": null,
-     "corregido_en": "0.3.87",
-     "publicado": "2026-12-18"
-    }
-   ],
-   "estado": "alto"
+   "ejemplos_graves": [],
+   "estado": "sin_alertas"
   }
  ],
  "sistemas": [
@@ -15396,10 +15351,10 @@
    "categoria": "web",
    "nombre": "Aplicaciones web y CMS",
    "estado": "explotacion_activa",
-   "cves": 1002,
-   "criticos": 44,
-   "altos": 276,
-   "urgentes": 18,
+   "cves": 984,
+   "criticos": 42,
+   "altos": 270,
+   "urgentes": 16,
    "epss_max": 0.0617,
    "fabricantes": [
     "WordPress (plugins)",
@@ -15481,10 +15436,10 @@
      "prioridad": "urgente"
     },
     {
-     "cve": "CVE-2026-155912",
-     "fabricante": "",
+     "cve": "CVE-2026-154967",
+     "fabricante": "Joomla",
      "cvss": 9.3,
-     "epss": 0.02298,
+     "epss": 0.0208,
      "prioridad": "urgente"
     }
    ]
@@ -15493,9 +15448,9 @@
    "categoria": "empresarial",
    "nombre": "Software empresarial",
    "estado": "explotacion_activa",
-   "cves": 239,
-   "criticos": 29,
-   "altos": 68,
+   "cves": 229,
+   "criticos": 28,
+   "altos": 67,
    "urgentes": 13,
    "epss_max": 0.0208,
    "fabricantes": [
@@ -15590,17 +15545,17 @@
    "categoria": "virtualizacion",
    "nombre": "Virtualización y nube",
    "estado": "explotacion_activa",
-   "cves": 30,
-   "criticos": 12,
-   "altos": 11,
+   "cves": 25,
+   "criticos": 10,
+   "altos": 9,
    "urgentes": 7,
    "epss_max": 0.0266,
    "fabricantes": [
     "Docker",
     "Proxmox",
-    "Amazon",
-    "AWS",
-    "Xen"
+    "Xen",
+    "Google Cloud",
+    "Kubernetes"
    ],
    "kev_recientes": [
     {
@@ -15610,17 +15565,9 @@
      "nombre": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
      "anadido": "2026-12-15",
      "ransomware": false
-    },
-    {
-     "cve": "CVE-2026-133469",
-     "fabricante": "Vates",
-     "producto": "Xen Orchestra",
-     "nombre": "Vates Xen Orchestra Improper Validation of Specified Type of Input Vulnerability",
-     "anadido": "2026-11-25",
-     "ransomware": false
     }
    ],
-   "kev_recientes_total": 2,
+   "kev_recientes_total": 1,
    "destacados": [
     {
      "cve": "CVE-2026-158251",
@@ -15663,9 +15610,9 @@
    "categoria": "linux",
    "nombre": "Linux",
    "estado": "explotacion_activa",
-   "cves": 658,
-   "criticos": 9,
-   "altos": 91,
+   "cves": 654,
+   "criticos": 10,
+   "altos": 87,
    "urgentes": 1,
    "epss_max": 0.0173,
    "fabricantes": [
@@ -15673,7 +15620,7 @@
     "Red Hat",
     "NVIDIA",
     "Debian",
-    "Suse"
+    "Ubuntu"
    ],
    "kev_recientes": [
     {
@@ -15736,9 +15683,9 @@
    "categoria": "microsoft",
    "nombre": "Windows y Microsoft",
    "estado": "explotacion_activa",
-   "cves": 21,
+   "cves": 20,
    "criticos": 4,
-   "altos": 12,
+   "altos": 11,
    "urgentes": 1,
    "epss_max": 0.0113,
    "fabricantes": [
@@ -15951,7 +15898,7 @@
      "ransomware": false
     }
    ],
-   "kev_recientes_total": 11,
+   "kev_recientes_total": 10,
    "destacados": [
     {
      "cve": "CVE-2026-155967",
@@ -16050,9 +15997,9 @@
    "categoria": "otros",
    "nombre": "Otros",
    "estado": "explotacion_activa",
-   "cves": 1561,
-   "criticos": 106,
-   "altos": 589,
+   "cves": 1534,
+   "criticos": 107,
+   "altos": 572,
    "urgentes": 53,
    "epss_max": 0.0883,
    "fabricantes": [
@@ -16104,7 +16051,7 @@
      "ransomware": false
     }
    ],
-   "kev_recientes_total": 29,
+   "kev_recientes_total": 21,
    "destacados": [
     {
      "cve": "CVE-2026-156441",
@@ -16203,9 +16150,9 @@
    "categoria": "oss",
    "nombre": "Librerías de código abierto",
    "estado": "riesgo_alto",
-   "cves": 139,
+   "cves": 134,
    "criticos": 11,
-   "altos": 58,
+   "altos": 53,
    "urgentes": 6,
    "epss_max": 0.0137,
    "fabricantes": [
@@ -16255,9 +16202,9 @@
    "categoria": "ia",
    "nombre": "IA y agentes (LLM · MCP)",
    "estado": "riesgo_alto",
-   "cves": 51,
+   "cves": 50,
    "criticos": 10,
-   "altos": 24,
+   "altos": 23,
    "urgentes": 6,
    "epss_max": 0.0257,
    "fabricantes": [
@@ -16365,7 +16312,7 @@
    "categoria": "android",
    "nombre": "Android",
    "estado": "vigilar",
-   "cves": 13,
+   "cves": 14,
    "criticos": 0,
    "altos": 3,
    "urgentes": 0,
