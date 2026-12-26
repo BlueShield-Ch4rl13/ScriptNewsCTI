@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-26 09:31",
+ "generado_utc": "2026-12-26 17:26",
  "ventana_dias": 7,
  "tipos": {
   "fabricante": "Fabricantes",
@@ -14,8 +14,9 @@
    "tipo": "cert",
    "idioma": "es",
    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/feed",
-   "estado": "ok",
-   "avisos": 7
+   "estado": "error",
+   "avisos": 7,
+   "detalle": "ConnectionError: HTTPSConnectionPool(host='www.incibe.es', port=443): Read timed out."
   },
   {
    "id": "incibe_sci",
@@ -231,7 +232,7 @@
    "idioma": "en",
    "url": "https://www.bleepingcomputer.com/feed/",
    "estado": "ok",
-   "avisos": 8
+   "avisos": 9
   },
   {
    "id": "securityweek",
@@ -240,7 +241,7 @@
    "idioma": "en",
    "url": "https://www.securityweek.com/feed/",
    "estado": "ok",
-   "avisos": 10
+   "avisos": 9
   }
  ],
  "resumen": {
@@ -250,13 +251,13 @@
    "fabricante": 84,
    "cert": 22
   },
-  "explotados": 23,
+  "explotados": 22,
   "dia_cero": 10,
   "sin_parche": 5,
   "criticos": 18,
   "exploit_publico": 1,
   "cves_citados": 198,
-  "fuentes_ok": 26,
+  "fuentes_ok": 25,
   "fuentes_total": 26
  },
  "mas_citados": [
@@ -390,11 +391,30 @@
    "avisos": 2,
    "kev": false,
    "cvss": null,
-   "epss": 0.85109,
+   "epss": 0.84795,
    "ultimo": "2026-12-21T12:58Z"
   }
  ],
  "avisos": [
+  {
+   "fuente": "bleeping",
+   "titulo": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+   "enlace": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+   "fecha": "2026-12-26T15:32Z",
+   "cves": [],
+   "cves_total": 0,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
   {
    "fuente": "thehackernews",
    "titulo": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
@@ -526,7 +546,7 @@
    "explotada": false,
    "critica": false,
    "cvss_max": 8.1,
-   "epss_max": 0.0113,
+   "epss_max": 0.0153,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -963,7 +983,7 @@
    "explotada": false,
    "critica": false,
    "cvss_max": null,
-   "epss_max": 0.0072,
+   "epss_max": 0.0124,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -1415,7 +1435,7 @@
    "explotada": false,
    "critica": false,
    "cvss_max": null,
-   "epss_max": 0.0022,
+   "epss_max": 0.0039,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -1545,7 +1565,7 @@
    "explotada": false,
    "critica": true,
    "cvss_max": 9.2,
-   "epss_max": 0.0131,
+   "epss_max": 0.0136,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -1615,7 +1635,7 @@
    "explotada": true,
    "critica": false,
    "cvss_max": null,
-   "epss_max": 0.9984,
+   "epss_max": 0.9991,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -1678,29 +1698,6 @@
   },
   {
    "fuente": "paloalto",
-   "titulo": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
-   "enlace": "https://security.paloaltonetworks.com/CVE-2026-111497",
-   "fecha": "2026-12-23T00:00Z",
-   "cves": [
-    "CVE-2026-111497"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": true,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [
-    "CVE-2026-111497"
-   ],
-   "explotada": true,
-   "critica": true,
-   "cvss_max": null,
-   "epss_max": 1.0,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "paloalto",
    "titulo": "CVE-2026-109618 Impact of Critical Vulnerabilities in PHP (CVE-2026-109618, CVE-2026-109619) on Palo Alto Networks Products (Severity: CRITICAL)",
    "enlace": "https://security.paloaltonetworks.com/CVE-2026-109618",
    "fecha": "2026-12-23T00:00Z",
@@ -1723,6 +1720,29 @@
    "epss_max": 1.0,
    "exploit_publico": true,
    "exploitdb": 52704
+  },
+  {
+   "fuente": "paloalto",
+   "titulo": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
+   "enlace": "https://security.paloaltonetworks.com/CVE-2026-111497",
+   "fecha": "2026-12-23T00:00Z",
+   "cves": [
+    "CVE-2026-111497"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": true,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [
+    "CVE-2026-111497"
+   ],
+   "explotada": true,
+   "critica": true,
+   "cvss_max": null,
+   "epss_max": 1.0,
+   "exploit_publico": false,
+   "exploitdb": null
   },
   {
    "fuente": "debian",
@@ -1924,7 +1944,7 @@
    "explotada": false,
    "critica": false,
    "cvss_max": null,
-   "epss_max": 0.0084,
+   "epss_max": 0.0086,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -1966,7 +1986,7 @@
    "explotada": false,
    "critica": false,
    "cvss_max": null,
-   "epss_max": 0.0074,
+   "epss_max": 0.0076,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -2071,7 +2091,7 @@
    "explotada": false,
    "critica": false,
    "cvss_max": null,
-   "epss_max": 0.0072,
+   "epss_max": 0.0074,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -2239,7 +2259,7 @@
    "explotada": false,
    "critica": false,
    "cvss_max": null,
-   "epss_max": 0.0057,
+   "epss_max": 0.0059,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -2353,7 +2373,7 @@
    "explotada": true,
    "critica": false,
    "cvss_max": 7.0,
-   "epss_max": 0.0313,
+   "epss_max": 0.0333,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -2569,7 +2589,7 @@
    "explotada": false,
    "critica": false,
    "cvss_max": null,
-   "epss_max": 0.0055,
+   "epss_max": 0.0056,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -3286,7 +3306,7 @@
    "explotada": false,
    "critica": true,
    "cvss_max": null,
-   "epss_max": 0.8511,
+   "epss_max": 0.8479,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -3308,7 +3328,7 @@
    "explotada": false,
    "critica": false,
    "cvss_max": null,
-   "epss_max": 0.017,
+   "epss_max": 0.0176,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -3417,7 +3437,7 @@
    "explotada": false,
    "critica": false,
    "cvss_max": null,
-   "epss_max": 0.7274,
+   "epss_max": 0.8615,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -3559,25 +3579,6 @@
    "sin_parche": false,
    "kev": [],
    "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "securityweek",
-   "titulo": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
-   "enlace": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
-   "fecha": "2026-12-19T12:58Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": true,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": true,
    "critica": false,
    "cvss_max": null,
    "epss_max": null,
