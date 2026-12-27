@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-27 04:07",
+ "generado_utc": "2026-12-27 12:41",
  "ventana_dias": 7,
  "fuentes": {
   "nvd": "ok",
@@ -10,22 +10,22 @@
   "github_advisories": "ok"
  },
  "resumen": {
-  "cves": 4051,
+  "cves": 4166,
   "criticos": 274,
   "explotados": 4,
   "urgentes": 142,
   "epss_10": 1,
-  "sin_puntuar": 638,
+  "sin_puntuar": 688,
   "por_prioridad": {
    "explotada": 4,
    "urgente": 142,
-   "alta": 1657,
-   "media": 1453,
-   "baja": 795
+   "alta": 1693,
+   "media": 1477,
+   "baja": 850
   },
-  "paquetes_maliciosos": 304,
+  "paquetes_maliciosos": 315,
   "exploit_publico": 0,
-  "poc_github": 74,
+  "poc_github": 77,
   "ransomware": 0,
   "dia_cero": 2
  },
@@ -10186,7 +10186,7 @@
     "CWE-843"
    ],
    "estado_nvd": "Deferred",
-   "exploit_publico": null,
+   "exploit_publico": "github",
    "exploitdb": null,
    "ransomware": false,
    "dia_cero": false,
@@ -14648,13 +14648,24 @@
     "explotados": [],
     "explotados_total": 0
    },
-   "maliciosos": 238,
+   "maliciosos": 239,
    "maliciosos_mas": false,
    "avisos": 34,
    "avisos_mas": false,
    "criticos": 3,
    "altos": 15,
    "ejemplos_maliciosos": [
+    {
+     "ghsa": "GHSA-g52w-j2q8-43v6",
+     "cve": null,
+     "paquete": "vega-player-demos",
+     "resumen": "Malicious code in vega-player-demos (npm)",
+     "gravedad": "critical",
+     "cvss": null,
+     "epss": null,
+     "corregido_en": null,
+     "publicado": "2026-12-27"
+    },
     {
      "ghsa": "GHSA-9498-gm39-h39q",
      "cve": null,
@@ -14698,17 +14709,6 @@
      "epss": null,
      "corregido_en": null,
      "publicado": "2026-12-27"
-    },
-    {
-     "ghsa": "GHSA-h7vp-6jqg-xxgm",
-     "cve": null,
-     "paquete": "epismo",
-     "resumen": "Malware in epismo",
-     "gravedad": "critical",
-     "cvss": null,
-     "epss": null,
-     "corregido_en": null,
-     "publicado": "2026-12-26"
     }
    ],
    "ejemplos_graves": [
@@ -14782,7 +14782,7 @@
     "explotados": [],
     "explotados_total": 0
    },
-   "maliciosos": 55,
+   "maliciosos": 65,
    "maliciosos_mas": false,
    "avisos": 15,
    "avisos_mas": false,
@@ -14790,10 +14790,10 @@
    "altos": 8,
    "ejemplos_maliciosos": [
     {
-     "ghsa": "GHSA-6mqq-4f2f-54hg",
+     "ghsa": "GHSA-m55x-6p2q-mvq6",
      "cve": null,
-     "paquete": "pkgdiagpygl6ybc",
-     "resumen": "Malicious code in pkgdiagpygl6ybc (PyPI)",
+     "paquete": "legacy-heleket-gateway",
+     "resumen": "Malicious code in legacy-heleket-gateway (PyPI)",
      "gravedad": "critical",
      "cvss": null,
      "epss": null,
@@ -14801,48 +14801,48 @@
      "publicado": "2026-12-27"
     },
     {
-     "ghsa": "GHSA-v5mq-w32q-3jmg",
+     "ghsa": "GHSA-m385-7r2m-78gx",
      "cve": null,
-     "paquete": "httpfetch",
-     "resumen": "Malicious code in httpfetch (PyPI)",
+     "paquete": "heleket-sanctions",
+     "resumen": "Malicious code in heleket-sanctions (PyPI)",
      "gravedad": "critical",
      "cvss": null,
      "epss": null,
      "corregido_en": null,
-     "publicado": "2026-12-26"
+     "publicado": "2026-12-27"
     },
     {
-     "ghsa": "GHSA-wxf5-8phr-vj53",
+     "ghsa": "GHSA-q86h-fqmr-rv6f",
      "cve": null,
-     "paquete": "swiftfetch",
-     "resumen": "Malicious code in swiftfetch (PyPI)",
+     "paquete": "usdt-invoice-no-kyc",
+     "resumen": "Malicious code in usdt-invoice-no-kyc (PyPI)",
      "gravedad": "critical",
      "cvss": null,
      "epss": null,
      "corregido_en": null,
-     "publicado": "2026-12-25"
+     "publicado": "2026-12-27"
     },
     {
-     "ghsa": "GHSA-h5w8-x64p-fffx",
+     "ghsa": "GHSA-x99p-rh9v-g328",
      "cve": null,
-     "paquete": "centaur-sdk",
-     "resumen": "Malicious code in centaur-sdk (PyPI)",
+     "paquete": "heleket-payment-statuses",
+     "resumen": "Malicious code in heleket-payment-statuses (PyPI)",
      "gravedad": "critical",
      "cvss": null,
      "epss": null,
      "corregido_en": null,
-     "publicado": "2026-12-25"
+     "publicado": "2026-12-27"
     },
     {
-     "ghsa": "GHSA-q5mp-qqvh-6877",
+     "ghsa": "GHSA-3w2f-83h5-9rc5",
      "cve": null,
-     "paquete": "bitget-wallet-mcp",
-     "resumen": "Malicious code in bitget-wallet-mcp (PyPI)",
+     "paquete": "heleket-invoice-creation",
+     "resumen": "Malicious code in heleket-invoice-creation (PyPI)",
      "gravedad": "critical",
      "cvss": null,
      "epss": null,
      "corregido_en": null,
-     "publicado": "2026-12-25"
+     "publicado": "2026-12-27"
     }
    ],
    "ejemplos_graves": [
@@ -15349,9 +15349,9 @@
    "categoria": "web",
    "nombre": "Aplicaciones web y CMS",
    "estado": "explotacion_activa",
-   "cves": 1078,
+   "cves": 1146,
    "criticos": 47,
-   "altos": 308,
+   "altos": 316,
    "urgentes": 17,
    "epss_max": 0.0617,
    "fabricantes": [
@@ -15543,7 +15543,7 @@
    "categoria": "virtualizacion",
    "nombre": "Virtualización y nube",
    "estado": "explotacion_activa",
-   "cves": 26,
+   "cves": 27,
    "criticos": 10,
    "altos": 9,
    "urgentes": 7,
@@ -15553,7 +15553,7 @@
     "Proxmox",
     "Amazon",
     "Xen",
-    "Google Cloud"
+    "AWS"
    ],
    "kev_recientes": [
     {
@@ -15681,14 +15681,15 @@
    "categoria": "microsoft",
    "nombre": "Windows y Microsoft",
    "estado": "explotacion_activa",
-   "cves": 29,
+   "cves": 30,
    "criticos": 4,
    "altos": 14,
    "urgentes": 1,
    "epss_max": 0.0129,
    "fabricantes": [
     "Windows",
-    "Azure"
+    "Azure",
+    "Microsoft"
    ],
    "kev_recientes": [
     {
@@ -15995,9 +15996,9 @@
    "categoria": "otros",
    "nombre": "Otros",
    "estado": "explotacion_activa",
-   "cves": 1675,
+   "cves": 1718,
    "criticos": 119,
-   "altos": 620,
+   "altos": 647,
    "urgentes": 56,
    "epss_max": 0.0928,
    "fabricantes": [
@@ -16092,9 +16093,9 @@
    "categoria": "iot",
    "nombre": "Routers domésticos, IoT y cámaras",
    "estado": "riesgo_alto",
-   "cves": 98,
+   "cves": 100,
    "criticos": 35,
-   "altos": 42,
+   "altos": 43,
    "urgentes": 35,
    "epss_max": 0.13,
    "fabricantes": [
