@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-26 21:28",
+ "generado_utc": "2026-12-27 04:07",
  "ventana_dias": 7,
  "fuentes": {
   "nvd": "ok",
@@ -10,20 +10,20 @@
   "github_advisories": "ok"
  },
  "resumen": {
-  "cves": 3988,
-  "criticos": 272,
+  "cves": 4051,
+  "criticos": 274,
   "explotados": 4,
   "urgentes": 142,
   "epss_10": 1,
-  "sin_puntuar": 623,
+  "sin_puntuar": 638,
   "por_prioridad": {
    "explotada": 4,
    "urgente": 142,
-   "alta": 1640,
-   "media": 1425,
-   "baja": 777
+   "alta": 1657,
+   "media": 1453,
+   "baja": 795
   },
-  "paquetes_maliciosos": 333,
+  "paquetes_maliciosos": 304,
   "exploit_publico": 0,
   "poc_github": 74,
   "ransomware": 0,
@@ -14648,13 +14648,57 @@
     "explotados": [],
     "explotados_total": 0
    },
-   "maliciosos": 242,
+   "maliciosos": 238,
    "maliciosos_mas": false,
    "avisos": 34,
    "avisos_mas": false,
    "criticos": 3,
    "altos": 15,
    "ejemplos_maliciosos": [
+    {
+     "ghsa": "GHSA-9498-gm39-h39q",
+     "cve": null,
+     "paquete": "supunfernando-bail",
+     "resumen": "Malicious code in supunfernando-bail (npm)",
+     "gravedad": "critical",
+     "cvss": null,
+     "epss": null,
+     "corregido_en": null,
+     "publicado": "2026-12-27"
+    },
+    {
+     "ghsa": "GHSA-qf6r-r246-gfr3",
+     "cve": null,
+     "paquete": "relax.7",
+     "resumen": "Malicious code in relax.7 (npm)",
+     "gravedad": "critical",
+     "cvss": null,
+     "epss": null,
+     "corregido_en": null,
+     "publicado": "2026-12-27"
+    },
+    {
+     "ghsa": "GHSA-fqff-3m83-4w6f",
+     "cve": null,
+     "paquete": "fanza-baileys",
+     "resumen": "Malicious code in fanza-baileys (npm)",
+     "gravedad": "critical",
+     "cvss": null,
+     "epss": null,
+     "corregido_en": null,
+     "publicado": "2026-12-27"
+    },
+    {
+     "ghsa": "GHSA-wm36-fvp3-grhg",
+     "cve": null,
+     "paquete": "ati-scrolls-popups",
+     "resumen": "Malicious code in ati-scrolls-popups (npm)",
+     "gravedad": "critical",
+     "cvss": null,
+     "epss": null,
+     "corregido_en": null,
+     "publicado": "2026-12-27"
+    },
     {
      "ghsa": "GHSA-h7vp-6jqg-xxgm",
      "cve": null,
@@ -14665,50 +14709,6 @@
      "epss": null,
      "corregido_en": null,
      "publicado": "2026-12-26"
-    },
-    {
-     "ghsa": "GHSA-4jfx-7h3v-m2v4",
-     "cve": null,
-     "paquete": "oh-my-gigabytes-win32-x64",
-     "resumen": "Malware in oh-my-gigabytes-win32-x64",
-     "gravedad": "critical",
-     "cvss": null,
-     "epss": null,
-     "corregido_en": null,
-     "publicado": "2026-12-26"
-    },
-    {
-     "ghsa": "GHSA-jp4g-3w4m-px43",
-     "cve": null,
-     "paquete": "awan-baileys",
-     "resumen": "Malicious code in awan-baileys (npm)",
-     "gravedad": "critical",
-     "cvss": null,
-     "epss": null,
-     "corregido_en": null,
-     "publicado": "2026-12-25"
-    },
-    {
-     "ghsa": "GHSA-m72c-vwr4-86vf",
-     "cve": null,
-     "paquete": "@tfnb666/taffy-ver",
-     "resumen": "Malware in @tfnb666/taffy-ver",
-     "gravedad": "critical",
-     "cvss": null,
-     "epss": null,
-     "corregido_en": null,
-     "publicado": "2026-12-25"
-    },
-    {
-     "ghsa": "GHSA-g3r2-r2wc-6cgx",
-     "cve": null,
-     "paquete": "@zervonexdev/baileys",
-     "resumen": "Malicious code in @zervonexdev/baileys (npm)",
-     "gravedad": "critical",
-     "cvss": null,
-     "epss": null,
-     "corregido_en": null,
-     "publicado": "2026-12-25"
     }
    ],
    "ejemplos_graves": [
@@ -14719,7 +14719,7 @@
      "resumen": "pnpm v12 global-virtual-store escape: dependency manifest version path traversal writes files outside the store",
      "gravedad": "critical",
      "cvss": 10.0,
-     "epss": 0.01372,
+     "epss": 0.0141,
      "corregido_en": "12.10.0",
      "publicado": "2026-12-22"
     },
@@ -14730,7 +14730,7 @@
      "resumen": "vm2: Sandbox escape to host RCE via nullish this-receiver on non-strict host function",
      "gravedad": "critical",
      "cvss": 10.0,
-     "epss": 0.00528,
+     "epss": 0.00623,
      "corregido_en": "3.12.1",
      "publicado": "2026-12-22"
     },
@@ -14741,7 +14741,7 @@
      "resumen": "domutils: Nested feed items multiply media objects in getFeed()",
      "gravedad": "high",
      "cvss": 7.5,
-     "epss": 0.01458,
+     "epss": 0.01498,
      "corregido_en": "4.1.0",
      "publicado": "2026-12-22"
     },
@@ -14752,7 +14752,7 @@
      "resumen": "probe-image-size EXIF sub-IFD fan-out blocks the event loop (9.6 KB JPEG, 23 s)",
      "gravedad": "high",
      "cvss": 7.5,
-     "epss": 0.012,
+     "epss": 0.01283,
      "corregido_en": "7.5.0",
      "publicado": "2026-12-21"
     },
@@ -14782,13 +14782,24 @@
     "explotados": [],
     "explotados_total": 0
    },
-   "maliciosos": 80,
+   "maliciosos": 55,
    "maliciosos_mas": false,
    "avisos": 15,
    "avisos_mas": false,
    "criticos": 1,
    "altos": 8,
    "ejemplos_maliciosos": [
+    {
+     "ghsa": "GHSA-6mqq-4f2f-54hg",
+     "cve": null,
+     "paquete": "pkgdiagpygl6ybc",
+     "resumen": "Malicious code in pkgdiagpygl6ybc (PyPI)",
+     "gravedad": "critical",
+     "cvss": null,
+     "epss": null,
+     "corregido_en": null,
+     "publicado": "2026-12-27"
+    },
     {
      "ghsa": "GHSA-v5mq-w32q-3jmg",
      "cve": null,
@@ -14832,17 +14843,6 @@
      "epss": null,
      "corregido_en": null,
      "publicado": "2026-12-25"
-    },
-    {
-     "ghsa": "GHSA-3m7w-2497-pfq6",
-     "cve": null,
-     "paquete": "bitget-wallet-skill-cli",
-     "resumen": "Malicious code in bitget-wallet-skill-cli (PyPI)",
-     "gravedad": "critical",
-     "cvss": null,
-     "epss": null,
-     "corregido_en": null,
-     "publicado": "2026-12-25"
     }
    ],
    "ejemplos_graves": [
@@ -14853,7 +14853,7 @@
      "resumen": "AbstractIntegratedModule: Pickle loads Security Vulnerability in the P2P Layer",
      "gravedad": "critical",
      "cvss": null,
-     "epss": 0.00989,
+     "epss": 0.01132,
      "corregido_en": null,
      "publicado": "2026-12-22"
     },
@@ -14875,8 +14875,19 @@
      "resumen": "mcp-shell-server: Allowlisted `git` permits arbitrary command execution via unfiltered `git -c` config keys (core.fsmonitor, diff.external)",
      "gravedad": "high",
      "cvss": null,
-     "epss": 0.01182,
+     "epss": 0.01276,
      "corregido_en": "1.1.2",
+     "publicado": "2026-12-22"
+    },
+    {
+     "ghsa": "GHSA-cmj4-5g24-pp37",
+     "cve": "CVE-2026-137952",
+     "paquete": "svglib",
+     "resumen": "svglib: Unbounded Recursive Fragment Expansion and Exponential DoS via Internal <image href=\"#...\"> Vector References in SvgRenderer.renderNode()",
+     "gravedad": "high",
+     "cvss": 7.5,
+     "epss": 0.01011,
+     "corregido_en": "2.5.0",
      "publicado": "2026-12-22"
     },
     {
@@ -14886,20 +14897,9 @@
      "resumen": " pypdf allows excessive memory use through crafted CMap entries",
      "gravedad": "high",
      "cvss": 7.5,
-     "epss": 0.00839,
+     "epss": 0.00856,
      "corregido_en": "7.2.0",
      "publicado": "2026-12-22"
-    },
-    {
-     "ghsa": "GHSA-wm65-64rq-rh8r",
-     "cve": "CVE-2026-55560",
-     "paquete": "wsgidav",
-     "resumen": "WsgiDAV: Intermediate-symlink escape bypasses FilesystemProvider containment",
-     "gravedad": "high",
-     "cvss": 7.4,
-     "epss": 0.00774,
-     "corregido_en": "4.3.5",
-     "publicado": "2026-12-23"
     }
    ],
    "estado": "maliciosos"
@@ -14931,7 +14931,7 @@
      "resumen": "OpenAM: Groovy script sandbox escape leads to authenticated RCE",
      "gravedad": "critical",
      "cvss": 9.9,
-     "epss": 0.01072,
+     "epss": 0.01271,
      "corregido_en": "16.1.2",
      "publicado": "2026-12-22"
     },
@@ -14953,7 +14953,7 @@
      "resumen": "Vaadin Flow does not enforce configured upload limits on non-multipart requests",
      "gravedad": "high",
      "cvss": null,
-     "epss": 0.01205,
+     "epss": 0.01229,
      "corregido_en": "14.14.12",
      "publicado": "2026-12-22"
     },
@@ -14964,7 +14964,7 @@
      "resumen": "OpenDJ has unauthenticated stack exhaustion when decoding an LDAP search filter (DoS)",
      "gravedad": "high",
      "cvss": 7.5,
-     "epss": 0.01099,
+     "epss": 0.01085,
      "corregido_en": "5.1.2",
      "publicado": "2026-12-22"
     },
@@ -14975,7 +14975,7 @@
      "resumen": "OpenAM has unauthenticated stored SSRF (JAXRPC notification registration)",
      "gravedad": "high",
      "cvss": 7.3,
-     "epss": 0.00567,
+     "epss": 0.00659,
      "corregido_en": "16.1.2",
      "publicado": "2026-12-22"
     }
@@ -15108,7 +15108,7 @@
      "resumen": "Docker Engine insecure-registry fallback via malicious DNS responses",
      "gravedad": "high",
      "cvss": null,
-     "epss": 0.00087,
+     "epss": 0.00106,
      "corregido_en": "2.0.0-beta.25",
      "publicado": "2026-12-21"
     }
@@ -15198,7 +15198,7 @@
      "resumen": "fastCRW: Admin and metrics routes are not covered by API key authentication, and CORS defaults to permissive",
      "gravedad": "high",
      "cvss": 7.3,
-     "epss": 0.00587,
+     "epss": 0.00658,
      "corregido_en": "0.26.1",
      "publicado": "2026-12-22"
     }
@@ -15349,9 +15349,9 @@
    "categoria": "web",
    "nombre": "Aplicaciones web y CMS",
    "estado": "explotacion_activa",
-   "cves": 1066,
-   "criticos": 46,
-   "altos": 305,
+   "cves": 1078,
+   "criticos": 47,
+   "altos": 308,
    "urgentes": 17,
    "epss_max": 0.0617,
    "fabricantes": [
@@ -15995,9 +15995,9 @@
    "categoria": "otros",
    "nombre": "Otros",
    "estado": "explotacion_activa",
-   "cves": 1625,
-   "criticos": 118,
-   "altos": 608,
+   "cves": 1675,
+   "criticos": 119,
+   "altos": 620,
    "urgentes": 56,
    "epss_max": 0.0928,
    "fabricantes": [
@@ -16200,7 +16200,7 @@
    "categoria": "ia",
    "nombre": "IA y agentes (LLM · MCP)",
    "estado": "riesgo_alto",
-   "cves": 50,
+   "cves": 51,
    "criticos": 10,
    "altos": 23,
    "urgentes": 6,
