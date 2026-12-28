@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-28 10:55",
+ "generado_utc": "2026-12-28 22:06",
  "ventana_dias": 7,
  "tipos": {
   "fabricante": "Fabricantes",
@@ -33,7 +33,7 @@
    "idioma": "en",
    "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
    "estado": "ok",
-   "avisos": 2
+   "avisos": 3
   },
   {
    "id": "cert_eu",
@@ -42,7 +42,7 @@
    "idioma": "en",
    "url": "https://cert.europa.eu/publications/security-advisories-rss",
    "estado": "ok",
-   "avisos": 1
+   "avisos": 0
   },
   {
    "id": "cert_fr",
@@ -60,7 +60,7 @@
    "idioma": "fr",
    "url": "https://www.cert.ssi.gouv.fr/avis/feed/",
    "estado": "ok",
-   "avisos": 7
+   "avisos": 10
   },
   {
    "id": "certcc",
@@ -78,7 +78,7 @@
    "idioma": "en",
    "url": "https://api.msrc.microsoft.com/update-guide/rss",
    "estado": "ok",
-   "avisos": 44
+   "avisos": 60
   },
   {
    "id": "cisco",
@@ -87,7 +87,7 @@
    "idioma": "en",
    "url": "https://sec.cloudapps.cisco.com/security/center/psirtrss20/CiscoSecurityAdvisory.xml",
    "estado": "ok",
-   "avisos": 1
+   "avisos": 0
   },
   {
    "id": "fortinet",
@@ -150,7 +150,7 @@
    "idioma": "en",
    "url": "https://ubuntu.com/security/notices/rss.xml",
    "estado": "ok",
-   "avisos": 24
+   "avisos": 26
   },
   {
    "id": "debian",
@@ -159,7 +159,7 @@
    "idioma": "en",
    "url": "https://www.debian.org/security/dsa-long",
    "estado": "ok",
-   "avisos": 6
+   "avisos": 7
   },
   {
    "id": "zdi",
@@ -213,7 +213,7 @@
    "idioma": "es",
    "url": "https://blog.segu-info.com.ar/feeds/posts/default",
    "estado": "ok",
-   "avisos": 4
+   "avisos": 3
   },
   {
    "id": "thehackernews",
@@ -222,7 +222,7 @@
    "idioma": "en",
    "url": "https://feeds.feedburner.com/TheHackersNews",
    "estado": "ok",
-   "avisos": 23
+   "avisos": 24
   },
   {
    "id": "bleeping",
@@ -231,7 +231,7 @@
    "idioma": "en",
    "url": "https://www.bleepingcomputer.com/feed/",
    "estado": "ok",
-   "avisos": 8
+   "avisos": 9
   },
   {
    "id": "securityweek",
@@ -240,22 +240,22 @@
    "idioma": "en",
    "url": "https://www.securityweek.com/feed/",
    "estado": "ok",
-   "avisos": 9
+   "avisos": 8
   }
  ],
  "resumen": {
-  "avisos": 141,
+  "avisos": 162,
   "por_tipo": {
-   "cert": 19,
    "noticia": 44,
-   "fabricante": 78
+   "fabricante": 96,
+   "cert": 22
   },
-  "explotados": 20,
-  "dia_cero": 11,
-  "sin_parche": 5,
-  "criticos": 18,
+  "explotados": 21,
+  "dia_cero": 12,
+  "sin_parche": 6,
+  "criticos": 15,
   "exploit_publico": 1,
-  "cves_citados": 186,
+  "cves_citados": 208,
   "fuentes_ok": 26,
   "fuentes_total": 26
  },
@@ -269,7 +269,7 @@
    ],
    "avisos": 3,
    "kev": true,
-   "cvss": 7.0,
+   "cvss": null,
    "epss": 0.01835,
    "ultimo": "2026-12-22T12:00Z"
   },
@@ -283,7 +283,7 @@
    "kev": false,
    "cvss": null,
    "epss": 0.03726,
-   "ultimo": "2026-12-24T02:19Z"
+   "ultimo": "2026-12-28T11:03Z"
   },
   {
    "cve": "CVE-2026-150630",
@@ -295,7 +295,7 @@
    "kev": false,
    "cvss": null,
    "epss": 0.03416,
-   "ultimo": "2026-12-24T02:19Z"
+   "ultimo": "2026-12-28T11:03Z"
   },
   {
    "cve": "CVE-2026-151070",
@@ -307,7 +307,7 @@
    "kev": false,
    "cvss": null,
    "epss": 0.01843,
-   "ultimo": "2026-12-24T02:19Z"
+   "ultimo": "2026-12-28T11:03Z"
   },
   {
    "cve": "CVE-2026-151113",
@@ -343,7 +343,7 @@
    "kev": false,
    "cvss": null,
    "epss": 0.02383,
-   "ultimo": "2026-12-22T09:08Z"
+   "ultimo": "2026-12-28T11:03Z"
   },
   {
    "cve": "CVE-2026-155101",
@@ -365,12 +365,1067 @@
    ],
    "avisos": 2,
    "kev": true,
-   "cvss": 9.1,
-   "epss": 0.01624,
+   "cvss": null,
+   "epss": 0.03033,
    "ultimo": "2026-12-24T05:48Z"
   }
  ],
  "avisos": [
+  {
+   "fuente": "bleeping",
+   "titulo": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+   "enlace": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+   "fecha": "2026-12-28T19:59Z",
+   "cves": [],
+   "cves_total": 0,
+   "texto_explotada": true,
+   "texto_critica": false,
+   "dia_cero": true,
+   "sin_parche": true,
+   "kev": [],
+   "explotada": true,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "thehackernews",
+   "titulo": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+   "enlace": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+   "fecha": "2026-12-28T17:00Z",
+   "cves": [],
+   "cves_total": 0,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": true,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "thehackernews",
+   "titulo": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+   "enlace": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+   "fecha": "2026-12-28T16:09Z",
+   "cves": [],
+   "cves_total": 0,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "CVE-2026-122920 Windows Kernel Elevation of Privilege Vulnerability",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122920",
+   "fecha": "2026-12-28T16:00Z",
+   "cves": [
+    "CVE-2026-122920"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0036,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "CVE-2026-69918 Windows Core Messaging Elevation of Privilege Vulnerability",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69918",
+   "fecha": "2026-12-28T16:00Z",
+   "cves": [
+    "CVE-2026-69918"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0041,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "CVE-2026-70127 Windows Domain Name Service Remote Code Execution Vulnerability",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70127",
+   "fecha": "2026-12-28T16:00Z",
+   "cves": [
+    "CVE-2026-70127"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0082,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "CVE-2026-70252 Virtual Hard Disk (VHD) Miniport Driver Elevation of Privilege Vulernability",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70252",
+   "fecha": "2026-12-28T16:00Z",
+   "cves": [
+    "CVE-2026-70252"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0028,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "CVE-2026-72934 Windows Program Compatibility Assistant Service Elevation of Privilege Vulnerability",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-72934",
+   "fecha": "2026-12-28T16:00Z",
+   "cves": [
+    "CVE-2026-72934"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.003,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "CVE-2026-83650 Windows Media Elevation of Privilege Vulnerability",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83650",
+   "fecha": "2026-12-28T16:00Z",
+   "cves": [
+    "CVE-2026-83650"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0035,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "CVE-2026-84018 Windows Print Spooler Components Elevation of Privilege Vulnerability",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-84018",
+   "fecha": "2026-12-28T16:00Z",
+   "cves": [
+    "CVE-2026-84018"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0021,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "CVE-2026-85318 Servicing Stack Updates Elevation of Privilege Vulnerability",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85318",
+   "fecha": "2026-12-28T16:00Z",
+   "cves": [
+    "CVE-2026-85318"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0035,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "CVE-2026-85365 Servicing Stack Updates Elevation of Privilege Vulnerability",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85365",
+   "fecha": "2026-12-28T16:00Z",
+   "cves": [
+    "CVE-2026-85365"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0025,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "CVE-2026-85809 Windows Routing and Remote Access Service (RRAS) Remote Code Execution Vulnerability",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85809",
+   "fecha": "2026-12-28T16:00Z",
+   "cves": [
+    "CVE-2026-85809"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0105,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "CVE-2026-85814 Microsoft Windows Media Foundation Remote Code Execution Vulnerability",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85814",
+   "fecha": "2026-12-28T16:00Z",
+   "cves": [
+    "CVE-2026-85814"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0105,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "CVE-2026-85829 Windows Wired AutoConfig Service Elevation of Privilege Vulnerability",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85829",
+   "fecha": "2026-12-28T16:00Z",
+   "cves": [
+    "CVE-2026-85829"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0035,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "CVE-2026-85834 Windows TCP/IP Elevation of Privilege Vulnerability",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85834",
+   "fecha": "2026-12-28T16:00Z",
+   "cves": [
+    "CVE-2026-85834"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0025,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "CVE-2026-70167 Windows Domain Name Service Remote Code Execution Vulnerability",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70167",
+   "fecha": "2026-12-28T16:00Z",
+   "cves": [
+    "CVE-2026-70167"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0098,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "CVE-2026-96921 Windows Message Queuing Queue Manager Information Disclosure Vulnerability",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96921",
+   "fecha": "2026-12-28T16:00Z",
+   "cves": [
+    "CVE-2026-96921"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0039,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "CVE-2026-70294 Win32k Information Disclosure Vulnerability",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70294",
+   "fecha": "2026-12-28T16:00Z",
+   "cves": [
+    "CVE-2026-70294"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0046,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "CVE-2026-69577 Microsoft Azure Attestation service and Device Health Attestation Service Information Disclosure Vulnerability",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69577",
+   "fecha": "2026-12-28T16:00Z",
+   "cves": [
+    "CVE-2026-69577"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0107,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "CVE-2026-83634 Windows BitLocker Elevation of Privilege Vulnerability",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83634",
+   "fecha": "2026-12-28T16:00Z",
+   "cves": [
+    "CVE-2026-83634"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0035,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "CVE-2026-83685 Windows Internet Key Exchange (IKE) Extension Denial of Service Vulnerability",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83685",
+   "fecha": "2026-12-28T16:00Z",
+   "cves": [
+    "CVE-2026-83685"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0129,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "CVE-2026-83895 Windows Win32 Kernel Subsystem Elevation of Privilege Vulnerability",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83895",
+   "fecha": "2026-12-28T16:00Z",
+   "cves": [
+    "CVE-2026-83895"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.005,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "CVE-2026-83904 HID Parser Library Information Disclosure Vulnerability",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83904",
+   "fecha": "2026-12-28T16:00Z",
+   "cves": [
+    "CVE-2026-83904"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0042,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "CVE-2026-88134 Windows Kernel Elevation of Privilege Vulnerability",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-88134",
+   "fecha": "2026-12-28T16:00Z",
+   "cves": [
+    "CVE-2026-88134"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0035,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "CVE-2026-88115 Windows Server for NFS Remote Code Execution Vulnerability",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-88115",
+   "fecha": "2026-12-28T16:00Z",
+   "cves": [
+    "CVE-2026-88115"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.007,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "CVE-2026-70054 Windows NetBIOS Elevation of Privilege Vulnerability",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70054",
+   "fecha": "2026-12-28T16:00Z",
+   "cves": [
+    "CVE-2026-70054"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0052,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "CVE-2026-96912 Windows Client License Service Elevation of Privilege Vulnerability",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96912",
+   "fecha": "2026-12-28T16:00Z",
+   "cves": [
+    "CVE-2026-96912"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0035,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "CVE-2026-69675 Windows Network File System Information Disclosure Vulnerability",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69675",
+   "fecha": "2026-12-28T16:00Z",
+   "cves": [
+    "CVE-2026-69675"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0046,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "CVE-2026-108403 Windows Kernel Elevation of Privilege Vulnerability",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-108403",
+   "fecha": "2026-12-28T16:00Z",
+   "cves": [
+    "CVE-2026-108403"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0035,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "CVE-2026-96016 Windows Local Security Authority Subsystem Service (LSASS) Elevation of Privilege Vulnerability",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96016",
+   "fecha": "2026-12-28T16:00Z",
+   "cves": [
+    "CVE-2026-96016"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.003,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "CVE-2026-111294 Microsoft Office Word Remote Code Execution Vulnerability",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-111294",
+   "fecha": "2026-12-28T16:00Z",
+   "cves": [
+    "CVE-2026-111294"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0095,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "CVE-2026-119825 Win32k Information Disclosure Vulnerability",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119825",
+   "fecha": "2026-12-28T16:00Z",
+   "cves": [
+    "CVE-2026-119825"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0046,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "CVE-2026-119829 Windows USB Audio Class driver (usbaudio.sys) Elevation of Privilege Vulnerability",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119829",
+   "fecha": "2026-12-28T16:00Z",
+   "cves": [
+    "CVE-2026-119829"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.005,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "CVE-2026-62801 Microsoft PowerShell Security Feature Bypass Vulnerability",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62801",
+   "fecha": "2026-12-28T16:00Z",
+   "cves": [
+    "CVE-2026-62801"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0079,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "CVE-2026-69368 Windows Overlay Filter Elevation of Privilege Vulnerability",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69368",
+   "fecha": "2026-12-28T16:00Z",
+   "cves": [
+    "CVE-2026-69368"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0037,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "CVE-2026-69532 Windows NTFS Elevation of Privilege Vulnerability",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69532",
+   "fecha": "2026-12-28T16:00Z",
+   "cves": [
+    "CVE-2026-69532"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0035,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "CVE-2026-69470 Connected User Experiences and Telemetry Elevation of Privilege Vulnerability",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69470",
+   "fecha": "2026-12-28T16:00Z",
+   "cves": [
+    "CVE-2026-69470"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0029,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "CVE-2026-69582 Windows Volume Manager Extension Driver Elevation of Privilege Vulnerability",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69582",
+   "fecha": "2026-12-28T16:00Z",
+   "cves": [
+    "CVE-2026-69582"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0035,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "CVE-2026-69572 Windows SMB Client Information Disclosure Vulnerability",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69572",
+   "fecha": "2026-12-28T16:00Z",
+   "cves": [
+    "CVE-2026-69572"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0101,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "CVE-2026-69875 Windows NTFS Elevation of Privilege Vulnerability",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69875",
+   "fecha": "2026-12-28T16:00Z",
+   "cves": [
+    "CVE-2026-69875"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0089,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "CVE-2026-69896 Windows Error Reporting Elevation of Privilege Vulnerability",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69896",
+   "fecha": "2026-12-28T16:00Z",
+   "cves": [
+    "CVE-2026-69896"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0028,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "CVE-2026-70584 Windows Core Messaging Elevation of Privilege Vulnerability",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70584",
+   "fecha": "2026-12-28T16:00Z",
+   "cves": [
+    "CVE-2026-70584"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0031,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "ubuntu",
+   "titulo": "USN-9929-1: curl regression",
+   "enlace": "https://ubuntu.com/security/notices/USN-9929-1",
+   "fecha": "2026-12-28T12:45Z",
+   "cves": [
+    "CVE-2026-8932",
+    "CVE-2026-8286"
+   ],
+   "cves_total": 2,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.004,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "ubuntu",
+   "titulo": "USN-8171-2: Vim regression",
+   "enlace": "https://ubuntu.com/security/notices/USN-8171-2",
+   "fecha": "2026-12-28T12:08Z",
+   "cves": [
+    "CVE-2026-32249",
+    "CVE-2026-33412",
+    "CVE-2026-34982"
+   ],
+   "cves_total": 3,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0096,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "cisa",
+   "titulo": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+   "enlace": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+   "fecha": "2026-12-28T12:00Z",
+   "cves": [
+    "CVE-2026-139968",
+    "CVE-2026-152654",
+    "CVE-2026-155261"
+   ],
+   "cves_total": 3,
+   "texto_explotada": true,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [
+    "CVE-2026-139968",
+    "CVE-2026-152654",
+    "CVE-2026-155261"
+   ],
+   "explotada": true,
+   "critica": true,
+   "cvss_max": 9.3,
+   "epss_max": 0.0223,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "ubuntu",
+   "titulo": "USN-9064-3: Pillow regression",
+   "enlace": "https://ubuntu.com/security/notices/USN-9064-3",
+   "fecha": "2026-12-28T11:31Z",
+   "cves": [
+    "CVE-2026-112901",
+    "CVE-2026-112390",
+    "CVE-2026-112391",
+    "CVE-2026-112392",
+    "CVE-2026-112393",
+    "CVE-2026-112394",
+    "CVE-2026-112395",
+    "CVE-2026-112396",
+    "CVE-2026-112397",
+    "CVE-2026-112398",
+    "CVE-2026-112399",
+    "CVE-2026-112400"
+   ],
+   "cves_total": 39,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0102,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "ubuntu",
+   "titulo": "USN-9888-4: PHP regression",
+   "enlace": "https://ubuntu.com/security/notices/USN-9888-4",
+   "fecha": "2026-12-28T11:03Z",
+   "cves": [
+    "CVE-2026-150728",
+    "CVE-2024-8928",
+    "CVE-2026-128988",
+    "CVE-2026-150387",
+    "CVE-2026-150630",
+    "CVE-2026-150690",
+    "CVE-2026-150691",
+    "CVE-2026-150739",
+    "CVE-2026-151055",
+    "CVE-2026-151056",
+    "CVE-2026-151070",
+    "CVE-2026-151083"
+   ],
+   "cves_total": 14,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0373,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "ubuntu",
+   "titulo": "USN-9928-1: Sudo vulnerabilities",
+   "enlace": "https://ubuntu.com/security/notices/USN-9928-1",
+   "fecha": "2026-12-28T10:30Z",
+   "cves": [
+    "CVE-2026-155025",
+    "CVE-2026-155918"
+   ],
+   "cves_total": 2,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0028,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
   {
    "fuente": "incibe",
    "titulo": "Reflexión insegura en ActiveMQ Classic de Apache",
@@ -388,7 +1443,7 @@
    "explotada": false,
    "critica": false,
    "cvss_max": null,
-   "epss_max": null,
+   "epss_max": 0.0175,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -477,6 +1532,82 @@
     "CVE-2026-160591"
    ],
    "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": 8.5,
+   "epss_max": 0.0082,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "cert_fr_avis",
+   "titulo": "Vulnérabilité dans Forgejo (28 décembre 2026)",
+   "enlace": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1754/",
+   "fecha": "2026-12-28T00:00Z",
+   "cves": [],
+   "cves_total": 0,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "cert_fr_avis",
+   "titulo": "Vulnérabilité dans HestiaCP (28 décembre 2026)",
+   "enlace": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1755/",
+   "fecha": "2026-12-28T00:00Z",
+   "cves": [],
+   "cves_total": 0,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "cert_fr_avis",
+   "titulo": "Multiples vulnérabilités dans easypanel (28 décembre 2026)",
+   "enlace": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1756/",
+   "fecha": "2026-12-28T00:00Z",
+   "cves": [],
+   "cves_total": 0,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "debian",
+   "titulo": "DSA-6734-1 condor - security update",
+   "enlace": "https://lists.debian.org/debian-security-announce/2026/msg00658.html",
+   "fecha": "2026-12-28T00:00Z",
+   "cves": [],
+   "cves_total": 0,
    "texto_explotada": false,
    "texto_critica": false,
    "dia_cero": false,
@@ -657,7 +1788,7 @@
    "kev": [],
    "explotada": false,
    "critica": false,
-   "cvss_max": 8.1,
+   "cvss_max": null,
    "epss_max": 0.0153,
    "exploit_publico": false,
    "exploitdb": null
@@ -928,9 +2059,9 @@
     "CVE-2026-156441"
    ],
    "explotada": true,
-   "critica": true,
-   "cvss_max": 9.1,
-   "epss_max": 0.0162,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0303,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -1312,7 +2443,7 @@
    "explotada": false,
    "critica": false,
    "cvss_max": null,
-   "epss_max": 0.0037,
+   "epss_max": 0.0038,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -1593,8 +2724,8 @@
     "CVE-2026-156442"
    ],
    "explotada": true,
-   "critica": true,
-   "cvss_max": 9.1,
+   "critica": false,
+   "cvss_max": 8.7,
    "epss_max": 0.8246,
    "exploit_publico": false,
    "exploitdb": null
@@ -1810,6 +2941,29 @@
   },
   {
    "fuente": "paloalto",
+   "titulo": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
+   "enlace": "https://security.paloaltonetworks.com/CVE-2026-111497",
+   "fecha": "2026-12-23T00:00Z",
+   "cves": [
+    "CVE-2026-111497"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": true,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [
+    "CVE-2026-111497"
+   ],
+   "explotada": true,
+   "critica": true,
+   "cvss_max": null,
+   "epss_max": 1.0,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "paloalto",
    "titulo": "CVE-2026-109618 Impact of Critical Vulnerabilities in PHP (CVE-2026-109618, CVE-2026-109619) on Palo Alto Networks Products (Severity: CRITICAL)",
    "enlace": "https://security.paloaltonetworks.com/CVE-2026-109618",
    "fecha": "2026-12-23T00:00Z",
@@ -1832,29 +2986,6 @@
    "epss_max": 1.0,
    "exploit_publico": true,
    "exploitdb": 52704
-  },
-  {
-   "fuente": "paloalto",
-   "titulo": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
-   "enlace": "https://security.paloaltonetworks.com/CVE-2026-111497",
-   "fecha": "2026-12-23T00:00Z",
-   "cves": [
-    "CVE-2026-111497"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": true,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [
-    "CVE-2026-111497"
-   ],
-   "explotada": true,
-   "critica": true,
-   "cvss_max": null,
-   "epss_max": 1.0,
-   "exploit_publico": false,
-   "exploitdb": null
   },
   {
    "fuente": "debian",
@@ -2292,90 +3423,6 @@
    "exploitdb": null
   },
   {
-   "fuente": "msrc",
-   "titulo": "Chromium CVE-2026-155255: Non-equivalent data transformation in TrustedWebActivities in Google Chrome on on Android",
-   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155255",
-   "fecha": "2026-12-22T16:00Z",
-   "cves": [
-    "CVE-2026-155255"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0037,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "msrc",
-   "titulo": "Chromium CVE-2026-155252: Integer overflow in Scroll in Google Chrome",
-   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155252",
-   "fecha": "2026-12-22T16:00Z",
-   "cves": [
-    "CVE-2026-155252"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0086,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "msrc",
-   "titulo": "Chromium CVE-2026-155257: Incorrect authorization in Scroll in Google Chrome",
-   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155257",
-   "fecha": "2026-12-22T16:00Z",
-   "cves": [
-    "CVE-2026-155257"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0063,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "msrc",
-   "titulo": "Chromium CVE-2026-155256: UI misrepresentation in Animation in Google Chrome",
-   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155256",
-   "fecha": "2026-12-22T16:00Z",
-   "cves": [
-    "CVE-2026-155256"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0059,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
    "fuente": "ubuntu",
    "titulo": "USN-9892-1: Linux kernel (NVIDIA BaseOS) vulnerabilities",
    "enlace": "https://ubuntu.com/security/notices/USN-9892-1",
@@ -2484,7 +3531,7 @@
    ],
    "explotada": true,
    "critica": false,
-   "cvss_max": 7.0,
+   "cvss_max": null,
    "epss_max": 0.0333,
    "exploit_publico": false,
    "exploitdb": null
@@ -2643,426 +3690,6 @@
    "exploitdb": null
   },
   {
-   "fuente": "msrc",
-   "titulo": "Chromium CVE-2026-141906: Out of bounds read in FileSystem in Google Chrome",
-   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141906",
-   "fecha": "2026-12-22T08:30Z",
-   "cves": [
-    "CVE-2026-141906"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0029,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "msrc",
-   "titulo": "Chromium CVE-2026-141900: Out of bounds read in Network in Google Chrome",
-   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141900",
-   "fecha": "2026-12-22T08:29Z",
-   "cves": [
-    "CVE-2026-141900"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0019,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "msrc",
-   "titulo": "Chromium CVE-2026-141891: Information leak in Input in Google Chrome",
-   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141891",
-   "fecha": "2026-12-22T08:29Z",
-   "cves": [
-    "CVE-2026-141891"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0056,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "msrc",
-   "titulo": "Chromium CVE-2026-141889: Use after free in Plugins in Google Chrome",
-   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141889",
-   "fecha": "2026-12-22T08:29Z",
-   "cves": [
-    "CVE-2026-141889"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0049,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "msrc",
-   "titulo": "Chromium CVE-2026-141884: Use after free in FedCM in Google Chrome",
-   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141884",
-   "fecha": "2026-12-22T08:29Z",
-   "cves": [
-    "CVE-2026-141884"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0048,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "msrc",
-   "titulo": "Chromium CVE-2026-141882: Use after free in Input in Google Chrome",
-   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141882",
-   "fecha": "2026-12-22T08:29Z",
-   "cves": [
-    "CVE-2026-141882"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0043,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "msrc",
-   "titulo": "Chromium CVE-2026-141881: Use after free in Animation in Google Chrome",
-   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141881",
-   "fecha": "2026-12-22T08:29Z",
-   "cves": [
-    "CVE-2026-141881"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0043,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "msrc",
-   "titulo": "Chromium CVE-2026-141879: Use after free in GarbageCollection in Google Chrome",
-   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141879",
-   "fecha": "2026-12-22T08:29Z",
-   "cves": [
-    "CVE-2026-141879"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0042,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "msrc",
-   "titulo": "Chromium CVE-2026-141872: Buffer overflow in V8 in Google Chrome",
-   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141872",
-   "fecha": "2026-12-22T08:29Z",
-   "cves": [
-    "CVE-2026-141872"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0046,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "msrc",
-   "titulo": "Chromium CVE-2026-141859: Use after free in FedCM in Google Chrome",
-   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141859",
-   "fecha": "2026-12-22T08:29Z",
-   "cves": [
-    "CVE-2026-141859"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0047,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "msrc",
-   "titulo": "Chromium CVE-2026-141849: Uninitialized resource in GPU in Google Chrome on on Windows",
-   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141849",
-   "fecha": "2026-12-22T08:28Z",
-   "cves": [
-    "CVE-2026-141849"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0028,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "msrc",
-   "titulo": "Chromium CVE-2026-141843: Use after free in PDF in Google Chrome",
-   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141843",
-   "fecha": "2026-12-22T08:28Z",
-   "cves": [
-    "CVE-2026-141843"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0039,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "msrc",
-   "titulo": "Chromium CVE-2026-141782: Use after free in Bluetooth in Google Chrome",
-   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141782",
-   "fecha": "2026-12-22T08:28Z",
-   "cves": [
-    "CVE-2026-141782"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0047,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "msrc",
-   "titulo": "Chromium CVE-2026-141774: Use after free in Safebrowsing in Google Chrome",
-   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141774",
-   "fecha": "2026-12-22T08:28Z",
-   "cves": [
-    "CVE-2026-141774"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0073,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "msrc",
-   "titulo": "Chromium CVE-2026-141766: Use after free in Network in Google Chrome",
-   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141766",
-   "fecha": "2026-12-22T08:28Z",
-   "cves": [
-    "CVE-2026-141766"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0042,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "msrc",
-   "titulo": "Chromium CVE-2026-141760: Out of bounds write in Loader in Google Chrome",
-   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141760",
-   "fecha": "2026-12-22T08:28Z",
-   "cves": [
-    "CVE-2026-141760"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0042,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "msrc",
-   "titulo": "Chromium CVE-2026-141726: Out of bounds read in FileSystem in Google Chrome",
-   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141726",
-   "fecha": "2026-12-22T08:28Z",
-   "cves": [
-    "CVE-2026-141726"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0027,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "msrc",
-   "titulo": "Chromium CVE-2026-141714: Use after free in FedCM in Google Chrome",
-   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141714",
-   "fecha": "2026-12-22T08:28Z",
-   "cves": [
-    "CVE-2026-141714"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0042,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "msrc",
-   "titulo": "Chromium CVE-2026-141701: Use after free in Chromoting in Google Chrome",
-   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141701",
-   "fecha": "2026-12-22T08:28Z",
-   "cves": [
-    "CVE-2026-141701"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0069,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "msrc",
-   "titulo": "Chromium CVE-2026-141687: Use after free in SVG in Google Chrome",
-   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141687",
-   "fecha": "2026-12-22T08:28Z",
-   "cves": [
-    "CVE-2026-141687"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0041,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
    "fuente": "securityweek",
    "titulo": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
    "enlace": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
@@ -3080,7 +3707,7 @@
    ],
    "explotada": true,
    "critica": false,
-   "cvss_max": 7.0,
+   "cvss_max": null,
    "epss_max": 0.0184,
    "exploit_publico": false,
    "exploitdb": null
@@ -3103,7 +3730,7 @@
    ],
    "explotada": true,
    "critica": false,
-   "cvss_max": 7.0,
+   "cvss_max": null,
    "epss_max": 0.0184,
    "exploit_publico": false,
    "exploitdb": null
@@ -3232,193 +3859,6 @@
    "critica": false,
    "cvss_max": null,
    "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "cisco",
-   "titulo": "Vulnerabilities in nginx Affecting Cisco Products: November 2026",
-   "enlace": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
-   "fecha": "2026-12-21T21:31Z",
-   "cves": [
-    "CVE-2026-113425",
-    "CVE-2026-121810",
-    "CVE-2026-123007",
-    "CVE-2026-123633",
-    "CVE-2026-123634"
-   ],
-   "cves_total": 5,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.9065,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "thehackernews",
-   "titulo": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
-   "enlace": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
-   "fecha": "2026-12-21T18:09Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "cert_eu",
-   "titulo": "2026-029: Critical Vulnerability in Keycloak",
-   "enlace": "https://cert.europa.eu/publications/security-advisories/2026-029/",
-   "fecha": "2026-12-21T16:48Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": true,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": true,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "ubuntu",
-   "titulo": "USN-9847-2: Linux kernel (Raspberry Pi) vulnerabilities",
-   "enlace": "https://ubuntu.com/security/notices/USN-9847-2",
-   "fecha": "2026-12-21T15:49Z",
-   "cves": [
-    "CVE-2022-0480",
-    "CVE-2022-50300",
-    "CVE-2025-38676",
-    "CVE-2026-53266",
-    "CVE-2026-64320"
-   ],
-   "cves_total": 5,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [
-    "CVE-2026-53266"
-   ],
-   "explotada": true,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0093,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "ubuntu",
-   "titulo": "USN-9782-2: jq vulnerabilities",
-   "enlace": "https://ubuntu.com/security/notices/USN-9782-2",
-   "fecha": "2026-12-21T14:53Z",
-   "cves": [
-    "CVE-2026-40612",
-    "CVE-2026-47770",
-    "CVE-2026-43894",
-    "CVE-2026-54679",
-    "CVE-2025-9403"
-   ],
-   "cves_total": 5,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0026,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "ubuntu",
-   "titulo": "USN-9888-1: PHP vulnerabilities",
-   "enlace": "https://ubuntu.com/security/notices/USN-9888-1",
-   "fecha": "2026-12-21T13:49Z",
-   "cves": [
-    "CVE-2024-8928",
-    "CVE-2026-128988",
-    "CVE-2026-150387",
-    "CVE-2026-150630",
-    "CVE-2026-150690",
-    "CVE-2026-150691",
-    "CVE-2026-150728",
-    "CVE-2026-150739",
-    "CVE-2026-151055",
-    "CVE-2026-151056",
-    "CVE-2026-151070",
-    "CVE-2026-151083"
-   ],
-   "cves_total": 14,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0373,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "securityweek",
-   "titulo": "Max-Severity Vulnerabilities Patched in Apache Traffic Server",
-   "enlace": "https://www.securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server/",
-   "fecha": "2026-12-21T13:10Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "seguinfo",
-   "titulo": "Google descubre una nueva forma de activar una vulnerabilidad crítica en el kernel de Linux (CVE-2026-98432)",
-   "enlace": "http://blog.segu-info.com.ar/2026/12/google-descubre-una-nueva-forma-de.html",
-   "fecha": "2026-12-21T12:58Z",
-   "cves": [
-    "CVE-2026-98432"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": true,
-   "dia_cero": false,
-   "sin_parche": true,
-   "kev": [],
-   "explotada": false,
-   "critica": true,
-   "cvss_max": null,
-   "epss_max": 0.8479,
    "exploit_publico": false,
    "exploitdb": null
   }
