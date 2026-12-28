@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-28 00:42",
+ "generado_utc": "2026-12-28 10:55",
  "ventana_dias": 7,
  "tipos": {
   "fabricante": "Fabricantes",
@@ -15,7 +15,7 @@
    "idioma": "es",
    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/feed",
    "estado": "ok",
-   "avisos": 7
+   "avisos": 6
   },
   {
    "id": "incibe_sci",
@@ -24,7 +24,7 @@
    "idioma": "es",
    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/feed",
    "estado": "ok",
-   "avisos": 4
+   "avisos": 2
   },
   {
    "id": "cisa",
@@ -222,7 +222,7 @@
    "idioma": "en",
    "url": "https://feeds.feedburner.com/TheHackersNews",
    "estado": "ok",
-   "avisos": 19
+   "avisos": 23
   },
   {
    "id": "bleeping",
@@ -231,7 +231,7 @@
    "idioma": "en",
    "url": "https://www.bleepingcomputer.com/feed/",
    "estado": "ok",
-   "avisos": 9
+   "avisos": 8
   },
   {
    "id": "securityweek",
@@ -240,22 +240,22 @@
    "idioma": "en",
    "url": "https://www.securityweek.com/feed/",
    "estado": "ok",
-   "avisos": 8
+   "avisos": 9
   }
  ],
  "resumen": {
-  "avisos": 140,
+  "avisos": 141,
   "por_tipo": {
-   "fabricante": 78,
-   "noticia": 40,
-   "cert": 22
+   "cert": 19,
+   "noticia": 44,
+   "fabricante": 78
   },
-  "explotados": 22,
-  "dia_cero": 10,
+  "explotados": 20,
+  "dia_cero": 11,
   "sin_parche": 5,
-  "criticos": 17,
+  "criticos": 18,
   "exploit_publico": 1,
-  "cves_citados": 188,
+  "cves_citados": 186,
   "fuentes_ok": 26,
   "fuentes_total": 26
  },
@@ -310,18 +310,6 @@
    "ultimo": "2026-12-24T02:19Z"
   },
   {
-   "cve": "CVE-2026-142748",
-   "fuentes": [
-    "incibe_sci",
-    "msrc"
-   ],
-   "avisos": 3,
-   "kev": true,
-   "cvss": null,
-   "epss": 0.9984,
-   "ultimo": "2026-12-23T16:00Z"
-  },
-  {
    "cve": "CVE-2026-151113",
    "fuentes": [
     "incibe",
@@ -334,16 +322,16 @@
    "ultimo": "2026-12-24T02:19Z"
   },
   {
-   "cve": "CVE-2026-111497",
+   "cve": "CVE-2026-142748",
    "fuentes": [
     "incibe_sci",
-    "paloalto"
+    "msrc"
    ],
    "avisos": 2,
    "kev": true,
    "cvss": null,
-   "epss": 0.99999,
-   "ultimo": "2026-12-23T00:00Z"
+   "epss": 0.9984,
+   "ultimo": "2026-12-23T16:00Z"
   },
   {
    "cve": "CVE-2026-150691",
@@ -380,21 +368,127 @@
    "cvss": 9.1,
    "epss": 0.01624,
    "ultimo": "2026-12-24T05:48Z"
-  },
-  {
-   "cve": "CVE-2026-98432",
-   "fuentes": [
-    "incibe_sci",
-    "seguinfo"
-   ],
-   "avisos": 2,
-   "kev": false,
-   "cvss": null,
-   "epss": 0.84795,
-   "ultimo": "2026-12-21T12:58Z"
   }
  ],
  "avisos": [
+  {
+   "fuente": "incibe",
+   "titulo": "Reflexión insegura en ActiveMQ Classic de Apache",
+   "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/reflexion-insegura-en-activemq-classic-de-apache",
+   "fecha": "2026-12-28T09:01Z",
+   "cves": [
+    "CVE-2026-149118"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "securityweek",
+   "titulo": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+   "enlace": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
+   "fecha": "2026-12-28T07:27Z",
+   "cves": [],
+   "cves_total": 0,
+   "texto_explotada": true,
+   "texto_critica": false,
+   "dia_cero": true,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": true,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "thehackernews",
+   "titulo": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+   "enlace": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+   "fecha": "2026-12-28T05:46Z",
+   "cves": [],
+   "cves_total": 0,
+   "texto_explotada": false,
+   "texto_critica": true,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": true,
+   "cvss_max": null,
+   "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "thehackernews",
+   "titulo": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+   "enlace": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+   "fecha": "2026-12-28T04:16Z",
+   "cves": [],
+   "cves_total": 0,
+   "texto_explotada": false,
+   "texto_critica": true,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": true,
+   "cvss_max": null,
+   "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "thehackernews",
+   "titulo": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+   "enlace": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+   "fecha": "2026-12-28T03:49Z",
+   "cves": [],
+   "cves_total": 0,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "thehackernews",
+   "titulo": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+   "enlace": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+   "fecha": "2026-12-28T03:04Z",
+   "cves": [
+    "CVE-2026-160591"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
   {
    "fuente": "debian",
    "titulo": "DSA-6733-1 emacs - security update",
@@ -3325,116 +3419,6 @@
    "critica": true,
    "cvss_max": null,
    "epss_max": 0.8479,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "incibe",
-   "titulo": "Múltiples vulnerabilidades en productos de HPE",
-   "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-hpe-6",
-   "fecha": "2026-12-21T09:13Z",
-   "cves": [
-    "CVE-2026-155706",
-    "CVE-2026-97631"
-   ],
-   "cves_total": 2,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0176,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "incibe",
-   "titulo": "Uso de una semilla predecible en productos de ConnectWise",
-   "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/uso-de-una-semilla-predecible-en-productos-de-connectwise",
-   "fecha": "2026-12-21T09:07Z",
-   "cves": [
-    "CVE-2026-155756"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0109,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "incibe_sci",
-   "titulo": "Inyección de código en productos de Schneider Electric",
-   "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/inyeccion-de-codigo-en-productos-de-schneider-electric",
-   "fecha": "2026-12-21T08:57Z",
-   "cves": [
-    "CVE-2026-142748"
-   ],
-   "cves_total": 1,
-   "texto_explotada": true,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [
-    "CVE-2026-142748"
-   ],
-   "explotada": true,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.9984,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "incibe_sci",
-   "titulo": "Múltiples vulnerabilidades en productos de Bosch",
-   "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-bosch-3",
-   "fecha": "2026-12-21T08:42Z",
-   "cves": [
-    "CVE-2026-111497",
-    "CVE-2026-98432",
-    "CVE-2026-84854"
-   ],
-   "cves_total": 3,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [
-    "CVE-2026-111497"
-   ],
-   "explotada": true,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 1.0,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "bleeping",
-   "titulo": "Critical Keycloak flaw reportedly exploited to hijack accounts",
-   "enlace": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
-   "fecha": "2026-12-21T03:53Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": true,
-   "texto_critica": true,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": true,
-   "critica": true,
-   "cvss_max": null,
-   "epss_max": null,
    "exploit_publico": false,
    "exploitdb": null
   }
