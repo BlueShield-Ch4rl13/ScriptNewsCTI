@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-27 19:35",
+ "generado_utc": "2026-12-28 00:42",
  "ventana_dias": 7,
  "tipos": {
   "fabricante": "Fabricantes",
@@ -14,9 +14,8 @@
    "tipo": "cert",
    "idioma": "es",
    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/feed",
-   "estado": "error",
-   "avisos": 7,
-   "detalle": "ConnectionError: HTTPSConnectionPool(host='www.incibe.es', port=443): Read timed out."
+   "estado": "ok",
+   "avisos": 7
   },
   {
    "id": "incibe_sci",
@@ -133,7 +132,7 @@
    "idioma": "en",
    "url": "https://cert-portal.siemens.com/productcert/rss/advisories.atom",
    "estado": "ok",
-   "avisos": 1
+   "avisos": 0
   },
   {
    "id": "gitlab",
@@ -160,7 +159,7 @@
    "idioma": "en",
    "url": "https://www.debian.org/security/dsa-long",
    "estado": "ok",
-   "avisos": 7
+   "avisos": 6
   },
   {
    "id": "zdi",
@@ -245,19 +244,19 @@
   }
  ],
  "resumen": {
-  "avisos": 142,
+  "avisos": 140,
   "por_tipo": {
+   "fabricante": 78,
    "noticia": 40,
-   "fabricante": 80,
    "cert": 22
   },
   "explotados": 22,
   "dia_cero": 10,
   "sin_parche": 5,
-  "criticos": 18,
+  "criticos": 17,
   "exploit_publico": 1,
-  "cves_citados": 198,
-  "fuentes_ok": 25,
+  "cves_citados": 188,
+  "fuentes_ok": 26,
   "fuentes_total": 26
  },
  "mas_citados": [
@@ -396,6 +395,25 @@
   }
  ],
  "avisos": [
+  {
+   "fuente": "debian",
+   "titulo": "DSA-6733-1 emacs - security update",
+   "enlace": "https://lists.debian.org/debian-security-announce/2026/msg00657.html",
+   "fecha": "2026-12-27T00:00Z",
+   "cves": [],
+   "cves_total": 0,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
   {
    "fuente": "bleeping",
    "titulo": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
@@ -3347,8 +3365,8 @@
    "sin_parche": false,
    "kev": [],
    "explotada": false,
-   "critica": true,
-   "cvss_max": 9.8,
+   "critica": false,
+   "cvss_max": null,
    "epss_max": 0.0109,
    "exploit_publico": false,
    "exploitdb": null
@@ -3417,76 +3435,6 @@
    "critica": true,
    "cvss_max": null,
    "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "siemens",
-   "titulo": "SSA-810379 V1.3 (Last Update: 2026-12-21): Java4Shell Vulnerability in Siemens Products",
-   "enlace": "https://cert-portal.siemens.com/productcert/html/ssa-810379.html",
-   "fecha": "2026-12-21T00:00Z",
-   "cves": [
-    "CVE-2026-114938"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.8615,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "debian",
-   "titulo": "DSA-6728-1 webkit2gtk - security update",
-   "enlace": "https://lists.debian.org/debian-security-announce/2026/msg00651.html",
-   "fecha": "2026-12-21T00:00Z",
-   "cves": [
-    "CVE-2026-112702",
-    "CVE-2026-113949",
-    "CVE-2026-132500",
-    "CVE-2026-146739",
-    "CVE-2026-154236"
-   ],
-   "cves_total": 5,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0049,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "debian",
-   "titulo": "DSA-6727-1 sudo - security update",
-   "enlace": "https://lists.debian.org/debian-security-announce/2026/msg00650.html",
-   "fecha": "2026-12-21T00:00Z",
-   "cves": [
-    "CVE-2026-149763",
-    "CVE-2026-150135",
-    "CVE-2026-155918",
-    "CVE-2026-155025"
-   ],
-   "cves_total": 4,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.013,
    "exploit_publico": false,
    "exploitdb": null
   }
