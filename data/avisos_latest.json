@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-28 22:06",
+ "generado_utc": "2026-12-29 05:45",
  "ventana_dias": 7,
  "tipos": {
   "fabricante": "Fabricantes",
@@ -60,7 +60,7 @@
    "idioma": "fr",
    "url": "https://www.cert.ssi.gouv.fr/avis/feed/",
    "estado": "ok",
-   "avisos": 10
+   "avisos": 6
   },
   {
    "id": "certcc",
@@ -159,7 +159,7 @@
    "idioma": "en",
    "url": "https://www.debian.org/security/dsa-long",
    "estado": "ok",
-   "avisos": 7
+   "avisos": 6
   },
   {
    "id": "zdi",
@@ -222,7 +222,7 @@
    "idioma": "en",
    "url": "https://feeds.feedburner.com/TheHackersNews",
    "estado": "ok",
-   "avisos": 24
+   "avisos": 26
   },
   {
    "id": "bleeping",
@@ -244,35 +244,22 @@
   }
  ],
  "resumen": {
-  "avisos": 162,
+  "avisos": 159,
   "por_tipo": {
-   "noticia": 44,
-   "fabricante": 96,
-   "cert": 22
+   "noticia": 46,
+   "fabricante": 95,
+   "cert": 18
   },
   "explotados": 21,
   "dia_cero": 12,
-  "sin_parche": 6,
+  "sin_parche": 7,
   "criticos": 15,
   "exploit_publico": 1,
-  "cves_citados": 208,
+  "cves_citados": 196,
   "fuentes_ok": 26,
   "fuentes_total": 26
  },
  "mas_citados": [
-  {
-   "cve": "CVE-2026-145459",
-   "fuentes": [
-    "cisa",
-    "securityweek",
-    "thehackernews"
-   ],
-   "avisos": 3,
-   "kev": true,
-   "cvss": null,
-   "epss": 0.01835,
-   "ultimo": "2026-12-22T12:00Z"
-  },
   {
    "cve": "CVE-2026-128988",
    "fuentes": [
@@ -334,6 +321,18 @@
    "ultimo": "2026-12-23T16:00Z"
   },
   {
+   "cve": "CVE-2026-145459",
+   "fuentes": [
+    "cisa",
+    "securityweek"
+   ],
+   "avisos": 2,
+   "kev": true,
+   "cvss": null,
+   "epss": 0.01835,
+   "ultimo": "2026-12-22T12:00Z"
+  },
+  {
    "cve": "CVE-2026-150691",
    "fuentes": [
     "incibe",
@@ -371,6 +370,63 @@
   }
  ],
  "avisos": [
+  {
+   "fuente": "thehackernews",
+   "titulo": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+   "enlace": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+   "fecha": "2026-12-29T04:18Z",
+   "cves": [],
+   "cves_total": 0,
+   "texto_explotada": true,
+   "texto_critica": false,
+   "dia_cero": true,
+   "sin_parche": true,
+   "kev": [],
+   "explotada": true,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "thehackernews",
+   "titulo": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+   "enlace": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+   "fecha": "2026-12-29T03:36Z",
+   "cves": [],
+   "cves_total": 0,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "thehackernews",
+   "titulo": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+   "enlace": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+   "fecha": "2026-12-29T03:01Z",
+   "cves": [],
+   "cves_total": 0,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
   {
    "fuente": "bleeping",
    "titulo": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
@@ -1586,6 +1642,25 @@
    "fuente": "cert_fr_avis",
    "titulo": "Multiples vulnérabilités dans easypanel (28 décembre 2026)",
    "enlace": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1756/",
+   "fecha": "2026-12-28T00:00Z",
+   "cves": [],
+   "cves_total": 0,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "debian",
+   "titulo": "DSA-6735-1 mariadb - security update",
+   "enlace": "https://lists.debian.org/debian-security-announce/2026/msg00659.html",
    "fecha": "2026-12-28T00:00Z",
    "cves": [],
    "cves_total": 0,
@@ -2941,29 +3016,6 @@
   },
   {
    "fuente": "paloalto",
-   "titulo": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
-   "enlace": "https://security.paloaltonetworks.com/CVE-2026-111497",
-   "fecha": "2026-12-23T00:00Z",
-   "cves": [
-    "CVE-2026-111497"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": true,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [
-    "CVE-2026-111497"
-   ],
-   "explotada": true,
-   "critica": true,
-   "cvss_max": null,
-   "epss_max": 1.0,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "paloalto",
    "titulo": "CVE-2026-109618 Impact of Critical Vulnerabilities in PHP (CVE-2026-109618, CVE-2026-109619) on Palo Alto Networks Products (Severity: CRITICAL)",
    "enlace": "https://security.paloaltonetworks.com/CVE-2026-109618",
    "fecha": "2026-12-23T00:00Z",
@@ -2986,6 +3038,29 @@
    "epss_max": 1.0,
    "exploit_publico": true,
    "exploitdb": 52704
+  },
+  {
+   "fuente": "paloalto",
+   "titulo": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
+   "enlace": "https://security.paloaltonetworks.com/CVE-2026-111497",
+   "fecha": "2026-12-23T00:00Z",
+   "cves": [
+    "CVE-2026-111497"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": true,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [
+    "CVE-2026-111497"
+   ],
+   "explotada": true,
+   "critica": true,
+   "cvss_max": null,
+   "epss_max": 1.0,
+   "exploit_publico": false,
+   "exploitdb": null
   },
   {
    "fuente": "debian",
@@ -3709,156 +3784,6 @@
    "critica": false,
    "cvss_max": null,
    "epss_max": 0.0184,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "thehackernews",
-   "titulo": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-   "enlace": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
-   "fecha": "2026-12-22T02:39Z",
-   "cves": [
-    "CVE-2026-145459"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": true,
-   "sin_parche": false,
-   "kev": [
-    "CVE-2026-145459"
-   ],
-   "explotada": true,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0184,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "cert_fr_avis",
-   "titulo": "Vulnérabilité dans PingIdentity PingAM (22 décembre 2026)",
-   "enlace": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1747/",
-   "fecha": "2026-12-22T00:00Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "cert_fr_avis",
-   "titulo": "Multiples vulnérabilités dans les produits Apple (22 décembre 2026)",
-   "enlace": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1748/",
-   "fecha": "2026-12-22T00:00Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "cert_fr_avis",
-   "titulo": "Vulnérabilité dans les produits Vitejs (22 décembre 2026)",
-   "enlace": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1749/",
-   "fecha": "2026-12-22T00:00Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "cert_fr_avis",
-   "titulo": "Vulnérabilité dans les produits Carel (22 décembre 2026)",
-   "enlace": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1750/",
-   "fecha": "2026-12-22T00:00Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "debian",
-   "titulo": "DSA-6730-1 lemonldap-ng - security update",
-   "enlace": "https://lists.debian.org/debian-security-announce/2026/msg00653.html",
-   "fecha": "2026-12-22T00:00Z",
-   "cves": [
-    "CVE-2026-129497",
-    "CVE-2026-129498",
-    "CVE-2026-129499",
-    "CVE-2026-135672",
-    "CVE-2026-135680",
-    "CVE-2026-156971",
-    "CVE-2026-156972",
-    "CVE-2026-156973",
-    "CVE-2026-156974",
-    "CVE-2026-156975",
-    "CVE-2026-156976",
-    "CVE-2026-156977"
-   ],
-   "cves_total": 19,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0084,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "debian",
-   "titulo": "DSA-6729-1 mediawiki - security update",
-   "enlace": "https://lists.debian.org/debian-security-announce/2026/msg00652.html",
-   "fecha": "2026-12-22T00:00Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
    "exploit_publico": false,
    "exploitdb": null
   }
