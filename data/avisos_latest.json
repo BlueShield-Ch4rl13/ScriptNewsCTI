@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-30 04:45",
+ "generado_utc": "2026-12-30 13:43",
  "ventana_dias": 7,
  "tipos": {
   "fabricante": "Fabricantes",
@@ -15,7 +15,7 @@
    "idioma": "es",
    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/feed",
    "estado": "ok",
-   "avisos": 4
+   "avisos": 2
   },
   {
    "id": "incibe_sci",
@@ -24,7 +24,7 @@
    "idioma": "es",
    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/feed",
    "estado": "ok",
-   "avisos": 2
+   "avisos": 0
   },
   {
    "id": "cisa",
@@ -33,7 +33,7 @@
    "idioma": "en",
    "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
    "estado": "ok",
-   "avisos": 3
+   "avisos": 2
   },
   {
    "id": "cert_eu",
@@ -60,7 +60,7 @@
    "idioma": "fr",
    "url": "https://www.cert.ssi.gouv.fr/avis/feed/",
    "estado": "ok",
-   "avisos": 4
+   "avisos": 7
   },
   {
    "id": "certcc",
@@ -150,7 +150,7 @@
    "idioma": "en",
    "url": "https://ubuntu.com/security/notices/rss.xml",
    "estado": "ok",
-   "avisos": 29
+   "avisos": 32
   },
   {
    "id": "debian",
@@ -222,7 +222,7 @@
    "idioma": "en",
    "url": "https://feeds.feedburner.com/TheHackersNews",
    "estado": "ok",
-   "avisos": 28
+   "avisos": 27
   },
   {
    "id": "bleeping",
@@ -231,7 +231,7 @@
    "idioma": "en",
    "url": "https://www.bleepingcomputer.com/feed/",
    "estado": "ok",
-   "avisos": 11
+   "avisos": 12
   },
   {
    "id": "securityweek",
@@ -240,26 +240,50 @@
    "idioma": "en",
    "url": "https://www.securityweek.com/feed/",
    "estado": "ok",
-   "avisos": 9
+   "avisos": 8
   }
  ],
  "resumen": {
   "avisos": 157,
   "por_tipo": {
-   "noticia": 51,
-   "fabricante": 92,
-   "cert": 14
+   "fabricante": 95,
+   "noticia": 50,
+   "cert": 12
   },
-  "explotados": 24,
-  "dia_cero": 13,
-  "sin_parche": 9,
+  "explotados": 20,
+  "dia_cero": 10,
+  "sin_parche": 11,
   "criticos": 12,
   "exploit_publico": 0,
-  "cves_citados": 183,
+  "cves_citados": 196,
   "fuentes_ok": 26,
   "fuentes_total": 26
  },
  "mas_citados": [
+  {
+   "cve": "CVE-2026-139281",
+   "fuentes": [
+    "seguinfo",
+    "ubuntu"
+   ],
+   "avisos": 7,
+   "kev": false,
+   "cvss": null,
+   "epss": 0.01625,
+   "ultimo": "2026-12-30T12:30Z"
+  },
+  {
+   "cve": "CVE-2020-15175",
+   "fuentes": [
+    "cisa",
+    "thehackernews"
+   ],
+   "avisos": 2,
+   "kev": true,
+   "cvss": null,
+   "epss": 0.69859,
+   "ultimo": "2026-12-30T05:18Z"
+  },
   {
    "cve": "CVE-2026-126983",
    "fuentes": [
@@ -273,52 +297,16 @@
    "ultimo": "2026-12-29T13:30Z"
   },
   {
-   "cve": "CVE-2026-142748",
+   "cve": "CVE-2026-157642",
    "fuentes": [
-    "incibe_sci",
-    "msrc"
-   ],
-   "avisos": 2,
-   "kev": true,
-   "cvss": null,
-   "epss": 0.9984,
-   "ultimo": "2026-12-23T16:00Z"
-  },
-  {
-   "cve": "CVE-2026-149358",
-   "fuentes": [
-    "cisa",
-    "incibe_sci"
-   ],
-   "avisos": 2,
-   "kev": true,
-   "cvss": null,
-   "epss": null,
-   "ultimo": "2026-12-29T12:00Z"
-  },
-  {
-   "cve": "CVE-2026-155101",
-   "fuentes": [
-    "incibe",
+    "seguinfo",
     "thehackernews"
    ],
    "avisos": 2,
    "kev": false,
    "cvss": null,
-   "epss": 0.08832,
-   "ultimo": "2026-12-23T16:09Z"
-  },
-  {
-   "cve": "CVE-2026-156441",
-   "fuentes": [
-    "cisa",
-    "thehackernews"
-   ],
-   "avisos": 2,
-   "kev": true,
-   "cvss": null,
-   "epss": 0.03033,
-   "ultimo": "2026-12-24T05:48Z"
+   "epss": 0.00295,
+   "ultimo": "2026-12-30T12:30Z"
   },
   {
    "cve": "CVE-2026-81735",
@@ -334,6 +322,283 @@
   }
  ],
  "avisos": [
+  {
+   "fuente": "ubuntu",
+   "titulo": "USN-9939-1: Linux kernel (Real-time) vulnerabilities",
+   "enlace": "https://ubuntu.com/security/notices/USN-9939-1",
+   "fecha": "2026-12-30T13:07Z",
+   "cves": [
+    "CVE-2026-100002",
+    "CVE-2026-100003",
+    "CVE-2026-100004",
+    "CVE-2026-100005",
+    "CVE-2026-100006",
+    "CVE-2026-100007",
+    "CVE-2026-100008",
+    "CVE-2026-100009",
+    "CVE-2026-100010",
+    "CVE-2026-100011",
+    "CVE-2026-100012",
+    "CVE-2026-100013"
+   ],
+   "cves_total": 2554,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0022,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "ubuntu",
+   "titulo": "USN-9940-1: Linux kernel (Real-time) vulnerabilities",
+   "enlace": "https://ubuntu.com/security/notices/USN-9940-1",
+   "fecha": "2026-12-30T13:07Z",
+   "cves": [
+    "CVE-2026-100015",
+    "CVE-2026-100016",
+    "CVE-2026-100017",
+    "CVE-2026-100018",
+    "CVE-2026-100019",
+    "CVE-2026-100020",
+    "CVE-2026-100021",
+    "CVE-2026-100022",
+    "CVE-2026-100023",
+    "CVE-2026-100024",
+    "CVE-2026-100025",
+    "CVE-2026-100026"
+   ],
+   "cves_total": 1120,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0057,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "ubuntu",
+   "titulo": "USN-9897-2: Linux kernel (Real-time) vulnerabilities",
+   "enlace": "https://ubuntu.com/security/notices/USN-9897-2",
+   "fecha": "2026-12-30T13:06Z",
+   "cves": [
+    "CVE-2026-100015",
+    "CVE-2026-100016",
+    "CVE-2026-100017",
+    "CVE-2026-100018",
+    "CVE-2026-100019",
+    "CVE-2026-100020",
+    "CVE-2026-100021",
+    "CVE-2026-100022",
+    "CVE-2026-100023",
+    "CVE-2026-100024",
+    "CVE-2026-100025",
+    "CVE-2026-100026"
+   ],
+   "cves_total": 855,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0057,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "bleeping",
+   "titulo": "26-year-old Linux glibc flaw gives hackers root on most distros",
+   "enlace": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+   "fecha": "2026-12-30T12:51Z",
+   "cves": [],
+   "cves_total": 0,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "seguinfo",
+   "titulo": "BunkerBuster: (otra) vulnerabilidad de 12 años en Linux permite eludir el firewall IPv6",
+   "enlace": "http://blog.segu-info.com.ar/2026/12/bunkerbuster-otra-vulnerabilidad-de-12.html",
+   "fecha": "2026-12-30T12:30Z",
+   "cves": [
+    "CVE-2026-157642",
+    "CVE-2026-139281"
+   ],
+   "cves_total": 2,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": true,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0163,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "incibe",
+   "titulo": "Múltiples vulnerabilidades en productos de PaperCut",
+   "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-papercut",
+   "fecha": "2026-12-30T08:28Z",
+   "cves": [
+    "CVE-2026-160619",
+    "CVE-2026-160620"
+   ],
+   "cves_total": 2,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": true,
+   "kev": [],
+   "explotada": false,
+   "critica": true,
+   "cvss_max": 9.2,
+   "epss_max": 0.0125,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "securityweek",
+   "titulo": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
+   "enlace": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+   "fecha": "2026-12-30T08:22Z",
+   "cves": [],
+   "cves_total": 0,
+   "texto_explotada": true,
+   "texto_critica": true,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": true,
+   "critica": true,
+   "cvss_max": null,
+   "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "bleeping",
+   "titulo": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+   "enlace": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+   "fecha": "2026-12-30T08:14Z",
+   "cves": [],
+   "cves_total": 0,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "thehackernews",
+   "titulo": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+   "enlace": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+   "fecha": "2026-12-30T05:18Z",
+   "cves": [
+    "CVE-2020-15175"
+   ],
+   "cves_total": 1,
+   "texto_explotada": true,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [
+    "CVE-2020-15175"
+   ],
+   "explotada": true,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.6986,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "cert_fr_avis",
+   "titulo": "Multiples vulnérabilités dans les produits Systancia (30 décembre 2026)",
+   "enlace": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1757/",
+   "fecha": "2026-12-30T00:00Z",
+   "cves": [],
+   "cves_total": 0,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "cert_fr_avis",
+   "titulo": "Multiples vulnérabilités dans Meteor (30 décembre 2026)",
+   "enlace": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1758/",
+   "fecha": "2026-12-30T00:00Z",
+   "cves": [],
+   "cves_total": 0,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "cert_fr_avis",
+   "titulo": "Vulnérabilité dans Apache Perl (30 décembre 2026)",
+   "enlace": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1759/",
+   "fecha": "2026-12-30T00:00Z",
+   "cves": [],
+   "cves_total": 0,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
   {
    "fuente": "bleeping",
    "titulo": "PaperCut patches seven flaws exploited in zero-day attacks",
@@ -2090,8 +2355,8 @@
     "CVE-2026-155261"
    ],
    "explotada": true,
-   "critica": true,
-   "cvss_max": 9.3,
+   "critica": false,
+   "cvss_max": null,
    "epss_max": 0.0881,
    "exploit_publico": false,
    "exploitdb": null
@@ -3410,269 +3675,6 @@
    "kev": [],
    "explotada": false,
    "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "thehackernews",
-   "titulo": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
-   "enlace": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
-   "fecha": "2026-12-23T12:56Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "seguinfo",
-   "titulo": "548 CVE del kernel de Linux; destaca una vulnerabilidad de lectura de memoria local del kernel que tiene 14 años de antigüedad",
-   "enlace": "http://blog.segu-info.com.ar/2026/12/548-cve-del-kernel-de-linux-destaca-una.html",
-   "fecha": "2026-12-23T12:31Z",
-   "cves": [
-    "CVE-2026-146388",
-    "CVE-2026-146391",
-    "CVE-2026-157425"
-   ],
-   "cves_total": 3,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0039,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "thehackernews",
-   "titulo": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
-   "enlace": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
-   "fecha": "2026-12-23T12:16Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "cisa",
-   "titulo": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-   "enlace": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-   "fecha": "2026-12-23T12:00Z",
-   "cves": [
-    "CVE-2026-125615",
-    "CVE-2026-144980",
-    "CVE-2026-156441",
-    "CVE-2026-156442"
-   ],
-   "cves_total": 4,
-   "texto_explotada": true,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [
-    "CVE-2026-125615",
-    "CVE-2026-144980",
-    "CVE-2026-156441",
-    "CVE-2026-156442"
-   ],
-   "explotada": true,
-   "critica": false,
-   "cvss_max": 8.7,
-   "epss_max": 0.8246,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "bleeping",
-   "titulo": "ServiceNow warns of AI Platform zero-day exploited in attacks",
-   "enlace": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
-   "fecha": "2026-12-23T09:34Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": true,
-   "texto_critica": false,
-   "dia_cero": true,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": true,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "securityweek",
-   "titulo": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
-   "enlace": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
-   "fecha": "2026-12-23T09:22Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": true,
-   "texto_critica": false,
-   "dia_cero": true,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": true,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "incibe",
-   "titulo": "Múltiples vulnerabilidades en Dynamo de NVIDIA",
-   "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-dynamo-de-nvidia",
-   "fecha": "2026-12-23T09:17Z",
-   "cves": [
-    "CVE-2026-67470",
-    "CVE-2026-47474",
-    "CVE-2026-67467"
-   ],
-   "cves_total": 3,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0155,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "incibe",
-   "titulo": "Condición de carrera en Grafana",
-   "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/condicion-de-carrera-en-grafana",
-   "fecha": "2026-12-23T09:11Z",
-   "cves": [
-    "CVE-2026-142621"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0136,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "incibe",
-   "titulo": "Gestión incorrecta de mayúsculas y minúsculas en Ops Manager de MongoDB",
-   "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/gestion-incorrecta-de-mayusculas-y-minusculas-en-ops-manager-de-mongodb",
-   "fecha": "2026-12-23T09:03Z",
-   "cves": [
-    "CVE-2026-155101"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0883,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "incibe_sci",
-   "titulo": "Uso de credenciales débiles en supervisores boss de CAREL",
-   "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/uso-de-credenciales-debiles-en-supervisores-boss-de-carel",
-   "fecha": "2026-12-23T08:56Z",
-   "cves": [
-    "CVE-2026-149358"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [
-    "CVE-2026-149358"
-   ],
-   "explotada": true,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "incibe_sci",
-   "titulo": "Múltiples vulnerabilidades en productos de Beckhoff",
-   "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-beckhoff-1",
-   "fecha": "2026-12-23T08:45Z",
-   "cves": [
-    "CVE-2026-93557",
-    "CVE-2026-142748",
-    "CVE-2026-145705",
-    "CVE-2026-105519"
-   ],
-   "cves_total": 4,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [
-    "CVE-2026-142748",
-    "CVE-2026-145705",
-    "CVE-2026-105519"
-   ],
-   "explotada": true,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.9984,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "securityweek",
-   "titulo": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
-   "enlace": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
-   "fecha": "2026-12-23T06:47Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": true,
-   "texto_critica": true,
-   "dia_cero": true,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": true,
-   "critica": true,
    "cvss_max": null,
    "epss_max": null,
    "exploit_publico": false,
