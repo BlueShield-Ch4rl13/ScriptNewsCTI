@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-29 21:53",
+ "generado_utc": "2026-12-30 04:45",
  "ventana_dias": 7,
  "tipos": {
   "fabricante": "Fabricantes",
@@ -60,7 +60,7 @@
    "idioma": "fr",
    "url": "https://www.cert.ssi.gouv.fr/avis/feed/",
    "estado": "ok",
-   "avisos": 6
+   "avisos": 4
   },
   {
    "id": "certcc",
@@ -105,7 +105,7 @@
    "idioma": "en",
    "url": "https://security.paloaltonetworks.com/rss.xml",
    "estado": "ok",
-   "avisos": 3
+   "avisos": 1
   },
   {
    "id": "ivanti",
@@ -159,7 +159,7 @@
    "idioma": "en",
    "url": "https://www.debian.org/security/dsa-long",
    "estado": "ok",
-   "avisos": 8
+   "avisos": 7
   },
   {
    "id": "zdi",
@@ -244,18 +244,18 @@
   }
  ],
  "resumen": {
-  "avisos": 162,
+  "avisos": 157,
   "por_tipo": {
    "noticia": 51,
-   "fabricante": 95,
-   "cert": 16
+   "fabricante": 92,
+   "cert": 14
   },
-  "explotados": 26,
+  "explotados": 24,
   "dia_cero": 13,
   "sin_parche": 9,
-  "criticos": 14,
-  "exploit_publico": 1,
-  "cves_citados": 186,
+  "criticos": 12,
+  "exploit_publico": 0,
+  "cves_citados": 183,
   "fuentes_ok": 26,
   "fuentes_total": 26
  },
@@ -1056,6 +1056,25 @@
    "titulo": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
    "enlace": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
    "fecha": "2026-12-29T03:01Z",
+   "cves": [],
+   "cves_total": 0,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "debian",
+   "titulo": "DSA-6738-1 exim4 - security update",
+   "enlace": "https://lists.debian.org/debian-security-announce/2026/msg00662.html",
+   "fecha": "2026-12-29T00:00Z",
    "cves": [],
    "cves_total": 0,
    "texto_explotada": false,
@@ -3654,130 +3673,6 @@
    "kev": [],
    "explotada": true,
    "critica": true,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "cert_fr_avis",
-   "titulo": "Vulnérabilité dans Evidian Web Access Manager (23 décembre 2026)",
-   "enlace": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1751/",
-   "fecha": "2026-12-23T00:00Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "cert_fr_avis",
-   "titulo": "Vulnérabilité dans MongoDB Ops Manager (23 décembre 2026)",
-   "enlace": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1752/",
-   "fecha": "2026-12-23T00:00Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "paloalto",
-   "titulo": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
-   "enlace": "https://security.paloaltonetworks.com/CVE-2026-111497",
-   "fecha": "2026-12-23T00:00Z",
-   "cves": [
-    "CVE-2026-111497"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": true,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [
-    "CVE-2026-111497"
-   ],
-   "explotada": true,
-   "critica": true,
-   "cvss_max": null,
-   "epss_max": 1.0,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "paloalto",
-   "titulo": "CVE-2026-109618 Impact of Critical Vulnerabilities in PHP (CVE-2026-109618, CVE-2026-109619) on Palo Alto Networks Products (Severity: CRITICAL)",
-   "enlace": "https://security.paloaltonetworks.com/CVE-2026-109618",
-   "fecha": "2026-12-23T00:00Z",
-   "cves": [
-    "CVE-2026-109618",
-    "CVE-2026-109619"
-   ],
-   "cves_total": 2,
-   "texto_explotada": false,
-   "texto_critica": true,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [
-    "CVE-2026-109618",
-    "CVE-2026-109619"
-   ],
-   "explotada": true,
-   "critica": true,
-   "cvss_max": null,
-   "epss_max": 1.0,
-   "exploit_publico": true,
-   "exploitdb": 52704
-  },
-  {
-   "fuente": "debian",
-   "titulo": "DSA-6731-1 spip - security update",
-   "enlace": "https://lists.debian.org/debian-security-announce/2026/msg00655.html",
-   "fecha": "2026-12-23T00:00Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "debian",
-   "titulo": "DSA-6727-2 sudo - regression update",
-   "enlace": "https://lists.debian.org/debian-security-announce/2026/msg00654.html",
-   "fecha": "2026-12-23T00:00Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
    "cvss_max": null,
    "epss_max": null,
    "exploit_publico": false,
