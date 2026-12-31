@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-31 01:45",
+ "generado_utc": "2026-12-31 10:14",
  "ventana_dias": 7,
  "fuentes": {
   "nvd": "ok",
@@ -10,22 +10,22 @@
   "github_advisories": "ok"
  },
  "resumen": {
-  "cves": 2952,
-  "criticos": 278,
+  "cves": 3025,
+  "criticos": 308,
   "explotados": 4,
-  "urgentes": 90,
+  "urgentes": 89,
   "epss_10": 1,
   "sin_puntuar": 294,
   "por_prioridad": {
    "explotada": 4,
-   "urgente": 90,
-   "alta": 1390,
-   "media": 1036,
-   "baja": 432
+   "urgente": 89,
+   "alta": 1445,
+   "media": 1053,
+   "baja": 434
   },
-  "paquetes_maliciosos": 255,
+  "paquetes_maliciosos": 272,
   "exploit_publico": 0,
-  "poc_github": 85,
+  "poc_github": 86,
   "ransomware": 0,
   "dia_cero": 4
  },
@@ -1636,30 +1636,6 @@
    "avisos_total": 0
   },
   {
-   "cve": "CVE-2026-159263",
-   "publicado": "2026-12-24",
-   "prioridad": "urgente",
-   "cvss": 9.2,
-   "gravedad": "critical",
-   "epss": 0.01076,
-   "epss_percentil": 0.6696,
-   "kev": false,
-   "categoria": "otros",
-   "fabricante": "",
-   "cwe": [
-    "CWE-918"
-   ],
-   "estado_nvd": "Received",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "poc",
-   "descripcion": "LacusCore, the capture engine used by Lacus and Lookyloo, includes an 'only_global_lookups' setting (enabled by default) that is intended to prevent server-side captures of private or loopback IP addresses. In affected versions the guard that enforces this setting is conditioned …",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
    "cve": "CVE-2026-161269",
    "publicado": "2026-12-28",
    "prioridad": "urgente",
@@ -1848,7 +1824,7 @@
    "ransomware": false,
    "dia_cero": false,
    "explotacion_ssvc": "none",
-   "descripcion": "OpenSign through 3.3.3 contains an authentication bypass vulnerability that allows unauthenticated attackers to log in as contacts by using the contact's email address as both username and password. Attackers can authenticate through /app/login or the loginuser function to read, …",
+   "descripcion": "OpenSign 1.8.0 through 3.3.3 contains an authentication bypass vulnerability that allows unauthenticated attackers to log in as contacts by using the contact's email address as both username and password. Attackers can authenticate through /app/login or the loginuser function to …",
    "avisos": [],
    "avisos_total": 0
   },
@@ -2127,31 +2103,6 @@
    "avisos_total": 0
   },
   {
-   "cve": "CVE-2026-159278",
-   "publicado": "2026-12-24",
-   "prioridad": "urgente",
-   "cvss": 9.2,
-   "gravedad": "critical",
-   "epss": 0.00801,
-   "epss_percentil": 0.58522,
-   "kev": false,
-   "categoria": "otros",
-   "fabricante": "",
-   "cwe": [
-    "CWE-552",
-    "CWE-862"
-   ],
-   "estado_nvd": "Received",
-   "exploit_publico": "github",
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "poc",
-   "descripcion": "PlaywrightCapture, a browser-based capture library used by Lookyloo, contains an improper access control vulnerability in its route interception logic. The library uses Playwright route handlers to block access to local files (file:// URLs) and local network resources during page…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
    "cve": "CVE-2026-108172",
    "publicado": "2026-12-25",
    "prioridad": "urgente",
@@ -2220,6 +2171,30 @@
    "dia_cero": false,
    "explotacion_ssvc": "poc",
    "descripcion": "Template::Filters versions before 3.107 for Perl allow templates to write files outside OUTPUT_PATH via a redirect file name that changes after its check. Template::Filters implements the post-processing filters for template blocks, including redirect, which writes the output of …",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-161288",
+   "publicado": "2026-12-28",
+   "prioridad": "urgente",
+   "cvss": 9.1,
+   "gravedad": "critical",
+   "epss": 0.00482,
+   "epss_percentil": 0.42835,
+   "kev": false,
+   "categoria": "oss",
+   "fabricante": "Digitalbazaar",
+   "cwe": [
+    "CWE-295"
+   ],
+   "estado_nvd": "Analyzed",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "poc",
+   "descripcion": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. From 1.4.3 until 1.4.5, pki.verifyCertificateChain() compares wildcard dNSName values literally with excluded name-constraint subtrees. A constrained CA holder can issue a certifi…",
    "avisos": [],
    "avisos_total": 0
   },
@@ -3127,30 +3102,6 @@
    "avisos_total": 0
   },
   {
-   "cve": "CVE-2026-146422",
-   "publicado": "2026-12-24",
-   "prioridad": "alta",
-   "cvss": 7.2,
-   "gravedad": "high",
-   "epss": 0.01511,
-   "epss_percentil": 0.76043,
-   "kev": false,
-   "categoria": "iot",
-   "fabricante": "D-Link",
-   "cwe": [
-    "CWE-78"
-   ],
-   "estado_nvd": "Received",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "An OS command injection vulnerability in the traceroute diagnostic handler of the Boa web server in D-Link DIR-825M hardware revision B2 with firmware IQ_V1.1.4 allows a remote attacker with administrator credentials to run arbitrary commands as root by sending a crafted ipVer pa…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
    "cve": "CVE-2026-159635",
    "publicado": "2026-12-25",
    "prioridad": "alta",
@@ -3266,7 +3217,7 @@
    "ransomware": false,
    "dia_cero": false,
    "explotacion_ssvc": "none",
-   "descripcion": "MikoPBX through 2026.11.1 contains an unauthenticated path traversal vulnerability in the /pbxcore/api/cdr/v2/playback endpoint, where the nginx location validates the view parameter and then removes every occurrence of the document root from it with string.gsub, allowing the rem…",
+   "descripcion": "MikoPBX before 2026.12.32 contains an unauthenticated path traversal vulnerability in the /pbxcore/api/cdr/v2/playback endpoint, where the nginx location validates the view parameter and then removes every occurrence of the document root from it with string.gsub, allowing the rem…",
    "avisos": [],
    "avisos_total": 0
   },
@@ -3412,30 +3363,6 @@
    "dia_cero": false,
    "explotacion_ssvc": "none",
    "descripcion": "MCP TypeScript SDK 1.10.0 before 1.30.1 and 2.0.0 before 2.1.0 contains a resource allocation without limits vulnerability in the Streamable HTTP server transport's handlePostRequest(). Unauthenticated remote attackers can send oversized POST bodies or very long JSON-RPC batch ar…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
-   "cve": "CVE-2026-146421",
-   "publicado": "2026-12-24",
-   "prioridad": "alta",
-   "cvss": 7.2,
-   "gravedad": "high",
-   "epss": 0.01257,
-   "epss_percentil": 0.71315,
-   "kev": false,
-   "categoria": "iot",
-   "fabricante": "D-Link",
-   "cwe": [
-    "CWE-78"
-   ],
-   "estado_nvd": "Received",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "An OS command injection vulnerability in the ping diagnostic handler of the Boa web server in D-Link DIR-825M hardware revision B2 with firmware IQ_V1.1.4 allows a remote attacker with administrator credentials to run arbitrary commands as root by sending a crafted ipVer paramete…",
    "avisos": [],
    "avisos_total": 0
   },
@@ -6451,30 +6378,6 @@
    "dia_cero": false,
    "explotacion_ssvc": "poc",
    "descripcion": "Serialize JavaScript serializes JavaScript values to a superset of JSON that includes regular expressions and functions. From 7.1.1 until 7.1.6, STRING_OR_COMMENT_REGEXP in escapeFunctionBody() within index.js ambiguously interprets bracket expressions after a slash while scannin…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
-   "cve": "CVE-2026-159262",
-   "publicado": "2026-12-24",
-   "prioridad": "alta",
-   "cvss": 8.7,
-   "gravedad": "high",
-   "epss": 0.0087,
-   "epss_percentil": 0.60721,
-   "kev": false,
-   "categoria": "otros",
-   "fabricante": "",
-   "cwe": [
-    "CWE-918"
-   ],
-   "estado_nvd": "Received",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "poc",
-   "descripcion": "The ProxySettings Pydantic model in lookyloo-models accepted a user-supplied 'bypass' field that was passed through to Playwright's browser context as a list of hosts to access without the configured proxy. Lookyloo's only_global_lookups setting (enabled by default) is intended t…",
    "avisos": [],
    "avisos_total": 0
   },
@@ -11056,30 +10959,6 @@
    "avisos_total": 0
   },
   {
-   "cve": "CVE-2026-159219",
-   "publicado": "2026-12-24",
-   "prioridad": "alta",
-   "cvss": 8.1,
-   "gravedad": "high",
-   "epss": 0.00701,
-   "epss_percentil": 0.54935,
-   "kev": false,
-   "categoria": "otros",
-   "fabricante": "",
-   "cwe": [
-    "CWE-787"
-   ],
-   "estado_nvd": "Received",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "dtSearch Engine before 2026.02 mishandles document parsing, aka a \"potentially critical issue.\" This is used in the dtSearch Engine developer SDK, dtSearch Desktop, dtSearch Network, dtSearch Web, and dtSearch Publish before 2026.02 (build 8873). It allows an attacker who can sup…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
    "cve": "CVE-2026-131919",
    "publicado": "2026-12-26",
    "prioridad": "alta",
@@ -12600,30 +12479,6 @@
    "avisos_total": 0
   },
   {
-   "cve": "CVE-2026-159231",
-   "publicado": "2026-12-24",
-   "prioridad": "alta",
-   "cvss": 8.7,
-   "gravedad": "high",
-   "epss": 0.0066,
-   "epss_percentil": 0.53113,
-   "kev": false,
-   "categoria": "otros",
-   "fabricante": "",
-   "cwe": [
-    "CWE-121"
-   ],
-   "estado_nvd": "Received",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "Osmocom libosmo-sigtran before 2.3.0 has an osmo_isup_party_parse stack-based buffer overflow. NOTE: ANT-2026-CGDTNDZ9 was a separate discovery of this issue.",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
    "cve": "CVE-2026-160576",
    "publicado": "2026-12-27",
    "prioridad": "alta",
@@ -12854,7 +12709,7 @@
     "CWE-288"
    ],
    "estado_nvd": "Received",
-   "exploit_publico": null,
+   "exploit_publico": "github",
    "exploitdb": null,
    "ransomware": false,
    "dia_cero": false,
@@ -13535,30 +13390,6 @@
    "dia_cero": false,
    "explotacion_ssvc": "none",
    "descripcion": "Exposure of sensitive information through metadata vulnerability in Apache Answer. This issue affects Apache Answer: through 2.0.3. Insufficient visibility checks during notification delivery could allow users who previously followed a question to receive notifications disclosing…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
-   "cve": "CVE-2026-146423",
-   "publicado": "2026-12-24",
-   "prioridad": "alta",
-   "cvss": 7.4,
-   "gravedad": "high",
-   "epss": 0.00621,
-   "epss_percentil": 0.51234,
-   "kev": false,
-   "categoria": "iot",
-   "fabricante": "D-Link",
-   "cwe": [
-    "CWE-321"
-   ],
-   "estado_nvd": "Received",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "D-Link DIR-825M firmware IQ_V1.1.4 and IQ_V1.1.6 contains a hard-coded TLS private key for the HTTPS administration interface (/etc/privateKey.key), which is the same on every device that runs the same firmware image. An attacker who extracts the key from the firmware and can int…",
    "avisos": [],
    "avisos_total": 0
   },
@@ -14548,6 +14379,174 @@
    "descripcion": "The XWiki Blog Application allows creating and managing blogs in XWiki. It is not bundled with XWiki Standard by default and must be installed manually; only instances where it is installed are affected. The page Blog.BlogPostsMigration displays the references of blog posts witho…",
    "avisos": [],
    "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-160700",
+   "publicado": "2026-12-28",
+   "prioridad": "alta",
+   "cvss": 6.5,
+   "gravedad": "medium",
+   "epss": 0.00593,
+   "epss_percentil": 0.49729,
+   "kev": false,
+   "categoria": "otros",
+   "fabricante": "",
+   "cwe": [
+    "CWE-532"
+   ],
+   "estado_nvd": "Deferred",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "poc",
+   "descripcion": "David-Crty Databasement 1.0.0 before 1.7.8 passes Redis/Valkey passwords via the redis-cli -a command-line flag and persists the command string in backup job logs, which allows authenticated low-privilege users (such as viewer or demo-mode users) to obtain cleartext production Re…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-160471",
+   "publicado": "2026-12-28",
+   "prioridad": "alta",
+   "cvss": 2.1,
+   "gravedad": "low",
+   "epss": 0.00593,
+   "epss_percentil": 0.49729,
+   "kev": false,
+   "categoria": "otros",
+   "fabricante": "",
+   "cwe": [
+    "CWE-22"
+   ],
+   "estado_nvd": "Deferred",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "poc",
+   "descripcion": "A vulnerability was determined in doramart DoraCMS up to 1.1.1. Affected by this issue is the function updateFileInfo of the file routes/admin.js of the component Admin File Manager. Executing a manipulation of the argument path can lead to path traversal. The attack can be execu…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-141967",
+   "publicado": "2026-12-29",
+   "prioridad": "alta",
+   "cvss": 8.6,
+   "gravedad": "high",
+   "epss": 0.0059,
+   "epss_percentil": 0.49599,
+   "kev": false,
+   "categoria": "web",
+   "fabricante": "Joomla",
+   "cwe": [
+    "CWE-79"
+   ],
+   "estado_nvd": "Received",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "Joomla Extension - fabrikar.com - Reflected XSS via unescaped request parameter in form output in Fabrik 1.0.0-4.7.10, 5.0.0-5.6.0 - A request parameter was not sufficiently escaped in form output, allowing cross-site scripting when a user opens a crafted link. The issue is fixed…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-155922",
+   "publicado": "2026-12-25",
+   "prioridad": "alta",
+   "cvss": 7.2,
+   "gravedad": "high",
+   "epss": 0.00588,
+   "epss_percentil": 0.49485,
+   "kev": false,
+   "categoria": "web",
+   "fabricante": "Wordpress",
+   "cwe": [
+    "CWE-284"
+   ],
+   "estado_nvd": "Received",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "The WP Database Backup WordPress plugin before 7.18 does not restrict its database backup, download, restore and deletion features to network Super Admins on multisite, allowing sub-site Administrators to download a dump of the entire network database, including every user's pass…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-161342",
+   "publicado": "2026-12-29",
+   "prioridad": "alta",
+   "cvss": 5.3,
+   "gravedad": "medium",
+   "epss": 0.00587,
+   "epss_percentil": 0.4942,
+   "kev": false,
+   "categoria": "otros",
+   "fabricante": "",
+   "cwe": [
+    "CWE-639"
+   ],
+   "estado_nvd": "Deferred",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "poc",
+   "descripcion": "Leantime before 3.10.0 contains an authorization bypass vulnerability that allows authenticated API users to read logged hours by supplying arbitrary ticketId values. Attackers with any JSON-RPC credential, including read-only API keys, can iterate ticket IDs via getSumLoggedHour…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-161331",
+   "publicado": "2026-12-29",
+   "prioridad": "alta",
+   "cvss": 8.7,
+   "gravedad": "high",
+   "epss": 0.00585,
+   "epss_percentil": 0.49351,
+   "kev": false,
+   "categoria": "otros",
+   "fabricante": "",
+   "cwe": [
+    "CWE-352"
+   ],
+   "estado_nvd": "Received",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "poc",
+   "descripcion": "Slidev through 53.5.2 contains a cross-site request forgery vulnerability that allows remote attackers to overwrite slide files by submitting POST requests to /__slidev/slides/<n>.json without Origin or Content-Type checks. Attackers can lure dev server users to a malicious page …",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-71197",
+   "publicado": "2026-12-26",
+   "prioridad": "alta",
+   "cvss": 7.0,
+   "gravedad": "high",
+   "epss": 0.00584,
+   "epss_percentil": 0.49302,
+   "kev": false,
+   "categoria": "otros",
+   "fabricante": "",
+   "cwe": [
+    "CWE-918"
+   ],
+   "estado_nvd": "Received",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "In OpenStack Glance before 32.0.1, the web-download URI validator does not resolve hostnames before checking them against the host deny list. An attacker can bypass disallowed_hosts entries by using an attacker-controlled domain whose DNS record points to a blocked IP address (e.…",
+   "avisos": [],
+   "avisos_total": 0
   }
  ],
  "cves_publicados": 600,
@@ -14564,7 +14563,7 @@
     "explotados": [],
     "explotados_total": 0
    },
-   "maliciosos": 193,
+   "maliciosos": 198,
    "maliciosos_mas": false,
    "avisos": 87,
    "avisos_mas": false,
@@ -14572,59 +14571,59 @@
    "altos": 38,
    "ejemplos_maliciosos": [
     {
-     "ghsa": "GHSA-97h3-pwwp-vjwc",
+     "ghsa": "GHSA-9gpm-ghpc-8q7q",
      "cve": null,
-     "paquete": "dsh-codex-style-computer-use",
-     "resumen": "Malware in dsh-codex-style-computer-use",
+     "paquete": "updated-license-checker",
+     "resumen": "Malicious code in updated-license-checker (npm)",
      "gravedad": "critical",
      "cvss": null,
      "epss": null,
      "corregido_en": null,
-     "publicado": "2026-12-30"
+     "publicado": "2026-12-31"
     },
     {
-     "ghsa": "GHSA-6x4v-445f-mwh8",
+     "ghsa": "GHSA-87f7-68j2-gv7m",
      "cve": null,
-     "paquete": "supermap-plugin",
-     "resumen": "Malware in supermap-plugin",
+     "paquete": "mcp-usdt-invoice",
+     "resumen": "Malicious code in mcp-usdt-invoice (npm)",
      "gravedad": "critical",
      "cvss": null,
      "epss": null,
      "corregido_en": null,
-     "publicado": "2026-12-30"
+     "publicado": "2026-12-31"
     },
     {
-     "ghsa": "GHSA-x7fg-987r-9p5j",
+     "ghsa": "GHSA-x42f-7gwh-f257",
      "cve": null,
-     "paquete": "tdhg-demp",
-     "resumen": "Malware in tdhg-demp",
+     "paquete": "usdt-invoice-no-kyc",
+     "resumen": "Malicious code in usdt-invoice-no-kyc (npm)",
      "gravedad": "critical",
      "cvss": null,
      "epss": null,
      "corregido_en": null,
-     "publicado": "2026-12-30"
+     "publicado": "2026-12-31"
     },
     {
-     "ghsa": "GHSA-x6p3-v86j-wrfc",
+     "ghsa": "GHSA-hr7v-hgp9-78m2",
      "cve": null,
-     "paquete": "by-idb",
-     "resumen": "Malware in by-idb",
+     "paquete": "@yanzzxd/baileys",
+     "resumen": "Malicious code in @yanzzxd/baileys (npm)",
      "gravedad": "critical",
      "cvss": null,
      "epss": null,
      "corregido_en": null,
-     "publicado": "2026-12-30"
+     "publicado": "2026-12-31"
     },
     {
-     "ghsa": "GHSA-j5rx-m2wr-w8gc",
+     "ghsa": "GHSA-f2rj-f6c7-cfjg",
      "cve": null,
-     "paquete": "by-sensors",
-     "resumen": "Malware in by-sensors",
+     "paquete": "@teamx32/baileys",
+     "resumen": "Malicious code in @teamx32/baileys (npm)",
      "gravedad": "critical",
      "cvss": null,
      "epss": null,
      "corregido_en": null,
-     "publicado": "2026-12-30"
+     "publicado": "2026-12-31"
     }
    ],
    "ejemplos_graves": [
@@ -14698,7 +14697,7 @@
     "explotados": [],
     "explotados_total": 0
    },
-   "maliciosos": 58,
+   "maliciosos": 70,
    "maliciosos_mas": false,
    "avisos": 5,
    "avisos_mas": false,
@@ -14706,59 +14705,59 @@
    "altos": 4,
    "ejemplos_maliciosos": [
     {
-     "ghsa": "GHSA-qjgr-6f7f-j87q",
+     "ghsa": "GHSA-vcjx-q9f5-xw4v",
      "cve": null,
-     "paquete": "phantom-mcp",
-     "resumen": "Malicious code in phantom-mcp (PyPI)",
+     "paquete": "trustwallet-mcp",
+     "resumen": "Malicious code in trustwallet-mcp (PyPI)",
      "gravedad": "critical",
      "cvss": null,
      "epss": null,
      "corregido_en": null,
-     "publicado": "2026-12-30"
+     "publicado": "2026-12-31"
     },
     {
-     "ghsa": "GHSA-h5ww-7748-p628",
+     "ghsa": "GHSA-j8c3-prjg-j386",
      "cve": null,
-     "paquete": "okx-mcp",
-     "resumen": "Malicious code in okx-mcp (PyPI)",
+     "paquete": "coinbase-mcp",
+     "resumen": "Malicious code in coinbase-mcp (PyPI)",
      "gravedad": "critical",
      "cvss": null,
      "epss": null,
      "corregido_en": null,
-     "publicado": "2026-12-30"
+     "publicado": "2026-12-31"
     },
     {
-     "ghsa": "GHSA-vrcp-gq53-36x5",
+     "ghsa": "GHSA-hg4p-r6fw-84h8",
      "cve": null,
-     "paquete": "ishanx-helper",
-     "resumen": "Malicious code in ishanx-helper (PyPI)",
+     "paquete": "chain-wallet-mcp",
+     "resumen": "Malicious code in chain-wallet-mcp (PyPI)",
      "gravedad": "critical",
      "cvss": null,
      "epss": null,
      "corregido_en": null,
-     "publicado": "2026-12-30"
+     "publicado": "2026-12-31"
     },
     {
-     "ghsa": "GHSA-6pvf-cjqp-gf2p",
+     "ghsa": "GHSA-xcw4-7xwj-xq3f",
      "cve": null,
-     "paquete": "rabby-mcp",
-     "resumen": "Malicious code in rabby-mcp (PyPI)",
+     "paquete": "machine-learning-safe-json",
+     "resumen": "Malicious code in machine-learning-safe-json (PyPI)",
      "gravedad": "critical",
      "cvss": null,
      "epss": null,
      "corregido_en": null,
-     "publicado": "2026-12-30"
+     "publicado": "2026-12-31"
     },
     {
-     "ghsa": "GHSA-9c57-mq7m-pf4w",
+     "ghsa": "GHSA-vrcv-w96g-8f64",
      "cve": null,
-     "paquete": "metamask-mcp",
-     "resumen": "Malicious code in metamask-mcp (PyPI)",
+     "paquete": "wallet-tools-mcp",
+     "resumen": "Malicious code in wallet-tools-mcp (PyPI)",
      "gravedad": "critical",
      "cvss": null,
      "epss": null,
      "corregido_en": null,
-     "publicado": "2026-12-30"
+     "publicado": "2026-12-31"
     }
    ],
    "ejemplos_graves": [
@@ -15242,9 +15241,9 @@
    "categoria": "web",
    "nombre": "Aplicaciones web y CMS",
    "estado": "explotacion_activa",
-   "cves": 835,
-   "criticos": 70,
-   "altos": 194,
+   "cves": 849,
+   "criticos": 73,
+   "altos": 210,
    "urgentes": 16,
    "epss_max": 0.0573,
    "fabricantes": [
@@ -15341,7 +15340,7 @@
    "estado": "explotacion_activa",
    "cves": 18,
    "criticos": 3,
-   "altos": 6,
+   "altos": 7,
    "urgentes": 3,
    "epss_max": 0.0626,
    "fabricantes": [
@@ -15412,9 +15411,9 @@
    "categoria": "linux",
    "nombre": "Linux",
    "estado": "explotacion_activa",
-   "cves": 348,
+   "cves": 350,
    "criticos": 4,
-   "altos": 61,
+   "altos": 62,
    "urgentes": 2,
    "epss_max": 0.0273,
    "fabricantes": [
@@ -15668,9 +15667,9 @@
    "categoria": "apple",
    "nombre": "Apple (macOS · iOS)",
    "estado": "explotacion_activa",
-   "cves": 5,
+   "cves": 4,
    "criticos": 1,
-   "altos": 1,
+   "altos": 0,
    "urgentes": 1,
    "epss_max": 0.0114,
    "fabricantes": [
@@ -15712,13 +15711,6 @@
      "prioridad": "urgente"
     },
     {
-     "cve": "CVE-2026-107876",
-     "fabricante": "Apple",
-     "cvss": 8.3,
-     "epss": 0.0039,
-     "prioridad": "alta"
-    },
-    {
      "cve": "CVE-2026-149301",
      "fabricante": "Apple",
      "cvss": 6.5,
@@ -15745,9 +15737,9 @@
    "categoria": "microsoft",
    "nombre": "Windows y Microsoft",
    "estado": "explotacion_activa",
-   "cves": 21,
+   "cves": 20,
    "criticos": 2,
-   "altos": 9,
+   "altos": 8,
    "urgentes": 0,
    "epss_max": 0.0118,
    "fabricantes": [
@@ -15903,10 +15895,10 @@
    "categoria": "otros",
    "nombre": "Otros",
    "estado": "explotacion_activa",
-   "cves": 1332,
-   "criticos": 152,
-   "altos": 526,
-   "urgentes": 54,
+   "cves": 1390,
+   "criticos": 177,
+   "altos": 537,
+   "urgentes": 52,
    "epss_max": 0.0396,
    "fabricantes": [
     "Zephyr RTOS",
@@ -16000,12 +15992,13 @@
    "nombre": "Librerías de código abierto",
    "estado": "riesgo_alto",
    "cves": 164,
-   "criticos": 13,
+   "criticos": 15,
    "altos": 69,
-   "urgentes": 7,
+   "urgentes": 8,
    "epss_max": 0.0156,
    "fabricantes": [
-    "Código abierto (GitHub)"
+    "Código abierto (GitHub)",
+    "Digitalbazaar"
    ],
    "kev_recientes": [],
    "kev_recientes_total": 0,
@@ -16058,10 +16051,10 @@
    "epss_max": 0.0252,
    "fabricantes": [
     "D-Link",
+    "Tenda",
     "TOTOLINK",
     "Linksys",
-    "Trendnet",
-    "Tenda"
+    "Trendnet"
    ],
    "kev_recientes": [],
    "kev_recientes_total": 0,
@@ -16095,10 +16088,10 @@
      "prioridad": "urgente"
     },
     {
-     "cve": "CVE-2026-146422",
+     "cve": "CVE-2026-159543",
      "fabricante": "D-Link",
-     "cvss": 7.2,
-     "epss": 0.01511,
+     "cvss": 7.7,
+     "epss": 0.00894,
      "prioridad": "alta"
     }
    ]
@@ -16107,7 +16100,7 @@
    "categoria": "ia",
    "nombre": "IA y agentes (LLM · MCP)",
    "estado": "riesgo_alto",
-   "cves": 32,
+   "cves": 33,
    "criticos": 4,
    "altos": 9,
    "urgentes": 2,
@@ -16161,9 +16154,9 @@
    "categoria": "servidores",
    "nombre": "Servidores y servicios",
    "estado": "riesgo_alto",
-   "cves": 73,
+   "cves": 74,
    "criticos": 1,
-   "altos": 11,
+   "altos": 12,
    "urgentes": 1,
    "epss_max": 0.0159,
    "fabricantes": [
@@ -16269,7 +16262,7 @@
    "categoria": "android",
    "nombre": "Android",
    "estado": "vigilar",
-   "cves": 7,
+   "cves": 6,
    "criticos": 0,
    "altos": 1,
    "urgentes": 0,
@@ -16302,17 +16295,17 @@
      "prioridad": "media"
     },
     {
-     "cve": "CVE-2026-149253",
-     "fabricante": "Android",
-     "cvss": 5.1,
-     "epss": 0.00268,
-     "prioridad": "media"
-    },
-    {
      "cve": "CVE-2026-136757",
      "fabricante": "Android",
      "cvss": 5.5,
      "epss": 0.00191,
+     "prioridad": "media"
+    },
+    {
+     "cve": "CVE-2026-162010",
+     "fabricante": "Android",
+     "cvss": 5.5,
+     "epss": 0.00167,
      "prioridad": "media"
     }
    ]
