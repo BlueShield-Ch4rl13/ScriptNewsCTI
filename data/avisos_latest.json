@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-30 21:12",
+ "generado_utc": "2026-12-31 01:46",
  "ventana_dias": 7,
  "tipos": {
   "fabricante": "Fabricantes",
@@ -51,7 +51,7 @@
    "idioma": "fr",
    "url": "https://www.cert.ssi.gouv.fr/alerte/feed/",
    "estado": "ok",
-   "avisos": 1
+   "avisos": 0
   },
   {
    "id": "cert_fr_avis",
@@ -60,7 +60,7 @@
    "idioma": "fr",
    "url": "https://www.cert.ssi.gouv.fr/avis/feed/",
    "estado": "ok",
-   "avisos": 7
+   "avisos": 6
   },
   {
    "id": "certcc",
@@ -78,7 +78,7 @@
    "idioma": "en",
    "url": "https://api.msrc.microsoft.com/update-guide/rss",
    "estado": "ok",
-   "avisos": 53
+   "avisos": 55
   },
   {
    "id": "cisco",
@@ -150,7 +150,7 @@
    "idioma": "en",
    "url": "https://ubuntu.com/security/notices/rss.xml",
    "estado": "ok",
-   "avisos": 22
+   "avisos": 21
   },
   {
    "id": "debian",
@@ -159,7 +159,7 @@
    "idioma": "en",
    "url": "https://www.debian.org/security/dsa-long",
    "estado": "ok",
-   "avisos": 8
+   "avisos": 10
   },
   {
    "id": "zdi",
@@ -244,18 +244,18 @@
   }
  ],
  "resumen": {
-  "avisos": 150,
+  "avisos": 151,
   "por_tipo": {
    "noticia": 49,
-   "fabricante": 88,
-   "cert": 13
+   "fabricante": 91,
+   "cert": 11
   },
   "explotados": 23,
   "dia_cero": 10,
   "sin_parche": 11,
   "criticos": 13,
   "exploit_publico": 1,
-  "cves_citados": 157,
+  "cves_citados": 156,
   "fuentes_ok": 26,
   "fuentes_total": 26
  },
@@ -338,6 +338,48 @@
    "critica": false,
    "cvss_max": null,
    "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "CVE-2026-142746 Windows Universal Plug and Play (UPnP) Device Host Information Disclosure Vulnerability",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142746",
+   "fecha": "2026-12-30T16:00Z",
+   "cves": [
+    "CVE-2026-142746"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0042,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "msrc",
+   "titulo": "CVE-2026-145337 Remote Desktop Client Spoofing Vulnerability",
+   "enlace": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145337",
+   "fecha": "2026-12-30T16:00Z",
+   "cves": [
+    "CVE-2026-145337"
+   ],
+   "cves_total": 1,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": 0.0033,
    "exploit_publico": false,
    "exploitdb": null
   },
@@ -819,6 +861,63 @@
    "fuente": "siemens",
    "titulo": "SSA-096728 V1.0: Multiple Vulnerabilities in RUGGEDCOM ROS Devices",
    "enlace": "https://cert-portal.siemens.com/productcert/html/ssa-096728.html",
+   "fecha": "2026-12-30T00:00Z",
+   "cves": [],
+   "cves_total": 0,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "debian",
+   "titulo": "DSA-6742-1 activemq - security update",
+   "enlace": "https://lists.debian.org/debian-security-announce/2026/msg00666.html",
+   "fecha": "2026-12-30T00:00Z",
+   "cves": [],
+   "cves_total": 0,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "debian",
+   "titulo": "DSA-6741-1 imagemagick - security update",
+   "enlace": "https://lists.debian.org/debian-security-announce/2026/msg00665.html",
+   "fecha": "2026-12-30T00:00Z",
+   "cves": [],
+   "cves_total": 0,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "debian",
+   "titulo": "DSA-6740-1 collectd - security update",
+   "enlace": "https://lists.debian.org/debian-security-announce/2026/msg00664.html",
    "fecha": "2026-12-30T00:00Z",
    "cves": [],
    "cves_total": 0,
@@ -3389,86 +3488,6 @@
    "critica": false,
    "cvss_max": null,
    "epss_max": 0.0744,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "cert_fr",
-   "titulo": "[Màj] Multiples vulnérabilités dans les produits Papercut (24 décembre 2026)",
-   "enlace": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/",
-   "fecha": "2026-12-24T00:00Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "cert_fr_avis",
-   "titulo": "Vulnérabilité dans Apache Tomcat (24 décembre 2026)",
-   "enlace": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1753/",
-   "fecha": "2026-12-24T00:00Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "debian",
-   "titulo": "DSA-6732-1 haproxy - security update",
-   "enlace": "https://lists.debian.org/debian-security-announce/2026/msg00656.html",
-   "fecha": "2026-12-24T00:00Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "ubuntu",
-   "titulo": "USN-9923-1: GNU C Library vulnerabilities",
-   "enlace": "https://ubuntu.com/security/notices/USN-9923-1",
-   "fecha": "2026-12-23T21:12Z",
-   "cves": [
-    "CVE-2026-146837",
-    "CVE-2026-146838",
-    "CVE-2026-148716"
-   ],
-   "cves_total": 3,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0043,
    "exploit_publico": false,
    "exploitdb": null
   }

@@ -223,7 +223,7 @@ python main.py
 ## 📊 Datos en vivo
 
 <!-- CTI:START -->
-**Última actualización:** 2026-12-30 21:12 UTC · **IOCs recolectados:** 2563 · **CVEs KEV recientes:** 56
+**Última actualización:** 2026-12-31 01:46 UTC · **IOCs recolectados:** 2466 · **CVEs KEV recientes:** 34
 
 ### Últimos IOCs (defangueados, máx. 25)
 
@@ -245,6 +245,7 @@ python main.py
 | 71 (alta) | media | `143[.]246[.]201[.]97:8080` | ip:port | Unknown malware | ThreatFox | 2026-12-30 01:35:51 UTC |
 | 69 (media) | media | `209[.]99[.]184[.]167:8443` | ip:port | Unknown malware | ThreatFox | 2026-12-30 12:21:53 UTC |
 | 68 (media) | media | `31[.]77[.]11[.]118:8889` | ip:port | Unknown malware | ThreatFox | 2026-12-30 12:09:50 UTC |
+| 65 (media) | media | `149[.]245[.]193[.]91:8787` | ip:port | Unknown malware | ThreatFox | 2026-12-30 17:59:47 UTC |
 | 65 (media) | alta | `180c3b1768ab1a6d7ba4105a691f33e030baf016907f654ebea5828a8d463fae` | filehash-sha256 | Unknown Stealer | ThreatFox, OTX | 2026-12-30 07:03:16 UTC |
 | 65 (media) | alta | `ad7f42475291eda7fe401d3a860e37532c65d60a5269d80c784f2b5ac0e8ec89` | filehash-sha256 | Unknown Stealer | ThreatFox, OTX | 2026-12-30 07:03:10 UTC |
 | 65 (media) | alta | `dbe10931b917f37cdfb604dc9d48738c2d9e4fd0378e5a143f49981d12222d26` | filehash-sha256 | Unknown Stealer | ThreatFox, OTX | 2026-12-30 07:03:09 UTC |
@@ -253,7 +254,6 @@ python main.py
 | 65 (media) | alta | `c77c6ae3bcd5aaeb7b874cad3eeb7f441fecf742596f30dd1f0b4bde22a95e10` | filehash-sha256 | Unknown Stealer | ThreatFox, OTX | 2026-12-30 07:03:06 UTC |
 | 65 (media) | alta | `67d80b35e88f170e20a31493a8e0643f5d35df6babbd00a308bf3aaea80ea74b` | filehash-sha256 | Unknown Stealer | ThreatFox, OTX | 2026-12-30 07:03:06 UTC |
 | 65 (media) | alta | `9136b7e4891a775d9dd21ec6025310874929648cc066eaafaf48772989d854a3` | filehash-sha256 | Unknown Stealer | ThreatFox, OTX | 2026-12-30 07:03:05 UTC |
-| 65 (media) | alta | `ed2e25a47994d57e7262ad1fb60685d2b6d4d6516c65cf45d7b4b2cead375e4e` | filehash-sha256 | Unknown Stealer | ThreatFox, OTX | 2026-12-30 07:03:05 UTC |
 
 ### CVEs explotados activamente (CISA KEV, últimos 14 días)
 
@@ -287,7 +287,7 @@ python main.py
 
 ### Avisos de seguridad de los últimos 7 días
 
-**150** avisos de 26/26 fuentes (fabricantes, CERT, exploits y noticias) · **23** de algo que ya se explota · **10** de día cero · **11** sin parche
+**151** avisos de 26/26 fuentes (fabricantes, CERT, exploits y noticias) · **23** de algo que ya se explota · **10** de día cero · **11** sin parche
 
 **Lo más citado:** CVE-2020-15175 (2 fuentes, KEV) · CVE-2026-107101 (2 fuentes, KEV) · CVE-2026-157642 (2 fuentes) · CVE-2026-160619 (2 fuentes, KEV) · CVE-2026-81735 (2 fuentes)
 
@@ -321,7 +321,7 @@ python main.py
 
 ### Vulnerabilidades de los últimos 7 días
 
-**3044** CVE publicados · **4** ya explotados · **96** urgentes · **298** con CVSS ≥ 9 · **282** paquetes maliciosos en los registros · **0** con exploit en Exploit-DB · **4** explotados desde el primer día
+**2952** CVE publicados · **4** ya explotados · **90** urgentes · **278** con CVSS ≥ 9 · **255** paquetes maliciosos en los registros · **0** con exploit en Exploit-DB · **4** explotados desde el primer día
 
 Prioridad: *explotada* (CISA KEV o SSVC «active») > *urgente* (EPSS ≥ 10 %, o CVSS ≥ 9 con EPSS ≥ 1 % o prueba de concepto) > *alta* (CVSS ≥ 7, percentil EPSS ≥ 90 o PoC). Un exploit de Exploit-DB cuenta como prueba de concepto.
 
@@ -357,14 +357,14 @@ Prioridad: *explotada* (CISA KEV o SSVC «active») > *urgente* (EPSS ≥ 10 %, 
 
 | Lenguaje | Estado | Paquetes maliciosos | Avisos críticos / altos |
 |---|---|---|---|
-| JavaScript / TypeScript (npm) | 🔴 paquetes maliciosos | 218 | 1 / 35 |
-| Python (PyPI) | 🔴 paquetes maliciosos | 60 | 0 / 4 |
+| JavaScript / TypeScript (npm) | 🔴 paquetes maliciosos | 193 | 1 / 38 |
+| Python (PyPI) | 🔴 paquetes maliciosos | 58 | 1 / 4 |
 | Java / Kotlin (Maven) | 🟠 avisos críticos | 0 | 2 / 2 |
 | .NET (C#) (NuGet) | 🔴 el lenguaje se explota | 0 | 0 / 0 |
 | PHP (Packagist) | 🟠 avisos críticos | 0 | 1 / 1 |
 | Go (Go modules) | 🟡 avisos altos | 0 | 0 / 2 |
 | Rust (crates.io) | 🟠 avisos críticos | 0 | 1 / 1 |
-| Ruby (RubyGems) | 🔴 paquetes maliciosos | 4 | 0 / 1 |
+| Ruby (RubyGems) | 🔴 paquetes maliciosos | 4 | 2 / 2 |
 | Erlang / Elixir (Hex) | 🟢 sin alertas | 0 | 0 / 0 |
 | Dart / Flutter (pub.dev) | 🟢 sin alertas | 0 | 0 / 0 |
 | Swift (SwiftPM) | 🟢 sin alertas | 0 | 0 / 0 |
@@ -374,20 +374,20 @@ Prioridad: *explotada* (CISA KEV o SSVC «active») > *urgente* (EPSS ≥ 10 %, 
 
 | Sistema | Estado | CVE nuevos | CVSS ≥ 9 | En KEV (30 días) |
 |---|---|---|---|---|
-| Aplicaciones web y CMS | 🔴 explotación activa | 843 | 73 | 12 |
-| Virtualización y nube | 🔴 explotación activa | 14 | 3 | 2 |
-| Linux | 🔴 explotación activa | 344 | 4 | 2 |
-| Software empresarial | 🔴 explotación activa | 100 | 25 | 7 |
+| Aplicaciones web y CMS | 🔴 explotación activa | 835 | 70 | 11 |
+| Virtualización y nube | 🔴 explotación activa | 18 | 3 | 2 |
+| Linux | 🔴 explotación activa | 348 | 4 | 2 |
+| Software empresarial | 🔴 explotación activa | 71 | 20 | 7 |
 | Red, VPN y firewalls | 🔴 explotación activa | 4 | 2 | 11 |
 | Apple (macOS · iOS) | 🔴 explotación activa | 5 | 1 | 3 |
 | Windows y Microsoft | 🔴 explotación activa | 21 | 2 | 4 |
 | Navegadores | 🔴 explotación activa | 3 | 0 | 1 |
 | Lenguajes y entornos de ejecución | 🔴 explotación activa | 0 | 0 | 1 |
-| Otros | 🔴 explotación activa | 1367 | 164 | 31 |
-| Librerías de código abierto | 🟠 riesgo alto | 199 | 15 | 0 |
-| Routers domésticos, IoT y cámaras | 🟠 riesgo alto | 29 | 6 | 0 |
-| IA y agentes (LLM · MCP) | 🟠 riesgo alto | 30 | 2 | 0 |
+| Otros | 🔴 explotación activa | 1332 | 152 | 30 |
+| Librerías de código abierto | 🟠 riesgo alto | 164 | 13 | 0 |
+| Routers domésticos, IoT y cámaras | 🟠 riesgo alto | 31 | 6 | 0 |
+| IA y agentes (LLM · MCP) | 🟠 riesgo alto | 32 | 4 | 0 |
 | Servidores y servicios | 🟠 riesgo alto | 73 | 1 | 0 |
+| Industrial (OT · ICS) | 🟢 vigilar | 8 | 0 | 0 |
 | Android | 🟢 vigilar | 7 | 0 | 0 |
-| Industrial (OT · ICS) | 🟢 vigilar | 5 | 0 | 0 |
 <!-- CTI:END -->
