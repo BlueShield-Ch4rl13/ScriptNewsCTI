@@ -1,5 +1,5 @@
 {
- "generado_utc": "2027-01-01 01:58",
+ "generado_utc": "2027-01-01 10:46",
  "ventana_dias": 7,
  "tipos": {
   "fabricante": "Fabricantes",
@@ -151,7 +151,7 @@
    "idioma": "en",
    "url": "https://ubuntu.com/security/notices/rss.xml",
    "estado": "ok",
-   "avisos": 23
+   "avisos": 22
   },
   {
    "id": "debian",
@@ -160,7 +160,7 @@
    "idioma": "en",
    "url": "https://www.debian.org/security/dsa-long",
    "estado": "ok",
-   "avisos": 10
+   "avisos": 11
   },
   {
    "id": "zdi",
@@ -223,7 +223,7 @@
    "idioma": "en",
    "url": "https://feeds.feedburner.com/TheHackersNews",
    "estado": "ok",
-   "avisos": 25
+   "avisos": 23
   },
   {
    "id": "bleeping",
@@ -245,18 +245,18 @@
   }
  ],
  "resumen": {
-  "avisos": 149,
+  "avisos": 147,
   "por_tipo": {
+   "noticia": 43,
    "fabricante": 92,
-   "noticia": 45,
    "cert": 12
   },
-  "explotados": 21,
+  "explotados": 22,
   "dia_cero": 8,
   "sin_parche": 8,
-  "criticos": 12,
+  "criticos": 13,
   "exploit_publico": 1,
-  "cves_citados": 170,
+  "cves_citados": 169,
   "fuentes_ok": 25,
   "fuentes_total": 26
  },
@@ -322,6 +322,18 @@
    "ultimo": "2026-12-30T12:00Z"
   },
   {
+   "cve": "CVE-2026-160777",
+   "fuentes": [
+    "cisa",
+    "thehackernews"
+   ],
+   "avisos": 2,
+   "kev": true,
+   "cvss": 9.3,
+   "epss": 0.01446,
+   "ultimo": "2027-01-01T05:47Z"
+  },
+  {
    "cve": "CVE-2026-81735",
    "fuentes": [
     "bleeping",
@@ -335,6 +347,48 @@
   }
  ],
  "avisos": [
+  {
+   "fuente": "thehackernews",
+   "titulo": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+   "enlace": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+   "fecha": "2027-01-01T05:47Z",
+   "cves": [
+    "CVE-2026-160777"
+   ],
+   "cves_total": 1,
+   "texto_explotada": true,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [
+    "CVE-2026-160777"
+   ],
+   "explotada": true,
+   "critica": true,
+   "cvss_max": 9.3,
+   "epss_max": 0.0145,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
+  {
+   "fuente": "debian",
+   "titulo": "DSA-6743-1 linux - security update",
+   "enlace": "https://lists.debian.org/debian-security-announce/2027/msg00000.html",
+   "fecha": "2027-01-01T00:00Z",
+   "cves": [],
+   "cves_total": 0,
+   "texto_explotada": false,
+   "texto_critica": false,
+   "dia_cero": false,
+   "sin_parche": false,
+   "kev": [],
+   "explotada": false,
+   "critica": false,
+   "cvss_max": null,
+   "epss_max": null,
+   "exploit_publico": false,
+   "exploitdb": null
+  },
   {
    "fuente": "ubuntu",
    "titulo": "USN-9944-1: Linux kernel (Raspberry Pi) vulnerabilities",
@@ -3404,84 +3458,6 @@
    "texto_critica": false,
    "dia_cero": false,
    "sin_parche": true,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "ubuntu",
-   "titulo": "USN-9926-1: Anacron vulnerability",
-   "enlace": "https://ubuntu.com/security/notices/USN-9926-1",
-   "fecha": "2026-12-25T10:15Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "thehackernews",
-   "titulo": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
-   "enlace": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
-   "fecha": "2026-12-25T09:15Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": null,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "thehackernews",
-   "titulo": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-   "enlace": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
-   "fecha": "2026-12-25T06:53Z",
-   "cves": [
-    "CVE-2026-114015"
-   ],
-   "cves_total": 1,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
-   "kev": [],
-   "explotada": false,
-   "critica": false,
-   "cvss_max": null,
-   "epss_max": 0.0153,
-   "exploit_publico": false,
-   "exploitdb": null
-  },
-  {
-   "fuente": "thehackernews",
-   "titulo": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
-   "enlace": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
-   "fecha": "2026-12-25T05:46Z",
-   "cves": [],
-   "cves_total": 0,
-   "texto_explotada": false,
-   "texto_critica": false,
-   "dia_cero": false,
-   "sin_parche": false,
    "kev": [],
    "explotada": false,
    "critica": false,
