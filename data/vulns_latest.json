@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-31 19:34",
+ "generado_utc": "2027-01-01 01:57",
  "ventana_dias": 7,
  "fuentes": {
   "nvd": "ok",
@@ -10,22 +10,22 @@
   "github_advisories": "ok"
  },
  "resumen": {
-  "cves": 3184,
-  "criticos": 310,
+  "cves": 3205,
+  "criticos": 309,
   "explotados": 5,
   "urgentes": 121,
   "epss_10": 1,
-  "sin_puntuar": 310,
+  "sin_puntuar": 333,
   "por_prioridad": {
    "explotada": 5,
    "urgente": 121,
-   "alta": 1449,
-   "media": 1148,
-   "baja": 461
+   "alta": 1432,
+   "media": 1160,
+   "baja": 487
   },
-  "paquetes_maliciosos": 275,
+  "paquetes_maliciosos": 244,
   "exploit_publico": 0,
-  "poc_github": 92,
+  "poc_github": 93,
   "ransomware": 0,
   "dia_cero": 4
  },
@@ -2502,7 +2502,7 @@
     "CWE-327",
     "CWE-347"
    ],
-   "estado_nvd": "Awaiting Analysis",
+   "estado_nvd": "Undergoing Analysis",
    "exploit_publico": null,
    "exploitdb": null,
    "ransomware": false,
@@ -2893,7 +2893,7 @@
     "CWE-269",
     "CWE-552"
    ],
-   "estado_nvd": "Awaiting Analysis",
+   "estado_nvd": "Undergoing Analysis",
    "exploit_publico": null,
    "exploitdb": null,
    "ransomware": false,
@@ -4975,7 +4975,7 @@
    "cwe": [
     "CWE-248"
    ],
-   "estado_nvd": "Awaiting Analysis",
+   "estado_nvd": "Undergoing Analysis",
    "exploit_publico": null,
    "exploitdb": null,
    "ransomware": false,
@@ -6459,30 +6459,6 @@
    "avisos_total": 0
   },
   {
-   "cve": "CVE-2026-159556",
-   "publicado": "2026-12-24",
-   "prioridad": "alta",
-   "cvss": 7.1,
-   "gravedad": "high",
-   "epss": 0.00948,
-   "epss_percentil": 0.63132,
-   "kev": false,
-   "categoria": "web",
-   "fabricante": "",
-   "cwe": [
-    "CWE-476"
-   ],
-   "estado_nvd": "Received",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "poc",
-   "descripcion": "Argo Workflows 3.x from 3.0.0, 4.0.0 before 4.0.17, and 4.1.0 before 4.1.8 contains a nil pointer dereference in WorkflowLogs, where the log goroutine dereferences the original nil logOptions outside the HTTP/gRPC recovery boundary. Authenticated remote attackers can repeatedly r…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
    "cve": "CVE-2026-161952",
    "publicado": "2026-12-29",
    "prioridad": "alta",
@@ -7049,7 +7025,7 @@
     "CWE-400",
     "CWE-835"
    ],
-   "estado_nvd": "Awaiting Analysis",
+   "estado_nvd": "Undergoing Analysis",
    "exploit_publico": null,
    "exploitdb": null,
    "ransomware": false,
@@ -8614,7 +8590,7 @@
    "cwe": [
     "CWE-613"
    ],
-   "estado_nvd": "Awaiting Analysis",
+   "estado_nvd": "Undergoing Analysis",
    "exploit_publico": null,
    "exploitdb": null,
    "ransomware": false,
@@ -8957,55 +8933,6 @@
    "dia_cero": false,
    "explotacion_ssvc": "none",
    "descripcion": "A path traversal vulnerability in DownloadHttpTransaction of Convertigo Server 8.3.0 through 8.4.3 (8.3.13 and earlier on the 8.3 branch) allows an attacker who controls or influences the response of the remote server to write files outside the configured download folder with the…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
-   "cve": "CVE-2026-159331",
-   "publicado": "2026-12-25",
-   "prioridad": "alta",
-   "cvss": 6.9,
-   "gravedad": "medium",
-   "epss": 0.0084,
-   "epss_percentil": 0.59798,
-   "kev": false,
-   "categoria": "otros",
-   "fabricante": "",
-   "cwe": [
-    "CWE-320",
-    "CWE-321"
-   ],
-   "estado_nvd": "Deferred",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "poc",
-   "descripcion": "A vulnerability was identified in Securo-Finance Securo up to 0.19.0. Affected by this issue is some unknown functionality of the file backend/app/core/config.py of the component JWT Authentication. Such manipulation leads to use of hard-coded cryptographic key . It is possible t…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
-   "cve": "CVE-2026-159564",
-   "publicado": "2026-12-24",
-   "prioridad": "alta",
-   "cvss": 9.4,
-   "gravedad": "critical",
-   "epss": 0.00839,
-   "epss_percentil": 0.59765,
-   "kev": false,
-   "categoria": "otros",
-   "fabricante": "",
-   "cwe": [
-    "CWE-88"
-   ],
-   "estado_nvd": "Received",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "Argo CD 2.1.0 before 3.4.19, 3.5.0 before 3.5.13, and 3.6.0 before 3.6.7 contains an argument injection vulnerability that allows authenticated users with applications,get permission to execute commands in repo-server via a Kustomize helmCharts releaseName. Attackers can upload a…",
    "avisos": [],
    "avisos_total": 0
   },
@@ -10019,30 +9946,6 @@
    "avisos_total": 0
   },
   {
-   "cve": "CVE-2026-158688",
-   "publicado": "2026-12-24",
-   "prioridad": "alta",
-   "cvss": 9.1,
-   "gravedad": "critical",
-   "epss": 0.00803,
-   "epss_percentil": 0.58591,
-   "kev": false,
-   "categoria": "otros",
-   "fabricante": "",
-   "cwe": [
-    "CWE-777"
-   ],
-   "estado_nvd": "Received",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "Net::Netmask versions before 3.000 for Perl create 0.0.0.0/0 from a malformed hexadecimal netmask. Net::Netmask parses, manipulates and looks up IP network blocks. A netmask passed as a separate argument is treated as hexadecimal when \"0x\" and a hexadecimal digit appear anywhere …",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
    "cve": "CVE-2026-160196",
    "publicado": "2026-12-27",
    "prioridad": "alta",
@@ -10064,30 +9967,6 @@
    "dia_cero": false,
    "explotacion_ssvc": "poc",
    "descripcion": "A vulnerability was found in OrchestratorInc agent-orchestrator up to 0.14.5. This impacts the function terminalMuxHandler of the file backend/internal/httpd/terminal_mux.go of the component Terminal Mux WebSocket. Performing a manipulation results in missing authorization. The a…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
-   "cve": "CVE-2026-158687",
-   "publicado": "2026-12-24",
-   "prioridad": "alta",
-   "cvss": 7.5,
-   "gravedad": "high",
-   "epss": 0.00803,
-   "epss_percentil": 0.5859,
-   "kev": false,
-   "categoria": "otros",
-   "fabricante": "",
-   "cwe": [
-    "CWE-770"
-   ],
-   "estado_nvd": "Received",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "Net::Netmask versions before 3.000 for Perl allow memory exhaustion because checkNetblock adds a table entry for each block it does not find. Net::Netmask parses, manipulates and looks up IP network blocks. Looking up a block with a base address that is not in the table creates a…",
    "avisos": [],
    "avisos_total": 0
   },
@@ -10661,7 +10540,7 @@
     "CWE-269",
     "CWE-552"
    ],
-   "estado_nvd": "Awaiting Analysis",
+   "estado_nvd": "Undergoing Analysis",
    "exploit_publico": null,
    "exploitdb": null,
    "ransomware": false,
@@ -10740,30 +10619,6 @@
    "dia_cero": false,
    "explotacion_ssvc": "none",
    "descripcion": "Universal Media Server before 15.11.1 contains an authorization bypass vulnerability that allows unauthenticated attackers to hijack web player sessions by supplying another user's renderer uuid. Attackers can retrieve uuids from the unauthenticated /v1/api/renderers/ endpoint an…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
-   "cve": "CVE-2026-158683",
-   "publicado": "2026-12-24",
-   "prioridad": "alta",
-   "cvss": 7.5,
-   "gravedad": "high",
-   "epss": 0.00779,
-   "epss_percentil": 0.57765,
-   "kev": false,
-   "categoria": "otros",
-   "fabricante": "",
-   "cwe": [
-    "CWE-754"
-   ],
-   "estado_nvd": "Received",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "Net::Netmask versions from 2.0001 before 3.000 for Perl remove the 0.0.0.0/0 entry from a block table when deleteNetblock is called on an invalid block. Net::Netmask parses, manipulates and looks up IP network blocks. new returns an object for input it cannot parse and records th…",
    "avisos": [],
    "avisos_total": 0
   },
@@ -11004,30 +10859,6 @@
    "dia_cero": false,
    "explotacion_ssvc": "none",
    "descripcion": "A remote code execution vulnerability was discovered in NCOM version NCOM 24 FP3. A user with low privileges could potentially execute attacker-controlled Python code.",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
-   "cve": "CVE-2026-159291",
-   "publicado": "2026-12-24",
-   "prioridad": "alta",
-   "cvss": 5.5,
-   "gravedad": "medium",
-   "epss": 0.00772,
-   "epss_percentil": 0.57525,
-   "kev": false,
-   "categoria": "iot",
-   "fabricante": "D-Link",
-   "cwe": [
-    "CWE-287"
-   ],
-   "estado_nvd": "Deferred",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "poc",
-   "descripcion": "A vulnerability was determined in D-Link DIR-BE3602 1.04-20250721. This affects an unknown function of the file /uhttpd/uhttpd_ubus.so. This manipulation causes improper authentication. The attack may be initiated remotely. The exploit has been publicly disclosed and may be utili…",
    "avisos": [],
    "avisos_total": 0
   },
@@ -11476,7 +11307,7 @@
    "cwe": [
     "CWE-613"
    ],
-   "estado_nvd": "Awaiting Analysis",
+   "estado_nvd": "Undergoing Analysis",
    "exploit_publico": null,
    "exploitdb": null,
    "ransomware": false,
@@ -11872,30 +11703,6 @@
    "avisos_total": 0
   },
   {
-   "cve": "CVE-2026-159566",
-   "publicado": "2026-12-24",
-   "prioridad": "alta",
-   "cvss": 8.7,
-   "gravedad": "high",
-   "epss": 0.00741,
-   "epss_percentil": 0.56411,
-   "kev": false,
-   "categoria": "otros",
-   "fabricante": "",
-   "cwe": [
-    "CWE-476"
-   ],
-   "estado_nvd": "Received",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "Argo CD from 0.5.0 before 3.4.15, 3.5.0 before 3.5.9, and 3.6.0 before 3.6.3 contains a nil pointer dereference in argocd-server's pre-authentication repository URL rewriting, allowing unauthenticated attackers to crash the process via repository API requests missing the reposito…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
    "cve": "CVE-2026-160794",
    "publicado": "2026-12-29",
    "prioridad": "alta",
@@ -12061,30 +11868,6 @@
    "dia_cero": false,
    "explotacion_ssvc": "none",
    "descripcion": "Mojo::DOM versions before 9.56 for Perl allow CPU exhaustion via long runs of whitespace in attribute values matched by class selectors. Mojo::DOM is an HTML and XML DOM parser with CSS selectors. For class selectors and the \"~=\" attribute operator, Mojo::DOM::CSS matches the att…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
-   "cve": "CVE-2021-4483",
-   "publicado": "2026-12-24",
-   "prioridad": "alta",
-   "cvss": 7.5,
-   "gravedad": "high",
-   "epss": 0.00739,
-   "epss_percentil": 0.56349,
-   "kev": false,
-   "categoria": "otros",
-   "fabricante": "",
-   "cwe": [
-    "CWE-1286"
-   ],
-   "estado_nvd": "Received",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "Net::Netmask versions before 2.0000 for Perl accept IPv4 octets that are not decimal numbers in match, findNetblock and range2cidrlist. Net::Netmask parses, manipulates and looks up IP network blocks. Each dot-separated field only has to end in a digit and is converted as a Perl …",
    "avisos": [],
    "avisos_total": 0
   },
@@ -12632,7 +12415,7 @@
     "CWE-22"
    ],
    "estado_nvd": "Received",
-   "exploit_publico": null,
+   "exploit_publico": "github",
    "exploitdb": null,
    "ransomware": false,
    "dia_cero": false,
@@ -12753,7 +12536,7 @@
    "cwe": [
     "CWE-22"
    ],
-   "estado_nvd": "Awaiting Analysis",
+   "estado_nvd": "Undergoing Analysis",
    "exploit_publico": null,
    "exploitdb": null,
    "ransomware": false,
@@ -13305,7 +13088,7 @@
     "CWE-1284",
     "CWE-787"
    ],
-   "estado_nvd": "Awaiting Analysis",
+   "estado_nvd": "Undergoing Analysis",
    "exploit_publico": null,
    "exploitdb": null,
    "ransomware": false,
@@ -13580,54 +13363,6 @@
    "avisos_total": 0
   },
   {
-   "cve": "CVE-2026-158686",
-   "publicado": "2026-12-24",
-   "prioridad": "alta",
-   "cvss": 7.5,
-   "gravedad": "high",
-   "epss": 0.00711,
-   "epss_percentil": 0.55295,
-   "kev": false,
-   "categoria": "otros",
-   "fabricante": "",
-   "cwe": [
-    "CWE-1025"
-   ],
-   "estado_nvd": "Received",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "Net::Netmask versions from 1.9104 before 3.000 for Perl report stored IPv6 blocks as absent in checkNetblock, so a deny list check never matches them. Net::Netmask parses, manipulates and looks up IP network blocks. storeNetblock stores an IPv6 block under its base address with a…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
-   "cve": "CVE-2026-158691",
-   "publicado": "2026-12-24",
-   "prioridad": "alta",
-   "cvss": 7.5,
-   "gravedad": "high",
-   "epss": 0.00711,
-   "epss_percentil": 0.55295,
-   "kev": false,
-   "categoria": "otros",
-   "fabricante": "",
-   "cwe": [
-    "CWE-1286"
-   ],
-   "estado_nvd": "Received",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "Net::Netmask versions before 3.000 for Perl accept IPv4 addresses with trailing dots in match, findNetblock and range2cidrlist. Net::Netmask parses, manipulates and looks up IP network blocks. The address is split on dots and trailing empty fields are dropped, so \"10.0.0.1.\" and …",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
    "cve": "CVE-2026-160578",
    "publicado": "2026-12-27",
    "prioridad": "alta",
@@ -13672,31 +13407,6 @@
    "dia_cero": false,
    "explotacion_ssvc": "poc",
    "descripcion": "m3u-editor before 0.14.13 contains an authorization bypass vulnerability in M3uProxyService::resolveMediaServerUpstreamUrl() that rewrites /webdav-media/<id>/stream/ channel URLs using any WebDAV integration's stored credentials. Authenticated users with use_proxy permission can …",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
-   "cve": "CVE-2026-159295",
-   "publicado": "2026-12-25",
-   "prioridad": "alta",
-   "cvss": 5.5,
-   "gravedad": "medium",
-   "epss": 0.0071,
-   "epss_percentil": 0.55252,
-   "kev": false,
-   "categoria": "iot",
-   "fabricante": "D-Link",
-   "cwe": [
-    "CWE-287",
-    "CWE-306"
-   ],
-   "estado_nvd": "Deferred",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "poc",
-   "descripcion": "A security vulnerability has been detected in D-Link DIR-1260 up to 4.5.2. Affected by this issue is the function cpe_end_point of the file anweb. The manipulation of the argument Password leads to missing authentication. The attack is possible to be carried out remotely. The exp…",
    "avisos": [],
    "avisos_total": 0
   },
@@ -14542,6 +14252,296 @@
    "descripcion": "The debug server under /debug/ is limited to root-org SERVER_ADMIN users. The server displays a number of debug \"profile\"s. The logs profile shows the server’s in-memory log ring. It is possible to inject unsanitized html into the server's log without authenticating, such that wh…",
    "avisos": [],
    "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-162177",
+   "publicado": "2026-12-30",
+   "prioridad": "alta",
+   "cvss": 8.6,
+   "gravedad": "high",
+   "epss": 0.00687,
+   "epss_percentil": 0.5435,
+   "kev": false,
+   "categoria": "otros",
+   "fabricante": "",
+   "cwe": [
+    "CWE-119",
+    "CWE-121"
+   ],
+   "estado_nvd": "Deferred",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "poc",
+   "descripcion": "A vulnerability was detected in Mercury MNVR816 3.0.1.0.6. This vulnerability affects unknown code of the file /usr/bin/dsd. The manipulation of the argument timezone results in stack-based buffer overflow. It is possible to launch the attack remotely. The exploit is now public a…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-145753",
+   "publicado": "2026-12-28",
+   "prioridad": "alta",
+   "cvss": 8.3,
+   "gravedad": "high",
+   "epss": 0.00687,
+   "epss_percentil": 0.5433,
+   "kev": false,
+   "categoria": "otros",
+   "fabricante": "",
+   "cwe": [
+    "CWE-79"
+   ],
+   "estado_nvd": "Received",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": null,
+   "descripcion": "Pexip Infinity before 42.1 is affected by improper neutralization of input when rendering chat messages in the legacy webapp2 client, allowing another meeting participant to execute code within another participant’s browser.",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-73687",
+   "publicado": "2026-12-29",
+   "prioridad": "alta",
+   "cvss": 8.7,
+   "gravedad": "high",
+   "epss": 0.00686,
+   "epss_percentil": 0.54323,
+   "kev": false,
+   "categoria": "otros",
+   "fabricante": "",
+   "cwe": [
+    "CWE-321",
+    "CWE-639"
+   ],
+   "estado_nvd": "Received",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "Xorcom CompletePBX before 5.4.1 contains an information disclosure vulnerability in the phonebook provisioning URL that allows unauthenticated attackers to download the phonebooks of every tenant. Access to GET /phonebooks/<token>/phonebook.xml is authorized by a token encrypted …",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-160658",
+   "publicado": "2026-12-28",
+   "prioridad": "alta",
+   "cvss": 8.6,
+   "gravedad": "high",
+   "epss": 0.00686,
+   "epss_percentil": 0.5432,
+   "kev": false,
+   "categoria": "otros",
+   "fabricante": "",
+   "cwe": [
+    "CWE-639"
+   ],
+   "estado_nvd": "Received",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "PegaProx before 1.6.0 contains an authorization bypass vulnerability in update_vm_config_api() and the cdrom route that allows authenticated users to access foreign guest disks by naming other guests' volumes in drive values. Attackers with vm.config on one guest can attach, impo…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-159542",
+   "publicado": "2026-12-25",
+   "prioridad": "alta",
+   "cvss": 5.5,
+   "gravedad": "medium",
+   "epss": 0.00686,
+   "epss_percentil": 0.54306,
+   "kev": false,
+   "categoria": "iot",
+   "fabricante": "D-Link",
+   "cwe": [
+    "CWE-200",
+    "CWE-284"
+   ],
+   "estado_nvd": "Deferred",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "poc",
+   "descripcion": "A vulnerability was found in D-Link DIR-1260 up to 4.0.7. Affected by this vulnerability is an unknown functionality of the file /autoconf.js of the component anweb. The manipulation results in information disclosure. The attack can be launched remotely. The exploit has been made…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-160190",
+   "publicado": "2026-12-26",
+   "prioridad": "alta",
+   "cvss": 9.4,
+   "gravedad": "critical",
+   "epss": 0.00685,
+   "epss_percentil": 0.54241,
+   "kev": false,
+   "categoria": "otros",
+   "fabricante": "",
+   "cwe": [
+    "CWE-306"
+   ],
+   "estado_nvd": "Received",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "Missing authentication for critical function vulnerability in PruvaSoft Apinizer API GW allows Authentication Bypass. This issue affects Apinizer API GW: before 2027.01.02.",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-149385",
+   "publicado": "2026-12-27",
+   "prioridad": "alta",
+   "cvss": 9.1,
+   "gravedad": "critical",
+   "epss": 0.00685,
+   "epss_percentil": 0.54247,
+   "kev": false,
+   "categoria": "empresarial",
+   "fabricante": "Apache",
+   "cwe": [
+    "CWE-22"
+   ],
+   "estado_nvd": "Awaiting Analysis",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "The Microsoft Azure provider's GCSToAzureBlobStorageOperator and S3ToAzureBlobStorageOperator built destination blob names from source object names without rejecting `..` segments. Someone able to create objects in the source GCS or S3 bucket could make the operator write blobs o…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-160151",
+   "publicado": "2026-12-27",
+   "prioridad": "alta",
+   "cvss": 5.5,
+   "gravedad": "medium",
+   "epss": 0.00685,
+   "epss_percentil": 0.54254,
+   "kev": false,
+   "categoria": "otros",
+   "fabricante": "",
+   "cwe": [
+    "CWE-320",
+    "CWE-321"
+   ],
+   "estado_nvd": "Deferred",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "poc",
+   "descripcion": "A vulnerability was identified in jimmy201602 WebTerminal up to 0.9.6.1. Affected is an unknown function of the file webterminal/settings.py of the component JWT Authentication. Such manipulation leads to use of hard-coded cryptographic key . The attack may be launched remotely. …",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-161563",
+   "publicado": "2026-12-29",
+   "prioridad": "alta",
+   "cvss": 5.3,
+   "gravedad": "medium",
+   "epss": 0.00685,
+   "epss_percentil": 0.54248,
+   "kev": false,
+   "categoria": "otros",
+   "fabricante": "",
+   "cwe": [
+    "CWE-918"
+   ],
+   "estado_nvd": "Received",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "poc",
+   "descripcion": "MyBibliotheca through 3.0.4 contains a server-side request forgery vulnerability in process_image_from_url() that allows authenticated users to reach internal services by abusing HTTP redirects. Attackers can submit a new_cover_url to POST /book/<uid>/replace_cover pointing to a …",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-161575",
+   "publicado": "2026-12-29",
+   "prioridad": "alta",
+   "cvss": 5.3,
+   "gravedad": "medium",
+   "epss": 0.00685,
+   "epss_percentil": 0.54249,
+   "kev": false,
+   "categoria": "otros",
+   "fabricante": "",
+   "cwe": [
+    "CWE-639"
+   ],
+   "estado_nvd": "Received",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "poc",
+   "descripcion": "DRYTRIX TimeTracker before 5.25.1 contains a missing authorization vulnerability in pay_invoice() that allows authenticated users to view other users' invoices by supplying arbitrary invoice IDs. Attackers can request the /invoices/<invoice_id>/pay endpoint with another user's in…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-110274",
+   "publicado": "2026-12-28",
+   "prioridad": "alta",
+   "cvss": 7.5,
+   "gravedad": "high",
+   "epss": 0.00684,
+   "epss_percentil": 0.54207,
+   "kev": false,
+   "categoria": "otros",
+   "fabricante": "",
+   "cwe": [
+    "CWE-444"
+   ],
+   "estado_nvd": "Received",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "Mojolicious::Static versions before 9.51 for Perl send more data than the declared Content-Length for range requests that end at the first byte. Mojolicious::Static serves static files for Mojolicious applications. For \"Range: bytes=0-0\" the response declares a length of 1. Mojo:…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-157713",
+   "publicado": "2026-12-29",
+   "prioridad": "alta",
+   "cvss": 8.1,
+   "gravedad": "high",
+   "epss": 0.00683,
+   "epss_percentil": 0.54164,
+   "kev": false,
+   "categoria": "linux",
+   "fabricante": "Linux",
+   "cwe": [],
+   "estado_nvd": "Received",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": null,
+   "descripcion": "In the Linux kernel, the following vulnerability has been resolved: vlan: Inherit rx_uses_md_dst in the MACsec offload ops For an offloaded MACsec device on top of a VLAN, handle_not_macsec() reads rx_uses_md_dst from the VLAN's macsec_ops, which forward to the real device but le…",
+   "avisos": [],
+   "avisos_total": 0
   }
  ],
  "cves_publicados": 600,
@@ -14558,7 +14558,7 @@
     "explotados": [],
     "explotados_total": 0
    },
-   "maliciosos": 198,
+   "maliciosos": 182,
    "maliciosos_mas": false,
    "avisos": 87,
    "avisos_mas": false,
@@ -14692,7 +14692,7 @@
     "explotados": [],
     "explotados_total": 0
    },
-   "maliciosos": 73,
+   "maliciosos": 61,
    "maliciosos_mas": false,
    "avisos": 5,
    "avisos_mas": false,
@@ -14763,7 +14763,7 @@
      "resumen": "SGLang: Unauthenticated model weight exfiltration and tampering through distributed weight-transfer endpoints (CVE-2026-15978)",
      "gravedad": "critical",
      "cvss": 9.1,
-     "epss": 0.0053,
+     "epss": 0.00657,
      "corregido_en": "1.0.0",
      "publicado": "2026-12-30"
     },
@@ -14995,7 +14995,7 @@
      "resumen": "kamal-proxy has no client connection timeouts, allowing denial of service via slow or idle connections",
      "gravedad": "high",
      "cvss": 7.5,
-     "epss": null,
+     "epss": 0.00481,
      "corregido_en": "0.10.2",
      "publicado": "2026-12-30"
     }
@@ -15059,7 +15059,7 @@
     "explotados": [],
     "explotados_total": 0
    },
-   "maliciosos": 4,
+   "maliciosos": 1,
    "maliciosos_mas": false,
    "avisos": 5,
    "avisos_mas": false,
@@ -15076,39 +15076,6 @@
      "epss": null,
      "corregido_en": null,
      "publicado": "2026-12-29"
-    },
-    {
-     "ghsa": "GHSA-gv39-x2v4-573g",
-     "cve": null,
-     "paquete": "newrelic_nsq_plugin",
-     "resumen": "Malicious code in newrelic_nsq_plugin (RubyGems)",
-     "gravedad": "critical",
-     "cvss": null,
-     "epss": null,
-     "corregido_en": null,
-     "publicado": "2026-12-24"
-    },
-    {
-     "ghsa": "GHSA-jx4h-jr5x-5736",
-     "cve": null,
-     "paquete": "awsma_rails",
-     "resumen": "Malicious code in awsma_rails (RubyGems)",
-     "gravedad": "critical",
-     "cvss": null,
-     "epss": null,
-     "corregido_en": null,
-     "publicado": "2026-12-24"
-    },
-    {
-     "ghsa": "GHSA-g7ph-x62r-933q",
-     "cve": null,
-     "paquete": "chemtrails",
-     "resumen": "Malicious code in chemtrails (RubyGems)",
-     "gravedad": "critical",
-     "cvss": null,
-     "epss": null,
-     "corregido_en": null,
-     "publicado": "2026-12-24"
     }
    ],
    "ejemplos_graves": [
@@ -15124,6 +15091,17 @@
      "publicado": "2026-12-30"
     },
     {
+     "ghsa": "GHSA-g8jf-9mcc-x4f2",
+     "cve": "CVE-2026-162295",
+     "paquete": "kamal",
+     "resumen": "kamal-proxy has no client connection timeouts, allowing denial of service via slow or idle connections",
+     "gravedad": "high",
+     "cvss": 7.5,
+     "epss": 0.00481,
+     "corregido_en": "0.10.2",
+     "publicado": "2026-12-30"
+    },
+    {
      "ghsa": "GHSA-86xc-wrr9-xmmq",
      "cve": "CVE-2026-162796",
      "paquete": "puma",
@@ -15133,17 +15111,6 @@
      "epss": null,
      "corregido_en": "7.2.2",
      "publicado": "2026-12-31"
-    },
-    {
-     "ghsa": "GHSA-g8jf-9mcc-x4f2",
-     "cve": "CVE-2026-162295",
-     "paquete": "kamal",
-     "resumen": "kamal-proxy has no client connection timeouts, allowing denial of service via slow or idle connections",
-     "gravedad": "high",
-     "cvss": 7.5,
-     "epss": null,
-     "corregido_en": "0.10.2",
-     "publicado": "2026-12-30"
     }
    ],
    "estado": "maliciosos"
@@ -15236,9 +15203,9 @@
    "categoria": "web",
    "nombre": "Aplicaciones web y CMS",
    "estado": "explotacion_activa",
-   "cves": 955,
+   "cves": 962,
    "criticos": 76,
-   "altos": 236,
+   "altos": 241,
    "urgentes": 18,
    "epss_max": 0.0573,
    "fabricantes": [
@@ -15333,16 +15300,15 @@
    "categoria": "linux",
    "nombre": "Linux",
    "estado": "explotacion_activa",
-   "cves": 345,
+   "cves": 344,
    "criticos": 4,
-   "altos": 62,
+   "altos": 59,
    "urgentes": 4,
    "epss_max": 0.0273,
    "fabricantes": [
     "Linux",
     "Red Hat",
     "Canonical",
-    "Ubuntu",
     "Debian"
    ],
    "kev_recientes": [
@@ -15406,17 +15372,17 @@
    "categoria": "virtualizacion",
    "nombre": "Virtualización y nube",
    "estado": "explotacion_activa",
-   "cves": 22,
+   "cves": 20,
    "criticos": 3,
-   "altos": 8,
+   "altos": 7,
    "urgentes": 3,
    "epss_max": 0.0626,
    "fabricantes": [
     "Docker",
     "AWS",
-    "Kubernetes",
     "Amazon",
-    "Validator"
+    "Validator",
+    "Kubernetes"
    ],
    "kev_recientes": [
     {
@@ -15733,14 +15699,13 @@
    "nombre": "Windows y Microsoft",
    "estado": "explotacion_activa",
    "cves": 19,
-   "criticos": 2,
-   "altos": 7,
+   "criticos": 1,
+   "altos": 8,
    "urgentes": 0,
    "epss_max": 0.0118,
    "fabricantes": [
     "Windows",
-    "Microsoft",
-    "Azure"
+    "Microsoft"
    ],
    "kev_recientes": [
     {
@@ -15890,9 +15855,9 @@
    "categoria": "otros",
    "nombre": "Otros",
    "estado": "explotacion_activa",
-   "cves": 1441,
-   "criticos": 176,
-   "altos": 562,
+   "cves": 1459,
+   "criticos": 173,
+   "altos": 567,
    "urgentes": 78,
    "epss_max": 0.0396,
    "fabricantes": [
@@ -16039,8 +16004,8 @@
    "categoria": "iot",
    "nombre": "Routers domésticos, IoT y cámaras",
    "estado": "riesgo_alto",
-   "cves": 37,
-   "criticos": 6,
+   "cves": 35,
+   "criticos": 9,
    "altos": 15,
    "urgentes": 5,
    "epss_max": 0.0252,
@@ -16095,7 +16060,7 @@
    "categoria": "ia",
    "nombre": "IA y agentes (LLM · MCP)",
    "estado": "riesgo_alto",
-   "cves": 33,
+   "cves": 34,
    "criticos": 5,
    "altos": 9,
    "urgentes": 3,
