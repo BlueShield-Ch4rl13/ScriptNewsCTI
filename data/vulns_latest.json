@@ -1,5 +1,5 @@
 {
- "generado_utc": "2027-01-01 19:31",
+ "generado_utc": "2027-01-02 01:59",
  "ventana_dias": 7,
  "fuentes": {
   "nvd": "ok",
@@ -10,22 +10,22 @@
   "github_advisories": "ok"
  },
  "resumen": {
-  "cves": 3229,
-  "criticos": 318,
+  "cves": 3237,
+  "criticos": 315,
   "explotados": 6,
-  "urgentes": 128,
+  "urgentes": 124,
   "epss_10": 1,
-  "sin_puntuar": 333,
+  "sin_puntuar": 334,
   "por_prioridad": {
    "explotada": 6,
-   "urgente": 128,
-   "alta": 1406,
-   "media": 1181,
-   "baja": 508
+   "urgente": 124,
+   "alta": 1409,
+   "media": 1191,
+   "baja": 507
   },
-  "paquetes_maliciosos": 253,
+  "paquetes_maliciosos": 239,
   "exploit_publico": 0,
-  "poc_github": 111,
+  "poc_github": 116,
   "ransomware": 0,
   "dia_cero": 5
  },
@@ -296,30 +296,6 @@
    "dia_cero": false,
    "explotacion_ssvc": "none",
    "descripcion": "Volumio before 4.264 contains an OS command injection vulnerability that allows unauthenticated attackers to invoke plugin methods through the Socket.IO callMethod event handler. Attackers reaching port 3000 can inject shell commands into methods like setTimezone() or setHostname…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
-   "cve": "CVE-2026-110355",
-   "publicado": "2026-12-26",
-   "prioridad": "urgente",
-   "cvss": 9.2,
-   "gravedad": "critical",
-   "epss": 0.04833,
-   "epss_percentil": 0.92507,
-   "kev": false,
-   "categoria": "web",
-   "fabricante": "",
-   "cwe": [
-    "CWE-1336"
-   ],
-   "estado_nvd": "Received",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": null,
-   "descripcion": "In imperia CMS before 11.8.0, the unauthenticated cgi-bin/site_active.pl endpoint passes request parameters directly into Imperia::SiteActive->process, where the TEMPLATE parameter can be used as an Imperia view template name. A crafted {SITE_ACTIVE} template value escapes the ge…",
    "avisos": [],
    "avisos_total": 0
   },
@@ -616,30 +592,6 @@
    "dia_cero": false,
    "explotacion_ssvc": "poc",
    "descripcion": "A flaw has been found in Universidad de Chile SUCHAI Flight Software up to 3.0.0.rc-2. Affected is the function tm_merge_file of the file src/system/cmdTM.c. Executing a manipulation of the argument file_name can lead to os command injection. The attack may be launched remotely. …",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
-   "cve": "CVE-2026-150061",
-   "publicado": "2026-12-26",
-   "prioridad": "urgente",
-   "cvss": 9.1,
-   "gravedad": "critical",
-   "epss": 0.02727,
-   "epss_percentil": 0.86988,
-   "kev": false,
-   "categoria": "linux",
-   "fabricante": "Linux",
-   "cwe": [
-    "CWE-78"
-   ],
-   "estado_nvd": "Received",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": null,
-   "descripcion": "Haivision (Aviwest) Streamhub before 4.4.9 allows remote command execution. Poor neutralization/sanitization of an input value allows an authenticated user to remotely execute a Linux command under specific circumstances when updating the Samba/FTP password. This allows for the r…",
    "avisos": [],
    "avisos_total": 0
   },
@@ -1268,30 +1220,6 @@
    "dia_cero": false,
    "explotacion_ssvc": "none",
    "descripcion": "Pulumi MCP Server (@pulumi/mcp-server) from 0.1.6 and prior to 0.3.0 contains a missing authentication vulnerability in its HTTP transport, which binds to all interfaces by default and mints MCP sessions without any credential, combined with registry tools that pass a caller-supp…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
-   "cve": "CVE-2026-112890",
-   "publicado": "2026-12-26",
-   "prioridad": "urgente",
-   "cvss": 9.3,
-   "gravedad": "critical",
-   "epss": 0.01734,
-   "epss_percentil": 0.79119,
-   "kev": false,
-   "categoria": "otros",
-   "fabricante": "",
-   "cwe": [
-    "CWE-78"
-   ],
-   "estado_nvd": "Received",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "InfoScale License Management Service (LMS) 9 before 9.2.0 allows OS command injection.",
    "avisos": [],
    "avisos_total": 0
   },
@@ -3185,30 +3113,6 @@
    "avisos_total": 0
   },
   {
-   "cve": "CVE-2026-108172",
-   "publicado": "2026-12-25",
-   "prioridad": "urgente",
-   "cvss": 9.6,
-   "gravedad": "critical",
-   "epss": 0.00776,
-   "epss_percentil": 0.57683,
-   "kev": false,
-   "categoria": "otros",
-   "fabricante": "",
-   "cwe": [
-    "CWE-502"
-   ],
-   "estado_nvd": "Received",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "poc",
-   "descripcion": "Docusnap Server 15 before 15.0.528.26302 used an insecure JSON deserialization setting for processing snapshots supplied by discovery clients, and derives the passwords of the discovery clients using a static salt. Consequently, unauthenticated attackers with network access to th…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
    "cve": "CVE-2026-160897",
    "publicado": "2026-12-28",
    "prioridad": "urgente",
@@ -3464,7 +3368,7 @@
     "CWE-78"
    ],
    "estado_nvd": "Deferred",
-   "exploit_publico": null,
+   "exploit_publico": "github",
    "exploitdb": null,
    "ransomware": false,
    "dia_cero": false,
@@ -4031,31 +3935,6 @@
    "dia_cero": false,
    "explotacion_ssvc": "none",
    "descripcion": "Robustel M1200 firmware before 5.3.7 contains an OS command injection vulnerability in the /ajax/unblock_one_login handler that allows authenticated administrators to create or truncate arbitrary files as root. The c_webs_unblock_one_login function in roscgi.so inserts the file_n…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
-   "cve": "CVE-2026-162641",
-   "publicado": "2026-12-31",
-   "prioridad": "alta",
-   "cvss": 7.3,
-   "gravedad": "high",
-   "epss": 0.01657,
-   "epss_percentil": 0.78143,
-   "kev": false,
-   "categoria": "virtualizacion",
-   "fabricante": "Docker",
-   "cwe": [
-    "CWE-77",
-    "CWE-78"
-   ],
-   "estado_nvd": "Deferred",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": null,
-   "descripcion": "A security vulnerability has been detected in lrnselfreliance WROLPi up to 0.40.0-beta. This issue affects the function run_single_file/take_screenshot/extract_readability of the file docker/archive/main.py of the component Archive Microservice. The manipulation of the argument u…",
    "avisos": [],
    "avisos_total": 0
   },
@@ -5021,30 +4900,6 @@
    "dia_cero": false,
    "explotacion_ssvc": "none",
    "descripcion": "Papercut SMTP 8.0.0 before 8.1.2 contains an information disclosure vulnerability that allows unauthenticated attackers to read stored SMTP passwords by querying the unauthenticated /api/logs endpoint. Attackers can trigger or wait for a Forward or Relay rule send failure, which …",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
-   "cve": "CVE-2026-132817",
-   "publicado": "2026-12-25",
-   "prioridad": "alta",
-   "cvss": 7.5,
-   "gravedad": "high",
-   "epss": 0.01132,
-   "epss_percentil": 0.6836,
-   "kev": false,
-   "categoria": "otros",
-   "fabricante": "",
-   "cwe": [
-    "CWE-476"
-   ],
-   "estado_nvd": "Received",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "In strongSwan before 6.2.0, a vulnerability in libcharon related to the handling of an INFORMATIONAL request containing an AUTH_LIFETIME notify on an unestablished IKE SA can result in a crash.",
    "avisos": [],
    "avisos_total": 0
   },
@@ -9238,30 +9093,6 @@
    "avisos_total": 0
   },
   {
-   "cve": "CVE-2026-150062",
-   "publicado": "2026-12-26",
-   "prioridad": "alta",
-   "cvss": 9.8,
-   "gravedad": "critical",
-   "epss": 0.00849,
-   "epss_percentil": 0.60102,
-   "kev": false,
-   "categoria": "otros",
-   "fabricante": "",
-   "cwe": [
-    "CWE-798"
-   ],
-   "estado_nvd": "Received",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "Aviwest (Haivision) Streamhub before 4.0.0 allows authentication bypass . A hardcoded value can be used to forge a JWT, allowing for administrative access to Websocket resources on the Streamhub, exposing configuration data and the ability to affect the system.",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
    "cve": "CVE-2026-151086",
    "publicado": "2026-12-28",
    "prioridad": "alta",
@@ -9694,30 +9525,6 @@
    "avisos_total": 0
   },
   {
-   "cve": "CVE-2026-103052",
-   "publicado": "2026-12-26",
-   "prioridad": "alta",
-   "cvss": 9.8,
-   "gravedad": "critical",
-   "epss": 0.00831,
-   "epss_percentil": 0.59514,
-   "kev": false,
-   "categoria": "otros",
-   "fabricante": "",
-   "cwe": [
-    "CWE-290"
-   ],
-   "estado_nvd": "Received",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "In RSA Authentication Manager before 8.9 P4, there is an unauthenticated remote code execution chain in the CT-KIP web service, a related issue to CVE-2026-90436. (CT-KIP is RSA's protocol for provisioning SecurID token material to end-user clients, and thus the ctkip-ws service …",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
    "cve": "CVE-2026-162163",
    "publicado": "2026-12-29",
    "prioridad": "alta",
@@ -10000,30 +9807,6 @@
    "dia_cero": false,
    "explotacion_ssvc": "poc",
    "descripcion": "Gately before 0.7.7 contains an allocation of resources without limits vulnerability in the STUN UDP forwarder that ignores the rule's MaxConnections setting. Unauthenticated attackers can send single datagrams from many source ports to a udp4 STUN traversal rule, exhausting file…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
-   "cve": "CVE-2026-124454",
-   "publicado": "2026-12-26",
-   "prioridad": "alta",
-   "cvss": 8.1,
-   "gravedad": "high",
-   "epss": 0.00817,
-   "epss_percentil": 0.59092,
-   "kev": false,
-   "categoria": "otros",
-   "fabricante": "",
-   "cwe": [
-    "CWE-416"
-   ],
-   "estado_nvd": "Received",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "KDE Okular before 26.08.2 allows JavaScript code execution via a crafted PDF document because of a use-after-free.",
    "avisos": [],
    "avisos_total": 0
   },
@@ -14074,30 +13857,6 @@
    "avisos_total": 0
   },
   {
-   "cve": "CVE-2026-132813",
-   "publicado": "2026-12-25",
-   "prioridad": "alta",
-   "cvss": 7.5,
-   "gravedad": "high",
-   "epss": 0.00718,
-   "epss_percentil": 0.55602,
-   "kev": false,
-   "categoria": "otros",
-   "fabricante": "",
-   "cwe": [
-    "CWE-789"
-   ],
-   "estado_nvd": "Received",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "In strongSwan before 6.2.0, a vulnerability in libpttls related to the handling of PT-TLS messages can result in a denial of service due to resource exhaustion or a crash.",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
    "cve": "CVE-2026-160433",
    "publicado": "2026-12-30",
    "prioridad": "alta",
@@ -14553,6 +14312,246 @@
    "descripcion": "Paicoding through 1.0.3 contains a missing authorization vulnerability in admin REST controllers that allows authenticated non-admin users to access admin read endpoints because GlobalViewInterceptor.preHandle() falls back to class-level LOGIN permissions. Attackers can call endp…",
    "avisos": [],
    "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-113639",
+   "publicado": "2026-12-30",
+   "prioridad": "alta",
+   "cvss": 7.2,
+   "gravedad": "high",
+   "epss": 0.00704,
+   "epss_percentil": 0.55066,
+   "kev": false,
+   "categoria": "otros",
+   "fabricante": "",
+   "cwe": [
+    "CWE-22"
+   ],
+   "estado_nvd": "Received",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "A path traversal vulnerability in the certificates.Remove administration service of Convertigo Server 6.0.0 through 8.4.3 (8.3.13 and earlier on the 8.3 branch) allows a remote authenticated user holding the CERTIFICATE_CONFIG role to delete files outside the certificate director…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-138595",
+   "publicado": "2026-12-28",
+   "prioridad": "alta",
+   "cvss": 8.2,
+   "gravedad": "high",
+   "epss": 0.00702,
+   "epss_percentil": 0.54989,
+   "kev": false,
+   "categoria": "otros",
+   "fabricante": "",
+   "cwe": [
+    "CWE-125"
+   ],
+   "estado_nvd": "Received",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "Pexip Infinity before 41.2, plus 42.0, is affected by improper input validation in the media implementation that allows a remote attacker to trigger out-of-bounds read, potentially leading to information disclosure.",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-160090",
+   "publicado": "2026-12-26",
+   "prioridad": "alta",
+   "cvss": 9.4,
+   "gravedad": "critical",
+   "epss": 0.00701,
+   "epss_percentil": 0.54947,
+   "kev": false,
+   "categoria": "otros",
+   "fabricante": "",
+   "cwe": [
+    "CWE-863"
+   ],
+   "estado_nvd": "Deferred",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "OCO-Server before 1.3.0 contains an incorrect authorization vulnerability in CoreLogic::createDeploymentRule() and editDeploymentRule() that checks only group write permission, not per-computer deploy permission. Authenticated users with group write rights can create deployment r…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-162663",
+   "publicado": "2026-12-30",
+   "prioridad": "alta",
+   "cvss": 9.3,
+   "gravedad": "critical",
+   "epss": 0.007,
+   "epss_percentil": 0.54886,
+   "kev": false,
+   "categoria": "otros",
+   "fabricante": "",
+   "cwe": [
+    "CWE-863"
+   ],
+   "estado_nvd": "Received",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "Aralez before 0.96.2 contains an incorrect authorization vulnerability in ForwardAuth::validate() that sets X-Forwarded-Uri to the auth endpoint path instead of the requested path. Unauthenticated attackers can bypass path-based auth rules when the auth service permits its own en…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-131919",
+   "publicado": "2026-12-26",
+   "prioridad": "alta",
+   "cvss": 7.5,
+   "gravedad": "high",
+   "epss": 0.007,
+   "epss_percentil": 0.54933,
+   "kev": false,
+   "categoria": "otros",
+   "fabricante": "",
+   "cwe": [
+    "CWE-78"
+   ],
+   "estado_nvd": "Received",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "OpenStack Networking-Generic-Switch through 10.2.0 does not sanitize all inputs. By setting crafted network metadata, an authenticated user may compel Networking-Generic-Switch to execute arbitrary switch commands.",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-162806",
+   "publicado": "2026-12-31",
+   "prioridad": "alta",
+   "cvss": 7.4,
+   "gravedad": "high",
+   "epss": 0.007,
+   "epss_percentil": 0.54924,
+   "kev": false,
+   "categoria": "otros",
+   "fabricante": "",
+   "cwe": [
+    "CWE-59"
+   ],
+   "estado_nvd": "Deferred",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": null,
+   "descripcion": "BaaRai ARTEX from 0.7.0 before 0.7.2 contains a symlink-based sandbox escape in ask_operator that allows compromised task workers to read root-owned panel files. Attackers using indirect prompt injection can symlink the run directory to / and invoke ask_operator to copy /proc/1/e…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-160799",
+   "publicado": "2026-12-30",
+   "prioridad": "alta",
+   "cvss": 8.5,
+   "gravedad": "high",
+   "epss": 0.00699,
+   "epss_percentil": 0.54855,
+   "kev": false,
+   "categoria": "web",
+   "fabricante": "",
+   "cwe": [
+    "CWE-640"
+   ],
+   "estado_nvd": "Deferred",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "Krayin CRM before 2.2.9 contains a password reset poisoning vulnerability in the admin forgot-password flow that allows unauthenticated attackers to take over administrator accounts. The password reset email builds its reset link with route(), which takes the host from the client…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-162062",
+   "publicado": "2026-12-29",
+   "prioridad": "alta",
+   "cvss": 8.1,
+   "gravedad": "high",
+   "epss": 0.00699,
+   "epss_percentil": 0.54854,
+   "kev": false,
+   "categoria": "otros",
+   "fabricante": "",
+   "cwe": [
+    "CWE-640"
+   ],
+   "estado_nvd": "Received",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "Krayin CRM before 2.2.9 contains a password reset poisoning vulnerability that allows unauthenticated attackers to hijack reset tokens by forging the HTTP Host header. Attackers can submit the admin forgot-password form with a victim's email so the reset link points to their host…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-163527",
+   "publicado": "2026-12-31",
+   "prioridad": "alta",
+   "cvss": 9.8,
+   "gravedad": "critical",
+   "epss": 0.00698,
+   "epss_percentil": 0.54834,
+   "kev": false,
+   "categoria": "otros",
+   "fabricante": "",
+   "cwe": [
+    "CWE-1188"
+   ],
+   "estado_nvd": "Received",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": null,
+   "descripcion": "MONAI Label 0.1.0 before 0.8.9 contains an insecure default initialization vulnerability that allows unauthenticated attackers to access the server because start_server binds to all interfaces while MONAI_LABEL_AUTH_ENABLE defaults to false. Attackers with network access can read…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-162075",
+   "publicado": "2026-12-29",
+   "prioridad": "alta",
+   "cvss": 7.6,
+   "gravedad": "high",
+   "epss": 0.00697,
+   "epss_percentil": 0.5478,
+   "kev": false,
+   "categoria": "otros",
+   "fabricante": "",
+   "cwe": [
+    "CWE-290"
+   ],
+   "estado_nvd": "Received",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "Termix before 26.10.0 contains an authentication bypass vulnerability in the remember-this-device feature that allows attackers to skip second-factor checks by spoofing client-supplied device fingerprints. Attackers with a victim's password and localStorage termixDeviceId value c…",
+   "avisos": [],
+   "avisos_total": 0
   }
  ],
  "cves_publicados": 600,
@@ -14569,13 +14568,35 @@
     "explotados": [],
     "explotados_total": 0
    },
-   "maliciosos": 188,
+   "maliciosos": 186,
    "maliciosos_mas": false,
    "avisos": 87,
    "avisos_mas": false,
    "criticos": 1,
    "altos": 38,
    "ejemplos_maliciosos": [
+    {
+     "ghsa": "GHSA-pjvj-x52f-32rw",
+     "cve": null,
+     "paquete": "@gpzhang2001/sharpkit-tools-darwin-arm64",
+     "resumen": "Malware in @gpzhang2001/sharpkit-tools-darwin-arm64",
+     "gravedad": "critical",
+     "cvss": null,
+     "epss": null,
+     "corregido_en": null,
+     "publicado": "2027-01-01"
+    },
+    {
+     "ghsa": "GHSA-mf6g-8rv3-cwp4",
+     "cve": null,
+     "paquete": "@gpzhang2001/sharpkit-tools-win32-x64",
+     "resumen": "Malware in @gpzhang2001/sharpkit-tools-win32-x64",
+     "gravedad": "critical",
+     "cvss": null,
+     "epss": null,
+     "corregido_en": null,
+     "publicado": "2027-01-01"
+    },
     {
      "ghsa": "GHSA-5x3p-5cg6-hx63",
      "cve": null,
@@ -14603,28 +14624,6 @@
      "cve": null,
      "paquete": "chatly-sdk",
      "resumen": "Malware in chatly-sdk",
-     "gravedad": "critical",
-     "cvss": null,
-     "epss": null,
-     "corregido_en": null,
-     "publicado": "2027-01-01"
-    },
-    {
-     "ghsa": "GHSA-h7f5-hmcx-h4rr",
-     "cve": null,
-     "paquete": "@kestiro/cli-linux-arm64",
-     "resumen": "Malware in @kestiro/cli-linux-arm64",
-     "gravedad": "critical",
-     "cvss": null,
-     "epss": null,
-     "corregido_en": null,
-     "publicado": "2027-01-01"
-    },
-    {
-     "ghsa": "GHSA-752f-g3mq-7vrg",
-     "cve": null,
-     "paquete": "vite-plugin-asset-stamp",
-     "resumen": "Malicious code in vite-plugin-asset-stamp (npm)",
      "gravedad": "critical",
      "cvss": null,
      "epss": null,
@@ -14703,7 +14702,7 @@
     "explotados": [],
     "explotados_total": 0
    },
-   "maliciosos": 64,
+   "maliciosos": 52,
    "maliciosos_mas": false,
    "avisos": 5,
    "avisos_mas": false,
@@ -15214,10 +15213,10 @@
    "categoria": "web",
    "nombre": "Aplicaciones web y CMS",
    "estado": "explotacion_activa",
-   "cves": 930,
+   "cves": 933,
    "criticos": 79,
-   "altos": 234,
-   "urgentes": 21,
+   "altos": 236,
+   "urgentes": 20,
    "epss_max": 0.0855,
    "fabricantes": [
     "WordPress (plugins)",
@@ -15292,90 +15291,18 @@
      "prioridad": "urgente"
     },
     {
-     "cve": "CVE-2026-110355",
-     "fabricante": "",
-     "cvss": 9.2,
-     "epss": 0.04833,
-     "prioridad": "urgente"
-    },
-    {
      "cve": "CVE-2026-160872",
      "fabricante": "",
      "cvss": 9.3,
      "epss": 0.04336,
      "prioridad": "urgente"
-    }
-   ]
-  },
-  {
-   "categoria": "linux",
-   "nombre": "Linux",
-   "estado": "explotacion_activa",
-   "cves": 343,
-   "criticos": 4,
-   "altos": 59,
-   "urgentes": 3,
-   "epss_max": 0.0273,
-   "fabricantes": [
-    "Linux",
-    "Red Hat",
-    "Canonical",
-    "Debian"
-   ],
-   "kev_recientes": [
-    {
-     "cve": "CVE-2026-142119",
-     "fabricante": "ONLYOFFICE",
-     "producto": "Workspace",
-     "nombre": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
-     "anadido": "2026-12-15",
-     "ransomware": false
     },
     {
-     "cve": "CVE-2026-52910",
-     "fabricante": "Linux",
-     "producto": "Kernel",
-     "nombre": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
-     "anadido": "2026-12-09",
-     "ransomware": false
-    }
-   ],
-   "kev_recientes_total": 2,
-   "destacados": [
-    {
-     "cve": "CVE-2026-150061",
-     "fabricante": "Linux",
-     "cvss": 9.1,
-     "epss": 0.02727,
-     "prioridad": "urgente"
-    },
-    {
-     "cve": "CVE-2026-157840",
-     "fabricante": "Linux",
+     "cve": "CVE-2026-163464",
+     "fabricante": "",
      "cvss": 9.8,
-     "epss": 0.02153,
+     "epss": 0.01589,
      "prioridad": "urgente"
-    },
-    {
-     "cve": "CVE-2026-162399",
-     "fabricante": "Red Hat",
-     "cvss": 9.8,
-     "epss": 0.01883,
-     "prioridad": "urgente"
-    },
-    {
-     "cve": "CVE-2026-146619",
-     "fabricante": "Red Hat",
-     "cvss": 8.8,
-     "epss": 0.01514,
-     "prioridad": "alta"
-    },
-    {
-     "cve": "CVE-2026-157800",
-     "fabricante": "Linux",
-     "cvss": 7.5,
-     "epss": 0.01074,
-     "prioridad": "alta"
     }
    ]
   },
@@ -15385,7 +15312,7 @@
    "estado": "explotacion_activa",
    "cves": 19,
    "criticos": 3,
-   "altos": 6,
+   "altos": 5,
    "urgentes": 3,
    "epss_max": 0.0626,
    "fabricantes": [
@@ -15437,17 +15364,89 @@
      "prioridad": "urgente"
     },
     {
-     "cve": "CVE-2026-162641",
-     "fabricante": "Docker",
-     "cvss": 7.3,
-     "epss": 0.01657,
-     "prioridad": "alta"
-    },
-    {
      "cve": "CVE-2026-162061",
      "fabricante": "AWS",
      "cvss": 8.7,
      "epss": 0.01166,
+     "prioridad": "alta"
+    },
+    {
+     "cve": "CVE-2026-160791",
+     "fabricante": "AWS",
+     "cvss": 8.3,
+     "epss": 0.00815,
+     "prioridad": "alta"
+    }
+   ]
+  },
+  {
+   "categoria": "linux",
+   "nombre": "Linux",
+   "estado": "explotacion_activa",
+   "cves": 343,
+   "criticos": 3,
+   "altos": 60,
+   "urgentes": 2,
+   "epss_max": 0.0215,
+   "fabricantes": [
+    "Linux",
+    "Red Hat",
+    "Canonical",
+    "Debian"
+   ],
+   "kev_recientes": [
+    {
+     "cve": "CVE-2026-142119",
+     "fabricante": "ONLYOFFICE",
+     "producto": "Workspace",
+     "nombre": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
+     "anadido": "2026-12-15",
+     "ransomware": false
+    },
+    {
+     "cve": "CVE-2026-52910",
+     "fabricante": "Linux",
+     "producto": "Kernel",
+     "nombre": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
+     "anadido": "2026-12-09",
+     "ransomware": false
+    }
+   ],
+   "kev_recientes_total": 2,
+   "destacados": [
+    {
+     "cve": "CVE-2026-157840",
+     "fabricante": "Linux",
+     "cvss": 9.8,
+     "epss": 0.02153,
+     "prioridad": "urgente"
+    },
+    {
+     "cve": "CVE-2026-162399",
+     "fabricante": "Red Hat",
+     "cvss": 9.8,
+     "epss": 0.01883,
+     "prioridad": "urgente"
+    },
+    {
+     "cve": "CVE-2026-146619",
+     "fabricante": "Red Hat",
+     "cvss": 8.8,
+     "epss": 0.01514,
+     "prioridad": "alta"
+    },
+    {
+     "cve": "CVE-2026-157800",
+     "fabricante": "Linux",
+     "cvss": 7.5,
+     "epss": 0.01074,
+     "prioridad": "alta"
+    },
+    {
+     "cve": "CVE-2026-161656",
+     "fabricante": "Linux",
+     "cvss": 8.1,
+     "epss": 0.00962,
      "prioridad": "alta"
     }
    ]
@@ -15865,10 +15864,10 @@
    "categoria": "otros",
    "nombre": "Otros",
    "estado": "explotacion_activa",
-   "cves": 1503,
-   "criticos": 178,
-   "altos": 576,
-   "urgentes": 82,
+   "cves": 1506,
+   "criticos": 174,
+   "altos": 575,
+   "urgentes": 80,
    "epss_max": 0.0396,
    "fabricantes": [
     "Zephyr RTOS",
@@ -15961,7 +15960,7 @@
    "categoria": "oss",
    "nombre": "Librerías de código abierto",
    "estado": "riesgo_alto",
-   "cves": 164,
+   "cves": 163,
    "criticos": 15,
    "altos": 69,
    "urgentes": 9,
@@ -16014,14 +16013,14 @@
    "categoria": "iot",
    "nombre": "Routers domésticos, IoT y cámaras",
    "estado": "riesgo_alto",
-   "cves": 32,
-   "criticos": 9,
-   "altos": 14,
+   "cves": 36,
+   "criticos": 11,
+   "altos": 15,
    "urgentes": 7,
    "epss_max": 0.0296,
    "fabricantes": [
-    "Tenda",
     "D-Link",
+    "Tenda",
     "TOTOLINK",
     "Linksys",
     "Trendnet"
@@ -16233,24 +16232,17 @@
    "categoria": "android",
    "nombre": "Android",
    "estado": "vigilar",
-   "cves": 5,
+   "cves": 4,
    "criticos": 0,
    "altos": 0,
    "urgentes": 0,
-   "epss_max": 0.0034,
+   "epss_max": 0.0027,
    "fabricantes": [
     "Android"
    ],
    "kev_recientes": [],
    "kev_recientes_total": 0,
    "destacados": [
-    {
-     "cve": "CVE-2026-111431",
-     "fabricante": "Android",
-     "cvss": 6.5,
-     "epss": 0.0034,
-     "prioridad": "media"
-    },
     {
      "cve": "CVE-2026-152110",
      "fabricante": "Android",
