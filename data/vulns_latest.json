@@ -1,5 +1,5 @@
 {
- "generado_utc": "2027-01-02 01:59",
+ "generado_utc": "2027-01-02 10:01",
  "ventana_dias": 7,
  "fuentes": {
   "nvd": "ok",
@@ -10,22 +10,22 @@
   "github_advisories": "ok"
  },
  "resumen": {
-  "cves": 3237,
-  "criticos": 315,
+  "cves": 3201,
+  "criticos": 308,
   "explotados": 6,
-  "urgentes": 124,
+  "urgentes": 120,
   "epss_10": 1,
   "sin_puntuar": 334,
   "por_prioridad": {
    "explotada": 6,
-   "urgente": 124,
-   "alta": 1409,
-   "media": 1191,
-   "baja": 507
+   "urgente": 120,
+   "alta": 1374,
+   "media": 1184,
+   "baja": 517
   },
-  "paquetes_maliciosos": 239,
+  "paquetes_maliciosos": 242,
   "exploit_publico": 0,
-  "poc_github": 116,
+  "poc_github": 112,
   "ransomware": 0,
   "dia_cero": 5
  },
@@ -666,30 +666,6 @@
    "dia_cero": false,
    "explotacion_ssvc": "none",
    "descripcion": "Arbitrary shell command execution vulnerability in Apache Perl. This issue affects Apache Perl: from 1.99_09 through 2.0.14. Users are recommended to upgrade to version 2.0.15, which fixes the issue.",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
-   "cve": "CVE-2026-160131",
-   "publicado": "2026-12-26",
-   "prioridad": "urgente",
-   "cvss": 9.3,
-   "gravedad": "critical",
-   "epss": 0.02311,
-   "epss_percentil": 0.84466,
-   "kev": false,
-   "categoria": "otros",
-   "fabricante": "",
-   "cwe": [
-    "CWE-78"
-   ],
-   "estado_nvd": "Received",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "poc",
-   "descripcion": "@smenikdov/libreoffice-convert before 1.0.6 contains an OS command injection vulnerability in convertWordFiles() that allows attackers to execute commands via unquoted outputDir and weakly validated extOutput arguments. Attackers who influence the output directory or format can i…",
    "avisos": [],
    "avisos_total": 0
   },
@@ -1850,30 +1826,6 @@
    "avisos_total": 0
   },
   {
-   "cve": "CVE-2026-160086",
-   "publicado": "2026-12-26",
-   "prioridad": "urgente",
-   "cvss": 9.3,
-   "gravedad": "critical",
-   "epss": 0.01243,
-   "epss_percentil": 0.71036,
-   "kev": false,
-   "categoria": "servidores",
-   "fabricante": "Nginx",
-   "cwe": [
-    "CWE-436"
-   ],
-   "estado_nvd": "Deferred",
-   "exploit_publico": "github",
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "authentik before 2026.5.9 and 2026.8.0 before 2026.8.7 contains an authentication bypass vulnerability in the proxy outpost's nginx forward-auth handler that lets requests skip session checks. Unauthenticated attackers can send crafted paths beginning with /outpost.goauthentik.io…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
    "cve": "CVE-2026-161567",
    "publicado": "2026-12-29",
    "prioridad": "urgente",
@@ -2329,30 +2281,6 @@
    "dia_cero": false,
    "explotacion_ssvc": "none",
    "descripcion": "DrayTek VigorAP 805, 905, and 962C running DrayOS5 firmware before 5.1.2 contain an authentication bypass vulnerability in /cgi-bin/webproc.cgi. Operation 552 is on the pre-authentication exception list, and a request to it with an empty body returns a success code that the web w…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
-   "cve": "CVE-2026-160088",
-   "publicado": "2026-12-26",
-   "prioridad": "urgente",
-   "cvss": 9.2,
-   "gravedad": "critical",
-   "epss": 0.0114,
-   "epss_percentil": 0.68545,
-   "kev": false,
-   "categoria": "apple",
-   "fabricante": "Apple",
-   "cwe": [
-    "CWE-287"
-   ],
-   "estado_nvd": "Received",
-   "exploit_publico": "github",
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "poc",
-   "descripcion": "Teable before 2026-11-26T23-38-15Z.4093 contains an improper authentication vulnerability in AppleStrategy.readProfile() that trusts the unsigned user email field in the Apple callback. Unauthenticated attackers can omit the email scope and submit a victim's email to POST /api/au…",
    "avisos": [],
    "avisos_total": 0
   },
@@ -3205,30 +3133,6 @@
    "dia_cero": false,
    "explotacion_ssvc": "poc",
    "descripcion": "Geode Server (geode-sdk/server) 0.36.0 before 0.61.2 does not verify that a GitHub access token submitted to the POST /v1/login/github/token endpoint was issued to the server's own OAuth application. A remote attacker who obtains any valid GitHub access token for a victim's accou…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
-   "cve": "CVE-2026-160082",
-   "publicado": "2026-12-26",
-   "prioridad": "urgente",
-   "cvss": 9.1,
-   "gravedad": "critical",
-   "epss": 0.00447,
-   "epss_percentil": 0.40172,
-   "kev": false,
-   "categoria": "otros",
-   "fabricante": "",
-   "cwe": [
-    "CWE-297"
-   ],
-   "estado_nvd": "Received",
-   "exploit_publico": "github",
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "poc",
-   "descripcion": "jackc pgx 5.0.0 before 5.14.0 contains an improper certificate host validation vulnerability in configTLS() in pgconn/config.go when sslmode=verify-ca is used without a root certificate. Network attackers holding any publicly trusted certificate can impersonate the PostgreSQL ser…",
    "avisos": [],
    "avisos_total": 0
   },
@@ -6137,30 +6041,6 @@
    "avisos_total": 0
   },
   {
-   "cve": "CVE-2026-160087",
-   "publicado": "2026-12-26",
-   "prioridad": "alta",
-   "cvss": 9.4,
-   "gravedad": "critical",
-   "epss": 0.00987,
-   "epss_percentil": 0.64396,
-   "kev": false,
-   "categoria": "otros",
-   "fabricante": "",
-   "cwe": [
-    "CWE-287"
-   ],
-   "estado_nvd": "Deferred",
-   "exploit_publico": "github",
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "authentik before 2026.5.9 and 2026.8.0 before 2026.8.7 contains an authentication bypass vulnerability in OAuth2 federated JWT handling that matches users only by username. Attackers who get a federated OIDC source to issue a JWT with a chosen username can obtain tokens as that e…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
    "cve": "CVE-2026-161909",
    "publicado": "2026-12-29",
    "prioridad": "alta",
@@ -7817,30 +7697,6 @@
    "avisos_total": 0
   },
   {
-   "cve": "CVE-2026-160132",
-   "publicado": "2026-12-26",
-   "prioridad": "alta",
-   "cvss": 8.7,
-   "gravedad": "high",
-   "epss": 0.00899,
-   "epss_percentil": 0.61624,
-   "kev": false,
-   "categoria": "otros",
-   "fabricante": "",
-   "cwe": [
-    "CWE-407"
-   ],
-   "estado_nvd": "Received",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "poc",
-   "descripcion": "css-select through 7.0.0 contains an inefficient algorithmic complexity vulnerability in the sibling() matcher in src/general.ts that re-evaluates preceding siblings without caching results. Attackers supplying HTML to applications using selectAll or selectOne with chained genera…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
    "cve": "CVE-2026-162730",
    "publicado": "2026-12-30",
    "prioridad": "alta",
@@ -9473,30 +9329,6 @@
    "dia_cero": false,
    "explotacion_ssvc": "none",
    "descripcion": "haproxy-auth-request from commit d1c9239 before commit a6dada1 contains an authentication bypass vulnerability in the auth-intercept action that retains client-supplied headers the authentication backend omits. Authenticated attackers can supply headers like X-Authenticated-User …",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
-   "cve": "CVE-2026-90665",
-   "publicado": "2026-12-26",
-   "prioridad": "alta",
-   "cvss": 8.2,
-   "gravedad": "high",
-   "epss": 0.00834,
-   "epss_percentil": 0.5961,
-   "kev": false,
-   "categoria": "microsoft",
-   "fabricante": "Windows",
-   "cwe": [
-    "CWE-78"
-   ],
-   "estado_nvd": "Received",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": null,
-   "descripcion": "OS command injection in the Stellar Cyber Agent Sensor for Windows before 6.6.0 allows a local attacker who can modify the sensor configuration or control the management channel to run arbitrary operating-system commands as NT AUTHORITY\\SYSTEM. The fast-path client launch, the ph…",
    "avisos": [],
    "avisos_total": 0
   },
@@ -13233,30 +13065,6 @@
    "avisos_total": 0
   },
   {
-   "cve": "CVE-2026-160127",
-   "publicado": "2026-12-26",
-   "prioridad": "alta",
-   "cvss": 8.7,
-   "gravedad": "high",
-   "epss": 0.00731,
-   "epss_percentil": 0.56082,
-   "kev": false,
-   "categoria": "otros",
-   "fabricante": "",
-   "cwe": [
-    "CWE-862"
-   ],
-   "estado_nvd": "Received",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "poc",
-   "descripcion": "wvp-GB28181-pro through v2.7.4-20260107 contains a missing authorization vulnerability in UserApiKeyController that allows authenticated non-administrators to mint or read API keys. Attackers can call the add or userApiKeys handlers to create a non-expiring key for userId 1 or li…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
    "cve": "CVE-2026-148953",
    "publicado": "2026-12-27",
    "prioridad": "alta",
@@ -13616,30 +13424,6 @@
    "avisos_total": 0
   },
   {
-   "cve": "CVE-2026-160093",
-   "publicado": "2026-12-26",
-   "prioridad": "alta",
-   "cvss": 9.3,
-   "gravedad": "critical",
-   "epss": 0.00721,
-   "epss_percentil": 0.55713,
-   "kev": false,
-   "categoria": "otros",
-   "fabricante": "",
-   "cwe": [
-    "CWE-862"
-   ],
-   "estado_nvd": "Deferred",
-   "exploit_publico": "github",
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "OpenSign before 3.3.1 contains a missing authorization vulnerability in the Parse class defaultdata_Otp that allows unauthenticated attackers to forge email login codes for any account. Attackers holding the public Parse application ID can write a chosen code via the Parse REST A…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
    "cve": "CVE-2026-161282",
    "publicado": "2026-12-28",
    "prioridad": "alta",
@@ -13991,7 +13775,7 @@
     "CWE-89"
    ],
    "estado_nvd": "Received",
-   "exploit_publico": null,
+   "exploit_publico": "github",
    "exploitdb": null,
    "ransomware": false,
    "dia_cero": false,
@@ -14362,30 +14146,6 @@
    "avisos_total": 0
   },
   {
-   "cve": "CVE-2026-160090",
-   "publicado": "2026-12-26",
-   "prioridad": "alta",
-   "cvss": 9.4,
-   "gravedad": "critical",
-   "epss": 0.00701,
-   "epss_percentil": 0.54947,
-   "kev": false,
-   "categoria": "otros",
-   "fabricante": "",
-   "cwe": [
-    "CWE-863"
-   ],
-   "estado_nvd": "Deferred",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "OCO-Server before 1.3.0 contains an incorrect authorization vulnerability in CoreLogic::createDeploymentRule() and editDeploymentRule() that checks only group write permission, not per-computer deploy permission. Authenticated users with group write rights can create deployment r…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
    "cve": "CVE-2026-162663",
    "publicado": "2026-12-30",
    "prioridad": "alta",
@@ -14406,30 +14166,6 @@
    "dia_cero": false,
    "explotacion_ssvc": "none",
    "descripcion": "Aralez before 0.96.2 contains an incorrect authorization vulnerability in ForwardAuth::validate() that sets X-Forwarded-Uri to the auth endpoint path instead of the requested path. Unauthenticated attackers can bypass path-based auth rules when the auth service permits its own en…",
-   "avisos": [],
-   "avisos_total": 0
-  },
-  {
-   "cve": "CVE-2026-131919",
-   "publicado": "2026-12-26",
-   "prioridad": "alta",
-   "cvss": 7.5,
-   "gravedad": "high",
-   "epss": 0.007,
-   "epss_percentil": 0.54933,
-   "kev": false,
-   "categoria": "otros",
-   "fabricante": "",
-   "cwe": [
-    "CWE-78"
-   ],
-   "estado_nvd": "Received",
-   "exploit_publico": null,
-   "exploitdb": null,
-   "ransomware": false,
-   "dia_cero": false,
-   "explotacion_ssvc": "none",
-   "descripcion": "OpenStack Networking-Generic-Switch through 10.2.0 does not sanitize all inputs. By setting crafted network metadata, an authenticated user may compel Networking-Generic-Switch to execute arbitrary switch commands.",
    "avisos": [],
    "avisos_total": 0
   },
@@ -14552,6 +14288,270 @@
    "descripcion": "Termix before 26.10.0 contains an authentication bypass vulnerability in the remember-this-device feature that allows attackers to skip second-factor checks by spoofing client-supplied device fingerprints. Attackers with a victim's password and localStorage termixDeviceId value c…",
    "avisos": [],
    "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-160439",
+   "publicado": "2026-12-30",
+   "prioridad": "alta",
+   "cvss": 7.5,
+   "gravedad": "high",
+   "epss": 0.00696,
+   "epss_percentil": 0.54746,
+   "kev": false,
+   "categoria": "otros",
+   "fabricante": "",
+   "cwe": [
+    "CWE-770"
+   ],
+   "estado_nvd": "Received",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "Mojo::JSON versions before 9.56 for Perl allow memory exhaustion via long strings in the pure-Perl decoder. Mojo::JSON is a JSON encoder and decoder. The decoder matches a string with a pattern that repeats a group, and the regular expression engine keeps state for every repetiti…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-160440",
+   "publicado": "2026-12-30",
+   "prioridad": "alta",
+   "cvss": 7.5,
+   "gravedad": "high",
+   "epss": 0.00696,
+   "epss_percentil": 0.54746,
+   "kev": false,
+   "categoria": "otros",
+   "fabricante": "",
+   "cwe": [
+    "CWE-407"
+   ],
+   "estado_nvd": "Received",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "Mojo::Server::Daemon versions before 9.56 for Perl allow CPU exhaustion via many small WebSocket messages. Mojo::Server::Daemon is a non-blocking HTTP and WebSocket server. Each write to a WebSocket connection adds its own drain callback. When a client sends many small messages a…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-160441",
+   "publicado": "2026-12-30",
+   "prioridad": "alta",
+   "cvss": 7.5,
+   "gravedad": "high",
+   "epss": 0.00696,
+   "epss_percentil": 0.54746,
+   "kev": false,
+   "categoria": "otros",
+   "fabricante": "",
+   "cwe": [
+    "CWE-409"
+   ],
+   "estado_nvd": "Received",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "Mojo::Transaction::WebSocket versions before 9.56 for Perl allow CPU exhaustion via many small compressed messages. Mojo::Transaction::WebSocket implements the WebSocket protocol for the Mojolicious server and user agent. server_read processes all frames it has received before it…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-160438",
+   "publicado": "2026-12-30",
+   "prioridad": "alta",
+   "cvss": 7.5,
+   "gravedad": "high",
+   "epss": 0.00695,
+   "epss_percentil": 0.54711,
+   "kev": false,
+   "categoria": "otros",
+   "fabricante": "",
+   "cwe": [
+    "CWE-409"
+   ],
+   "estado_nvd": "Received",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "Mojo::Content versions from 9.55 before 9.56 for Perl check the size limit of compressed messages only after all received data has been decompressed. Mojo::Content is the base class for HTTP message content. _decompress inflates everything received in one read and keeps the outpu…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-160442",
+   "publicado": "2026-12-30",
+   "prioridad": "alta",
+   "cvss": 7.5,
+   "gravedad": "high",
+   "epss": 0.00695,
+   "epss_percentil": 0.54711,
+   "kev": false,
+   "categoria": "otros",
+   "fabricante": "",
+   "cwe": [
+    "CWE-770"
+   ],
+   "estado_nvd": "Received",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "Mojo::Transaction::WebSocket versions before 9.56 for Perl continue to buffer data after a message has exceeded max_websocket_size. Mojo::Transaction::WebSocket implements the WebSocket protocol for the Mojolicious server and user agent. When a message exceeds the limit a close f…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-160876",
+   "publicado": "2026-12-28",
+   "prioridad": "alta",
+   "cvss": 5.3,
+   "gravedad": "medium",
+   "epss": 0.00695,
+   "epss_percentil": 0.54705,
+   "kev": false,
+   "categoria": "web",
+   "fabricante": "",
+   "cwe": [
+    "CWE-359"
+   ],
+   "estado_nvd": "Received",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "poc",
+   "descripcion": "Thunderdome Planning Poker 2.28.0 before 5.36.0 contains an information exposure vulnerability in GetStories() and attachPreviousRounds() that ignores the hide_voter_identity setting, enforcing it only in the browser. Any game participant, including guests, can read votes from th…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-119463",
+   "publicado": "2026-12-28",
+   "prioridad": "alta",
+   "cvss": 7.5,
+   "gravedad": "high",
+   "epss": 0.00694,
+   "epss_percentil": 0.54667,
+   "kev": false,
+   "categoria": "empresarial",
+   "fabricante": "Apache",
+   "cwe": [
+    "CWE-598"
+   ],
+   "estado_nvd": "Received",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "Use of GET request method with sensitive query strings vulnerability in Apache Answer. This issue affects Apache Answer: through 2.0.3. Authentication callbacks exposed long-lived session tokens in redirect URL query strings, allowing disclosure through URL logging, browser histo…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-142467",
+   "publicado": "2026-12-27",
+   "prioridad": "alta",
+   "cvss": 7.5,
+   "gravedad": "high",
+   "epss": 0.00693,
+   "epss_percentil": 0.54629,
+   "kev": false,
+   "categoria": "empresarial",
+   "fabricante": "Apache",
+   "cwe": [
+    "CWE-20"
+   ],
+   "estado_nvd": "Awaiting Analysis",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "Improper validation of durable subscription identifiers in the KahaDB persistence store in Apache ActiveMQ Classic allows a remote client with permission to create durable topic subscriptions to cause a broker-wide denial of service. The broker checks the combined client ID and s…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-160883",
+   "publicado": "2026-12-28",
+   "prioridad": "alta",
+   "cvss": 7.2,
+   "gravedad": "high",
+   "epss": 0.00693,
+   "epss_percentil": 0.5463,
+   "kev": false,
+   "categoria": "otros",
+   "fabricante": "",
+   "cwe": [
+    "CWE-862"
+   ],
+   "estado_nvd": "Received",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "poc",
+   "descripcion": "Taskosaur before 0.1.3 contains a missing authorization vulnerability in AutomationController that allows any authenticated user to access other organizations' automation rules without membership checks. Attackers can call GET /automation/rules to list all rules with creator name…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-161566",
+   "publicado": "2026-12-29",
+   "prioridad": "alta",
+   "cvss": 8.7,
+   "gravedad": "high",
+   "epss": 0.00692,
+   "epss_percentil": 0.54601,
+   "kev": false,
+   "categoria": "otros",
+   "fabricante": "",
+   "cwe": [
+    "CWE-1287"
+   ],
+   "estado_nvd": "Received",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "poc",
+   "descripcion": "MQTT.js 5.6.0 before 5.18.0 contains an improper input validation vulnerability in MQTT 5 CONNACK handling that allows malicious brokers to crash clients by repeating the Server Keep Alive property. Attackers controlling a broker or modifying unencrypted mqtt or ws connections ca…",
+   "avisos": [],
+   "avisos_total": 0
+  },
+  {
+   "cve": "CVE-2026-137445",
+   "publicado": "2026-12-27",
+   "prioridad": "alta",
+   "cvss": 9.8,
+   "gravedad": "critical",
+   "epss": 0.0069,
+   "epss_percentil": 0.54527,
+   "kev": false,
+   "categoria": "empresarial",
+   "fabricante": "Apache",
+   "cwe": [
+    "CWE-863"
+   ],
+   "estado_nvd": "Awaiting Analysis",
+   "exploit_publico": null,
+   "exploitdb": null,
+   "ransomware": false,
+   "dia_cero": false,
+   "explotacion_ssvc": "none",
+   "descripcion": "In the Apache Airflow Keycloak provider 0.7.2 through 0.14.0, the default permissions created by `airflow keycloak-auth-manager create-all` and `create-permissions` in single-team mode gave the Viewer, User and Op roles an unrestricted read-only permission, and admin-only views w…",
+   "avisos": [],
+   "avisos_total": 0
   }
  ],
  "cves_publicados": 600,
@@ -14568,13 +14568,46 @@
     "explotados": [],
     "explotados_total": 0
    },
-   "maliciosos": 186,
+   "maliciosos": 189,
    "maliciosos_mas": false,
    "avisos": 87,
    "avisos_mas": false,
    "criticos": 1,
    "altos": 38,
    "ejemplos_maliciosos": [
+    {
+     "ghsa": "GHSA-xm43-j2fh-4g33",
+     "cve": null,
+     "paquete": "fmt-lite",
+     "resumen": "Malicious code in fmt-lite (npm)",
+     "gravedad": "critical",
+     "cvss": null,
+     "epss": null,
+     "corregido_en": null,
+     "publicado": "2027-01-02"
+    },
+    {
+     "ghsa": "GHSA-xrjw-c58g-ffw8",
+     "cve": null,
+     "paquete": "@devtools-hub/fmt-lite",
+     "resumen": "Malicious code in @devtools-hub/fmt-lite (npm)",
+     "gravedad": "critical",
+     "cvss": null,
+     "epss": null,
+     "corregido_en": null,
+     "publicado": "2027-01-02"
+    },
+    {
+     "ghsa": "GHSA-wrw6-6gfp-69c6",
+     "cve": null,
+     "paquete": "amazon-payment-services",
+     "resumen": "Malicious code in amazon-payment-services (npm)",
+     "gravedad": "critical",
+     "cvss": null,
+     "epss": null,
+     "corregido_en": null,
+     "publicado": "2027-01-02"
+    },
     {
      "ghsa": "GHSA-pjvj-x52f-32rw",
      "cve": null,
@@ -14591,39 +14624,6 @@
      "cve": null,
      "paquete": "@gpzhang2001/sharpkit-tools-win32-x64",
      "resumen": "Malware in @gpzhang2001/sharpkit-tools-win32-x64",
-     "gravedad": "critical",
-     "cvss": null,
-     "epss": null,
-     "corregido_en": null,
-     "publicado": "2027-01-01"
-    },
-    {
-     "ghsa": "GHSA-5x3p-5cg6-hx63",
-     "cve": null,
-     "paquete": "kryptonia",
-     "resumen": "Malicious code in kryptonia (npm)",
-     "gravedad": "critical",
-     "cvss": null,
-     "epss": null,
-     "corregido_en": null,
-     "publicado": "2027-01-01"
-    },
-    {
-     "ghsa": "GHSA-6xp9-h779-vrww",
-     "cve": null,
-     "paquete": "cryptonia",
-     "resumen": "Malicious code in cryptonia (npm)",
-     "gravedad": "critical",
-     "cvss": null,
-     "epss": null,
-     "corregido_en": null,
-     "publicado": "2027-01-01"
-    },
-    {
-     "ghsa": "GHSA-2jcw-6jv3-39qf",
-     "cve": null,
-     "paquete": "chatly-sdk",
-     "resumen": "Malware in chatly-sdk",
      "gravedad": "critical",
      "cvss": null,
      "epss": null,
@@ -15213,9 +15213,9 @@
    "categoria": "web",
    "nombre": "Aplicaciones web y CMS",
    "estado": "explotacion_activa",
-   "cves": 933,
+   "cves": 922,
    "criticos": 79,
-   "altos": 236,
+   "altos": 227,
    "urgentes": 20,
    "epss_max": 0.0855,
    "fabricantes": [
@@ -15551,13 +15551,14 @@
    "categoria": "red",
    "nombre": "Red, VPN y firewalls",
    "estado": "explotacion_activa",
-   "cves": 3,
+   "cves": 4,
    "criticos": 2,
    "altos": 1,
    "urgentes": 2,
    "epss_max": 0.0308,
    "fabricantes": [
-    "Draytek"
+    "Draytek",
+    "Mikrotik"
    ],
    "kev_recientes": [
     {
@@ -15623,83 +15624,13 @@
      "cvss": 7.2,
      "epss": 0.02146,
      "prioridad": "alta"
-    }
-   ]
-  },
-  {
-   "categoria": "apple",
-   "nombre": "Apple (macOS · iOS)",
-   "estado": "explotacion_activa",
-   "cves": 5,
-   "criticos": 1,
-   "altos": 0,
-   "urgentes": 1,
-   "epss_max": 0.0114,
-   "fabricantes": [
-    "Apple"
-   ],
-   "kev_recientes": [
-    {
-     "cve": "CVE-2026-145459",
-     "fabricante": "Apple",
-     "producto": "iOS and iPadOS",
-     "nombre": "Apple iOS and iPadOS SQL Injection Vulnerability",
-     "anadido": "2026-12-22",
-     "ransomware": false
     },
     {
-     "cve": "CVE-2022-32793",
-     "fabricante": "Apple",
-     "producto": "Multiple Products",
-     "nombre": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
-     "anadido": "2026-12-16",
-     "ransomware": false
-    },
-    {
-     "cve": "CVE-2022-26771",
-     "fabricante": "Apple",
-     "producto": "Multiple Products",
-     "nombre": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
-     "anadido": "2026-12-16",
-     "ransomware": false
-    }
-   ],
-   "kev_recientes_total": 3,
-   "destacados": [
-    {
-     "cve": "CVE-2026-160088",
-     "fabricante": "Apple",
-     "cvss": 9.2,
-     "epss": 0.0114,
-     "prioridad": "urgente"
-    },
-    {
-     "cve": "CVE-2026-149301",
-     "fabricante": "Apple",
-     "cvss": 6.5,
-     "epss": 0.00468,
+     "cve": "CVE-2026-52346",
+     "fabricante": "Mikrotik",
+     "cvss": 4.8,
+     "epss": null,
      "prioridad": "media"
-    },
-    {
-     "cve": "CVE-2026-161710",
-     "fabricante": "Apple",
-     "cvss": null,
-     "epss": 0.00305,
-     "prioridad": "baja"
-    },
-    {
-     "cve": "CVE-2026-149302",
-     "fabricante": "Apple",
-     "cvss": 3.7,
-     "epss": 0.00165,
-     "prioridad": "baja"
-    },
-    {
-     "cve": "CVE-2026-163773",
-     "fabricante": "Apple",
-     "cvss": 3.3,
-     "epss": 0.00121,
-     "prioridad": "baja"
     }
    ]
   },
@@ -15707,9 +15638,9 @@
    "categoria": "microsoft",
    "nombre": "Windows y Microsoft",
    "estado": "explotacion_activa",
-   "cves": 33,
+   "cves": 27,
    "criticos": 1,
-   "altos": 8,
+   "altos": 6,
    "urgentes": 0,
    "epss_max": 0.0118,
    "fabricantes": [
@@ -15781,11 +15712,81 @@
      "prioridad": "alta"
     },
     {
-     "cve": "CVE-2026-90665",
+     "cve": "CVE-2026-161556",
      "fabricante": "Windows",
-     "cvss": 8.2,
-     "epss": 0.00834,
+     "cvss": 9.4,
+     "epss": 0.00663,
      "prioridad": "alta"
+    }
+   ]
+  },
+  {
+   "categoria": "apple",
+   "nombre": "Apple (macOS · iOS)",
+   "estado": "explotacion_activa",
+   "cves": 4,
+   "criticos": 0,
+   "altos": 0,
+   "urgentes": 0,
+   "epss_max": 0.0047,
+   "fabricantes": [
+    "Apple"
+   ],
+   "kev_recientes": [
+    {
+     "cve": "CVE-2026-145459",
+     "fabricante": "Apple",
+     "producto": "iOS and iPadOS",
+     "nombre": "Apple iOS and iPadOS SQL Injection Vulnerability",
+     "anadido": "2026-12-22",
+     "ransomware": false
+    },
+    {
+     "cve": "CVE-2022-32793",
+     "fabricante": "Apple",
+     "producto": "Multiple Products",
+     "nombre": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+     "anadido": "2026-12-16",
+     "ransomware": false
+    },
+    {
+     "cve": "CVE-2022-26771",
+     "fabricante": "Apple",
+     "producto": "Multiple Products",
+     "nombre": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+     "anadido": "2026-12-16",
+     "ransomware": false
+    }
+   ],
+   "kev_recientes_total": 3,
+   "destacados": [
+    {
+     "cve": "CVE-2026-149301",
+     "fabricante": "Apple",
+     "cvss": 6.5,
+     "epss": 0.00468,
+     "prioridad": "media"
+    },
+    {
+     "cve": "CVE-2026-161710",
+     "fabricante": "Apple",
+     "cvss": null,
+     "epss": 0.00305,
+     "prioridad": "baja"
+    },
+    {
+     "cve": "CVE-2026-149302",
+     "fabricante": "Apple",
+     "cvss": 3.7,
+     "epss": 0.00165,
+     "prioridad": "baja"
+    },
+    {
+     "cve": "CVE-2026-163773",
+     "fabricante": "Apple",
+     "cvss": 3.3,
+     "epss": 0.00121,
+     "prioridad": "baja"
     }
    ]
   },
@@ -15864,10 +15865,10 @@
    "categoria": "otros",
    "nombre": "Otros",
    "estado": "explotacion_activa",
-   "cves": 1506,
-   "criticos": 174,
-   "altos": 575,
-   "urgentes": 80,
+   "cves": 1492,
+   "criticos": 167,
+   "altos": 558,
+   "urgentes": 78,
    "epss_max": 0.0396,
    "fabricantes": [
     "Zephyr RTOS",
@@ -15960,9 +15961,9 @@
    "categoria": "oss",
    "nombre": "Librerías de código abierto",
    "estado": "riesgo_alto",
-   "cves": 163,
+   "cves": 158,
    "criticos": 15,
-   "altos": 69,
+   "altos": 67,
    "urgentes": 9,
    "epss_max": 0.0181,
    "fabricantes": [
@@ -16013,17 +16014,17 @@
    "categoria": "iot",
    "nombre": "Routers domésticos, IoT y cámaras",
    "estado": "riesgo_alto",
-   "cves": 36,
-   "criticos": 11,
+   "cves": 38,
+   "criticos": 13,
    "altos": 15,
    "urgentes": 7,
    "epss_max": 0.0296,
    "fabricantes": [
     "D-Link",
     "Tenda",
+    "Trendnet",
     "TOTOLINK",
-    "Linksys",
-    "Trendnet"
+    "Linksys"
    ],
    "kev_recientes": [],
    "kev_recientes_total": 0,
@@ -16123,11 +16124,11 @@
   {
    "categoria": "servidores",
    "nombre": "Servidores y servicios",
-   "estado": "riesgo_alto",
-   "cves": 75,
-   "criticos": 1,
-   "altos": 12,
-   "urgentes": 1,
+   "estado": "vigilar",
+   "cves": 73,
+   "criticos": 0,
+   "altos": 11,
+   "urgentes": 0,
    "epss_max": 0.0159,
    "fabricantes": [
     "Openssh",
@@ -16139,13 +16140,6 @@
    "kev_recientes": [],
    "kev_recientes_total": 0,
    "destacados": [
-    {
-     "cve": "CVE-2026-160086",
-     "fabricante": "Nginx",
-     "cvss": 9.3,
-     "epss": 0.01243,
-     "prioridad": "urgente"
-    },
     {
      "cve": "CVE-2026-145759",
      "fabricante": "Haproxy",
@@ -16172,6 +16166,13 @@
      "fabricante": "Haproxy",
      "cvss": 7.5,
      "epss": 0.01396,
+     "prioridad": "alta"
+    },
+    {
+     "cve": "CVE-2026-160790",
+     "fabricante": "Nginx",
+     "cvss": 8.7,
+     "epss": 0.01384,
      "prioridad": "alta"
     }
    ]
